@@ -1,0 +1,4309 @@
+from . import enums, unions
+from .accepted import Accepted, AcceptedDict
+from .account import Account, AccountDict
+from .account_accounts_notes_response import AccountAccountsNotesResponse, AccountAccountsNotesResponseDict
+from .account_accounts_notes_response_update_a_account_note import (
+    AccountAccountsNotesResponseUpdateAAccountNote,
+    AccountAccountsNotesResponseUpdateAAccountNoteDict,
+)
+from .account_accounts_request import AccountAccountsRequest, AccountAccountsRequestDict
+from .account_accounts_response import AccountAccountsResponse, AccountAccountsResponseDict
+from .account_accounts_response_retrieve_an_account import (
+    AccountAccountsResponseRetrieveAnAccount,
+    AccountAccountsResponseRetrieveAnAccountDict,
+)
+from .account_cloning_status_list_pagination import (
+    AccountCloningStatusListPagination,
+    AccountCloningStatusListPaginationDict,
+)
+from .account_cloning_status_list_response import AccountCloningStatusListResponse, AccountCloningStatusListResponseDict
+from .account_cloning_status_response import AccountCloningStatusResponse, AccountCloningStatusResponseDict
+from .account_contact import AccountContact, AccountContactDict
+from .account_contact_account_contacts_response import (
+    AccountContactAccountContactsResponse,
+    AccountContactAccountContactsResponseDict,
+)
+from .account_contact_with_created_timestamp import (
+    AccountContactWithCreatedTimestamp,
+    AccountContactWithCreatedTimestampDict,
+)
+from .account_contacts404_error import AccountContacts404Error, AccountContacts404ErrorDict
+from .account_contacts404_error_model import AccountContacts404ErrorModel, AccountContacts404ErrorModelDict
+from .account_contacts422_error import AccountContacts422Error, AccountContacts422ErrorDict
+from .account_contacts422_error_create_an_account1 import (
+    AccountContacts422ErrorCreateAnAccount1,
+    AccountContacts422ErrorCreateAnAccount1Dict,
+)
+from .account_contacts_request import AccountContactsRequest, AccountContactsRequestDict
+from .account_contacts_response import AccountContactsResponse, AccountContactsResponseDict
+from .account_contacts_response_create_an_account1 import (
+    AccountContactsResponseCreateAnAccount1,
+    AccountContactsResponseCreateAnAccount1Dict,
+)
+from .account_contacts_response_list_all_associations1 import (
+    AccountContactsResponseListAllAssociations1,
+    AccountContactsResponseListAllAssociations1Dict,
+)
+from .account_contacts_response_retrieve_an_association import (
+    AccountContactsResponseRetrieveAnAssociation,
+    AccountContactsResponseRetrieveAnAssociationDict,
+)
+from .account_contacts_response_update_an_association1 import (
+    AccountContactsResponseUpdateAnAssociation1,
+    AccountContactsResponseUpdateAnAssociation1Dict,
+)
+from .account_custom_field_data404_error import AccountCustomFieldData404Error, AccountCustomFieldData404ErrorDict
+from .account_custom_field_data404_error_model import (
+    AccountCustomFieldData404ErrorModel,
+    AccountCustomFieldData404ErrorModelDict,
+)
+from .account_custom_field_data_bulk_create_request import (
+    AccountCustomFieldDataBulkCreateRequest,
+    AccountCustomFieldDataBulkCreateRequestDict,
+)
+from .account_custom_field_data_bulk_create_response import (
+    AccountCustomFieldDataBulkCreateResponse,
+    AccountCustomFieldDataBulkCreateResponseDict,
+)
+from .account_custom_field_data_bulk_update_request import (
+    AccountCustomFieldDataBulkUpdateRequest,
+    AccountCustomFieldDataBulkUpdateRequestDict,
+)
+from .account_custom_field_data_bulk_update_response import (
+    AccountCustomFieldDataBulkUpdateResponse,
+    AccountCustomFieldDataBulkUpdateResponseDict,
+)
+from .account_custom_field_data_request import AccountCustomFieldDataRequest, AccountCustomFieldDataRequestDict
+from .account_custom_field_data_request_update_a_custom_field_value import (
+    AccountCustomFieldDataRequestUpdateACustomFieldValue,
+    AccountCustomFieldDataRequestUpdateACustomFieldValueDict,
+)
+from .account_custom_field_data_response import AccountCustomFieldDataResponse, AccountCustomFieldDataResponseDict
+from .account_custom_field_data_response_delete_a_custom_field_value import (
+    AccountCustomFieldDataResponseDeleteACustomFieldValue,
+    AccountCustomFieldDataResponseDeleteACustomFieldValueDict,
+)
+from .account_custom_field_data_response_list_all_custom_field_values2 import (
+    AccountCustomFieldDataResponseListAllCustomFieldValues2,
+    AccountCustomFieldDataResponseListAllCustomFieldValues2Dict,
+)
+from .account_custom_field_data_response_retrieve_a_custom_field_value import (
+    AccountCustomFieldDataResponseRetrieveACustomFieldValue,
+    AccountCustomFieldDataResponseRetrieveACustomFieldValueDict,
+)
+from .account_custom_field_data_response_update_a_custom_field_value import (
+    AccountCustomFieldDataResponseUpdateACustomFieldValue,
+    AccountCustomFieldDataResponseUpdateACustomFieldValueDict,
+)
+from .account_custom_field_datum import AccountCustomFieldDatum, AccountCustomFieldDatumDict
+from .account_custom_field_datum_account_custom_field_data_request import (
+    AccountCustomFieldDatumAccountCustomFieldDataRequest,
+    AccountCustomFieldDatumAccountCustomFieldDataRequestDict,
+)
+from .account_custom_field_datum_account_custom_field_data_response import (
+    AccountCustomFieldDatumAccountCustomFieldDataResponse,
+    AccountCustomFieldDatumAccountCustomFieldDataResponseDict,
+)
+from .account_custom_field_datum_with_id import AccountCustomFieldDatumWithId, AccountCustomFieldDatumWithIdDict
+from .account_custom_field_meta404_error import AccountCustomFieldMeta404Error, AccountCustomFieldMeta404ErrorDict
+from .account_custom_field_meta404_error_model import (
+    AccountCustomFieldMeta404ErrorModel,
+    AccountCustomFieldMeta404ErrorModelDict,
+)
+from .account_custom_field_meta_request import AccountCustomFieldMetaRequest, AccountCustomFieldMetaRequestDict
+from .account_custom_field_meta_request_update_a_custom_field import (
+    AccountCustomFieldMetaRequestUpdateACustomField,
+    AccountCustomFieldMetaRequestUpdateACustomFieldDict,
+)
+from .account_custom_field_meta_response import AccountCustomFieldMetaResponse, AccountCustomFieldMetaResponseDict
+from .account_custom_field_meta_response_delete_a_custom_field import (
+    AccountCustomFieldMetaResponseDeleteACustomField,
+    AccountCustomFieldMetaResponseDeleteACustomFieldDict,
+)
+from .account_custom_field_meta_response_list_all_custom_fields_meta import (
+    AccountCustomFieldMetaResponseListAllCustomFieldsMeta,
+    AccountCustomFieldMetaResponseListAllCustomFieldsMetaDict,
+)
+from .account_custom_field_metum import AccountCustomFieldMetum, AccountCustomFieldMetumDict
+from .account_custom_field_metum_account_custom_field_meta_request import (
+    AccountCustomFieldMetumAccountCustomFieldMetaRequest,
+    AccountCustomFieldMetumAccountCustomFieldMetaRequestDict,
+)
+from .account_custom_field_metum_account_custom_field_meta_response import (
+    AccountCustomFieldMetumAccountCustomFieldMetaResponse,
+    AccountCustomFieldMetumAccountCustomFieldMetaResponseDict,
+)
+from .account_custom_field_metum_account_custom_field_meta_response_list_all_custom_fields_meta import (
+    AccountCustomFieldMetumAccountCustomFieldMetaResponseListAllCustomFieldsMeta,
+    AccountCustomFieldMetumAccountCustomFieldMetaResponseListAllCustomFieldsMetaDict,
+)
+from .account_for_snapshot_response import AccountForSnapshotResponse, AccountForSnapshotResponseDict
+from .accounts422_error import Accounts422Error, Accounts422ErrorDict
+from .accounts422_error_create_an_account_new import (
+    Accounts422ErrorCreateAnAccountNew,
+    Accounts422ErrorCreateAnAccountNewDict,
+)
+from .accounts_bulk_delete_response import AccountsBulkDeleteResponse, AccountsBulkDeleteResponseDict
+from .accounts_notes_request import AccountsNotesRequest, AccountsNotesRequestDict
+from .accounts_notes_response import AccountsNotesResponse, AccountsNotesResponseDict
+from .accounts_notes_response_update_a_account_note import (
+    AccountsNotesResponseUpdateAAccountNote,
+    AccountsNotesResponseUpdateAAccountNoteDict,
+)
+from .accounts_request import AccountsRequest, AccountsRequestDict
+from .accounts_request_update_an_account_new import (
+    AccountsRequestUpdateAnAccountNew,
+    AccountsRequestUpdateAnAccountNewDict,
+)
+from .accounts_response import AccountsResponse, AccountsResponseDict
+from .accounts_response_create_an_account_new import (
+    AccountsResponseCreateAnAccountNew,
+    AccountsResponseCreateAnAccountNewDict,
+)
+from .accounts_response_retrieve_an_account import (
+    AccountsResponseRetrieveAnAccount,
+    AccountsResponseRetrieveAnAccountDict,
+)
+from .action import Action, ActionDict
+from .action_actiondata import ActionActiondata, ActionActiondataDict
+from .actiondata import Actiondata, ActiondataDict
+from .actiondata_form import ActiondataForm, ActiondataFormDict
+from .additional_criteria_do import AdditionalCriteriaDo, AdditionalCriteriaDoDict
+from .additional_criteria_element_do import AdditionalCriteriaElementDo, AdditionalCriteriaElementDoDict
+from .additional_criteria_root_do import AdditionalCriteriaRootDo, AdditionalCriteriaRootDoDict
+from .address import Address, AddressDict
+from .address_addresses_response import AddressAddressesResponse, AddressAddressesResponseDict
+from .address_groups404_error import AddressGroups404Error, AddressGroups404ErrorDict
+from .address_groups404_error_delete_an_addressgroup import (
+    AddressGroups404ErrorDeleteAnAddressgroup,
+    AddressGroups404ErrorDeleteAnAddressgroupDict,
+)
+from .address_lists404_error import AddressLists404Error, AddressLists404ErrorDict
+from .address_lists404_error_delete_an_addresslist import (
+    AddressLists404ErrorDeleteAnAddresslist,
+    AddressLists404ErrorDeleteAnAddresslistDict,
+)
+from .address_with_company_name import AddressWithCompanyName, AddressWithCompanyNameDict
+from .addresses404_error import Addresses404Error, Addresses404ErrorDict
+from .addresses404_error_model import Addresses404ErrorModel, Addresses404ErrorModelDict
+from .addresses_request import AddressesRequest, AddressesRequestDict
+from .addresses_response import AddressesResponse, AddressesResponseDict
+from .addresses_response_list_all_addresses import (
+    AddressesResponseListAllAddresses,
+    AddressesResponseListAllAddressesDict,
+)
+from .addresses_response_retrieve_an_address import (
+    AddressesResponseRetrieveAnAddress,
+    AddressesResponseRetrieveAnAddressDict,
+)
+from .addresses_response_update_an_address import AddressesResponseUpdateAnAddress, AddressesResponseUpdateAnAddressDict
+from .agg_field_do import AggFieldDo, AggFieldDoDict
+from .aggregate_do import AggregateDo, AggregateDoDict
+from .ai_broadcast_request import AiBroadcastRequest, AiBroadcastRequestDict
+from .ai_broadcast_response import AiBroadcastResponse, AiBroadcastResponseDict
+from .ai_broadcast_status import AiBroadcastStatus, AiBroadcastStatusDict
+from .ai_broadcast_update_request import AiBroadcastUpdateRequest, AiBroadcastUpdateRequestDict
+from .ai_customizations_pagination_metadata import (
+    AiCustomizationsPaginationMetadata,
+    AiCustomizationsPaginationMetadataDict,
+)
+from .all_messages_arr import AllMessagesArr, AllMessagesArrDict
+from .am2_create_snapshot_request import Am2CreateSnapshotRequest, Am2CreateSnapshotRequestDict
+from .am2_get_snapshots_response import Am2GetSnapshotsResponse, Am2GetSnapshotsResponseDict
+from .am2_snapshot_response import Am2SnapshotResponse, Am2SnapshotResponseDict
+from .api_ai_customizations_v1_profiles_child_accounts_response import (
+    ApiAiCustomizationsV1ProfilesChildAccountsResponse,
+    ApiAiCustomizationsV1ProfilesChildAccountsResponseDict,
+)
+from .api_error_response import ApiErrorResponse, ApiErrorResponseDict
+from .api_error_response_error import ApiErrorResponseError, ApiErrorResponseErrorDict
+from .api_violation import ApiViolation, ApiViolationDict
+from .array import Array, ArrayDict
+from .array_account_custom_field_data_bulk_update_request import (
+    ArrayAccountCustomFieldDataBulkUpdateRequest,
+    ArrayAccountCustomFieldDataBulkUpdateRequestDict,
+)
+from .array_active_campaign_api_v3_deals_api import (
+    ArrayActiveCampaignApiV3DealsApi,
+    ArrayActiveCampaignApiV3DealsApiDict,
+)
+from .array_deal_custom_field_data_bulk_update_request import (
+    ArrayDealCustomFieldDataBulkUpdateRequest,
+    ArrayDealCustomFieldDataBulkUpdateRequestDict,
+)
+from .assign_accounts_to_profile_request import AssignAccountsToProfileRequest, AssignAccountsToProfileRequestDict
+from .assign_accounts_to_profile_request_patch_ai_customizations_profiles_assign_accounts import (
+    AssignAccountsToProfileRequestPatchAiCustomizationsProfilesAssignAccounts,
+    AssignAccountsToProfileRequestPatchAiCustomizationsProfilesAssignAccountsDict,
+)
+from .attributes import Attributes, AttributesDict
+from .automation import Automation, AutomationDict
+from .automation_automations_response import AutomationAutomationsResponse, AutomationAutomationsResponseDict
+from .automation_entry_count import AutomationEntryCount, AutomationEntryCountDict
+from .automations_response import AutomationsResponse, AutomationsResponseDict
+from .automations_response_get_automations_by_id import (
+    AutomationsResponseGetAutomationsById,
+    AutomationsResponseGetAutomationsByIdDict,
+)
+from .border import Border, BorderDict
+from .bounce_log import BounceLog, BounceLogDict
+from .branding import Branding, BrandingDict
+from .branding_brandings_request import BrandingBrandingsRequest, BrandingBrandingsRequestDict
+from .brandings_request import BrandingsRequest, BrandingsRequestDict
+from .brandings_response import BrandingsResponse, BrandingsResponseDict
+from .brandings_response_brandings import BrandingsResponseBrandings, BrandingsResponseBrandingsDict
+from .broadcast_create_request import BroadcastCreateRequest, BroadcastCreateRequestDict
+from .broadcast_list import BroadcastList, BroadcastListDict
+from .broadcast_list_response import BroadcastListResponse, BroadcastListResponseDict
+from .broadcast_lists_response import BroadcastListsResponse, BroadcastListsResponseDict
+from .broadcast_message import BroadcastMessage, BroadcastMessageDict
+from .broadcast_metrics import BroadcastMetrics, BroadcastMetricsDict
+from .broadcast_metrics_response import BroadcastMetricsResponse, BroadcastMetricsResponseDict
+from .broadcast_update_request import BroadcastUpdateRequest, BroadcastUpdateRequestDict
+from .button import Button, ButtonDict
+from .by_time import ByTime, ByTimeDict
+from .calendar import Calendar, CalendarDict
+from .calendar_calendars_request import CalendarCalendarsRequest, CalendarCalendarsRequestDict
+from .calendar_calendars_response import CalendarCalendarsResponse, CalendarCalendarsResponseDict
+from .calendar_with_userid import CalendarWithUserid, CalendarWithUseridDict
+from .calendars404_error import Calendars404Error, Calendars404ErrorDict
+from .calendars404_error_list_all_calendar_feeds1 import (
+    Calendars404ErrorListAllCalendarFeeds1,
+    Calendars404ErrorListAllCalendarFeeds1Dict,
+)
+from .calendars_request import CalendarsRequest, CalendarsRequestDict
+from .calendars_request_update_a_calendar_feed import (
+    CalendarsRequestUpdateACalendarFeed,
+    CalendarsRequestUpdateACalendarFeedDict,
+)
+from .calendars_response import CalendarsResponse, CalendarsResponseDict
+from .calendars_response_list_all_calendar_feeds import (
+    CalendarsResponseListAllCalendarFeeds,
+    CalendarsResponseListAllCalendarFeedsDict,
+)
+from .calendars_response_list_all_calendar_feeds1 import (
+    CalendarsResponseListAllCalendarFeeds1,
+    CalendarsResponseListAllCalendarFeeds1Dict,
+)
+from .callback import Callback, CallbackDict
+from .campaign import Campaign, CampaignDict
+from .campaign400_error import Campaign400Error, Campaign400ErrorDict
+from .campaign400_error_create_campaign import Campaign400ErrorCreateCampaign, Campaign400ErrorCreateCampaignDict
+from .campaign_campaigns_response import CampaignCampaignsResponse, CampaignCampaignsResponseDict
+from .campaign_request import CampaignRequest, CampaignRequestDict
+from .campaign_response import CampaignResponse, CampaignResponseDict
+from .campaigns_copy_response import CampaignsCopyResponse, CampaignsCopyResponseDict
+from .campaigns_edit_request import CampaignsEditRequest, CampaignsEditRequestDict
+from .campaigns_links_response import CampaignsLinksResponse, CampaignsLinksResponseDict
+from .campaigns_response import CampaignsResponse, CampaignsResponseDict
+from .campaigns_response_retrieve_a_campaign import (
+    CampaignsResponseRetrieveACampaign,
+    CampaignsResponseRetrieveACampaignDict,
+)
+from .cfield import Cfield, CfieldDict
+from .cfield_form import CfieldForm, CfieldFormDict
+from .child_account_data import ChildAccountData, ChildAccountDataDict
+from .child_account_list_response import ChildAccountListResponse, ChildAccountListResponseDict
+from .child_account_profile_response import ChildAccountProfileResponse, ChildAccountProfileResponseDict
+from .child_account_response import ChildAccountResponse, ChildAccountResponseDict
+from .child_accounts_pagination_metadata import ChildAccountsPaginationMetadata, ChildAccountsPaginationMetadataDict
+from .child_accounts_product import ChildAccountsProduct, ChildAccountsProductDict
+from .color_picker_brand_kit import ColorPickerBrandKit, ColorPickerBrandKitDict
+from .colors import Colors, ColorsDict
+from .company_location import CompanyLocation, CompanyLocationDict
+from .condition_do import ConditionDo, ConditionDoDict
+from .condition_group_do import ConditionGroupDo, ConditionGroupDoDict
+from .condition_group_do_segments_api import ConditionGroupDoSegmentsApi, ConditionGroupDoSegmentsApiDict
+from .condition_group_field_do import ConditionGroupFieldDo, ConditionGroupFieldDoDict
+from .config_model import ConfigModel, ConfigModelDict
+from .configs404_error import Configs404Error, Configs404ErrorDict
+from .configs404_error_set_config import Configs404ErrorSetConfig, Configs404ErrorSetConfigDict
+from .configs_response import ConfigsResponse, ConfigsResponseDict
+from .connection import Connection, ConnectionDict
+from .connection_active_campaign_api_v3_other_api import (
+    ConnectionActiveCampaignApiV3OtherApi,
+    ConnectionActiveCampaignApiV3OtherApiDict,
+)
+from .connection_connections_request import ConnectionConnectionsRequest, ConnectionConnectionsRequestDict
+from .connection_connections_response import ConnectionConnectionsResponse, ConnectionConnectionsResponseDict
+from .connection_connections_response_list_all_connections import (
+    ConnectionConnectionsResponseListAllConnections,
+    ConnectionConnectionsResponseListAllConnectionsDict,
+)
+from .connection_connections_response_update_connection import (
+    ConnectionConnectionsResponseUpdateConnection,
+    ConnectionConnectionsResponseUpdateConnectionDict,
+)
+from .connections_request import ConnectionsRequest, ConnectionsRequestDict
+from .connections_request_update_connection import (
+    ConnectionsRequestUpdateConnection,
+    ConnectionsRequestUpdateConnectionDict,
+)
+from .connections_response import ConnectionsResponse, ConnectionsResponseDict
+from .connections_response_list_all_connections import (
+    ConnectionsResponseListAllConnections,
+    ConnectionsResponseListAllConnectionsDict,
+)
+from .connections_response_update_connection import (
+    ConnectionsResponseUpdateConnection,
+    ConnectionsResponseUpdateConnectionDict,
+)
+from .contact import Contact, ContactDict
+from .contact_active_campaign_api_v3_contacts_api import (
+    ContactActiveCampaignApiV3ContactsApi,
+    ContactActiveCampaignApiV3ContactsApiDict,
+)
+from .contact_active_campaign_api_v3_fields_api import (
+    ContactActiveCampaignApiV3FieldsApi,
+    ContactActiveCampaignApiV3FieldsApiDict,
+)
+from .contact_active_campaign_api_v3_other_api import (
+    ContactActiveCampaignApiV3OtherApi,
+    ContactActiveCampaignApiV3OtherApiDict,
+)
+from .contact_automation import ContactAutomation, ContactAutomationDict
+from .contact_automation_contact_automations_request import (
+    ContactAutomationContactAutomationsRequest,
+    ContactAutomationContactAutomationsRequestDict,
+)
+from .contact_automation_contact_automations_response import (
+    ContactAutomationContactAutomationsResponse,
+    ContactAutomationContactAutomationsResponseDict,
+)
+from .contact_automation_contact_automations_response_list_all_contact_automations import (
+    ContactAutomationContactAutomationsResponseListAllContactAutomations,
+    ContactAutomationContactAutomationsResponseListAllContactAutomationsDict,
+)
+from .contact_automation_contact_automations_response_retrieve_a_contactautomation import (
+    ContactAutomationContactAutomationsResponseRetrieveAContactautomation,
+    ContactAutomationContactAutomationsResponseRetrieveAContactautomationDict,
+)
+from .contact_automation_contacts_contact_automations_response import (
+    ContactAutomationContactsContactAutomationsResponse,
+    ContactAutomationContactsContactAutomationsResponseDict,
+)
+from .contact_automations403_error import ContactAutomations403Error, ContactAutomations403ErrorDict
+from .contact_automations403_error_model import ContactAutomations403ErrorModel, ContactAutomations403ErrorModelDict
+from .contact_automations404_error import ContactAutomations404Error, ContactAutomations404ErrorDict
+from .contact_automations404_error_retrieve_a_contactautomation import (
+    ContactAutomations404ErrorRetrieveAContactautomation,
+    ContactAutomations404ErrorRetrieveAContactautomationDict,
+)
+from .contact_automations_request import ContactAutomationsRequest, ContactAutomationsRequestDict
+from .contact_automations_response import ContactAutomationsResponse, ContactAutomationsResponseDict
+from .contact_automations_response_list_all_contact_automations import (
+    ContactAutomationsResponseListAllContactAutomations,
+    ContactAutomationsResponseListAllContactAutomationsDict,
+)
+from .contact_automations_response_retrieve_a_contactautomation import (
+    ContactAutomationsResponseRetrieveAContactautomation,
+    ContactAutomationsResponseRetrieveAContactautomationDict,
+)
+from .contact_contact_automations_response import (
+    ContactContactAutomationsResponse,
+    ContactContactAutomationsResponseDict,
+)
+from .contact_contact_lists_response import ContactContactListsResponse, ContactContactListsResponseDict
+from .contact_contact_sync_request import ContactContactSyncRequest, ContactContactSyncRequestDict
+from .contact_contact_sync_response import ContactContactSyncResponse, ContactContactSyncResponseDict
+from .contact_contacts_contact_deals_response import (
+    ContactContactsContactDealsResponse,
+    ContactContactsContactDealsResponseDict,
+)
+from .contact_contacts_request import ContactContactsRequest, ContactContactsRequestDict
+from .contact_contacts_response import ContactContactsResponse, ContactContactsResponseDict
+from .contact_contacts_response_get_contact import (
+    ContactContactsResponseGetContact,
+    ContactContactsResponseGetContactDict,
+)
+from .contact_contacts_response_list_all_contacts import (
+    ContactContactsResponseListAllContacts,
+    ContactContactsResponseListAllContactsDict,
+)
+from .contact_contacts_response_list_all_contacts_with_score_values import (
+    ContactContactsResponseListAllContactsWithScoreValues,
+    ContactContactsResponseListAllContactsWithScoreValuesDict,
+)
+from .contact_contacts_response_update_a_contact_new import (
+    ContactContactsResponseUpdateAContactNew,
+    ContactContactsResponseUpdateAContactNewDict,
+)
+from .contact_create_fail import ContactCreateFail, ContactCreateFailDict
+from .contact_datum import ContactDatum, ContactDatumDict
+from .contact_deal import ContactDeal, ContactDealDict
+from .contact_deal_contact_deals_request import ContactDealContactDealsRequest, ContactDealContactDealsRequestDict
+from .contact_deal_contact_deals_request_update_a_secondary_contact import (
+    ContactDealContactDealsRequestUpdateASecondaryContact,
+    ContactDealContactDealsRequestUpdateASecondaryContactDict,
+)
+from .contact_deal_contact_deals_response import ContactDealContactDealsResponse, ContactDealContactDealsResponseDict
+from .contact_deal_contact_deals_response_list_all_secondary_contacts import (
+    ContactDealContactDealsResponseListAllSecondaryContacts,
+    ContactDealContactDealsResponseListAllSecondaryContactsDict,
+)
+from .contact_deal_contact_deals_response_retrieve_a_secondary_contact import (
+    ContactDealContactDealsResponseRetrieveASecondaryContact,
+    ContactDealContactDealsResponseRetrieveASecondaryContactDict,
+)
+from .contact_deal_contact_deals_response_update_a_secondary_contact_with_deals import (
+    ContactDealContactDealsResponseUpdateASecondaryContactWithDeals,
+    ContactDealContactDealsResponseUpdateASecondaryContactWithDealsDict,
+)
+from .contact_deals404_error import ContactDeals404Error, ContactDeals404ErrorDict
+from .contact_deals404_error_model import ContactDeals404ErrorModel, ContactDeals404ErrorModelDict
+from .contact_deals422_error import ContactDeals422Error, ContactDeals422ErrorDict
+from .contact_deals422_error_model import ContactDeals422ErrorModel, ContactDeals422ErrorModelDict
+from .contact_deals_request import ContactDealsRequest, ContactDealsRequestDict
+from .contact_deals_request_update_a_secondary_contact import (
+    ContactDealsRequestUpdateASecondaryContact,
+    ContactDealsRequestUpdateASecondaryContactDict,
+)
+from .contact_deals_response import ContactDealsResponse, ContactDealsResponseDict
+from .contact_deals_response_list_all_secondary_contacts import (
+    ContactDealsResponseListAllSecondaryContacts,
+    ContactDealsResponseListAllSecondaryContactsDict,
+)
+from .contact_deals_response_retrieve_a_secondary_contact import (
+    ContactDealsResponseRetrieveASecondaryContact,
+    ContactDealsResponseRetrieveASecondaryContactDict,
+)
+from .contact_deals_response_update_a_secondary_contact_with_deals import (
+    ContactDealsResponseUpdateASecondaryContactWithDeals,
+    ContactDealsResponseUpdateASecondaryContactWithDealsDict,
+)
+from .contact_deals_response_with_errors import ContactDealsResponseWithErrors, ContactDealsResponseWithErrorsDict
+from .contact_field_values_response import ContactFieldValuesResponse, ContactFieldValuesResponseDict
+from .contact_goal import ContactGoal, ContactGoalDict
+from .contact_list import ContactList, ContactListDict
+from .contact_list_contact_lists_request import ContactListContactListsRequest, ContactListContactListsRequestDict
+from .contact_list_contact_lists_response import ContactListContactListsResponse, ContactListContactListsResponseDict
+from .contact_list_contacts_contact_lists_response import (
+    ContactListContactsContactListsResponse,
+    ContactListContactsContactListsResponseDict,
+)
+from .contact_lists_request import ContactListsRequest, ContactListsRequestDict
+from .contact_lists_response import ContactListsResponse, ContactListsResponseDict
+from .contact_message import ContactMessage, ContactMessageDict
+from .contact_note import ContactNote, ContactNoteDict
+from .contact_read_simple import ContactReadSimple, ContactReadSimpleDict
+from .contact_sync_request import ContactSyncRequest, ContactSyncRequestDict
+from .contact_sync_response import ContactSyncResponse, ContactSyncResponseDict
+from .contact_tag import ContactTag, ContactTagDict
+from .contact_tag_contact_tags_response import ContactTagContactTagsResponse, ContactTagContactTagsResponseDict
+from .contact_tag_whats_app_flows_api import ContactTagWhatsAppFlowsApi, ContactTagWhatsAppFlowsApiDict
+from .contact_tags404_error import ContactTags404Error, ContactTags404ErrorDict
+from .contact_tags404_error_create_contact_tag import (
+    ContactTags404ErrorCreateContactTag,
+    ContactTags404ErrorCreateContactTagDict,
+)
+from .contact_tags404_error_remove_a_contacts_tag import (
+    ContactTags404ErrorRemoveAContactsTag,
+    ContactTags404ErrorRemoveAContactsTagDict,
+)
+from .contact_tags404_error_remove_a_contacts_tag_model import (
+    ContactTags404ErrorRemoveAContactsTagModel,
+    ContactTags404ErrorRemoveAContactsTagModelDict,
+)
+from .contact_tags422_error import ContactTags422Error, ContactTags422ErrorDict
+from .contact_tags422_error_create_contact_tag import (
+    ContactTags422ErrorCreateContactTag,
+    ContactTags422ErrorCreateContactTagDict,
+)
+from .contact_tags_request import ContactTagsRequest, ContactTagsRequestDict
+from .contact_tags_response import ContactTagsResponse, ContactTagsResponseDict
+from .contacts404_error import Contacts404Error, Contacts404ErrorDict
+from .contacts404_error_model import Contacts404ErrorModel, Contacts404ErrorModelDict
+from .contacts422_error import Contacts422Error, Contacts422ErrorDict
+from .contacts422_error_create_a_new_contact import (
+    Contacts422ErrorCreateANewContact,
+    Contacts422ErrorCreateANewContactDict,
+)
+from .contacts_account_contacts404_error import ContactsAccountContacts404Error, ContactsAccountContacts404ErrorDict
+from .contacts_account_contacts404_error_retrieve_contact_account_contacts import (
+    ContactsAccountContacts404ErrorRetrieveContactAccountContacts,
+    ContactsAccountContacts404ErrorRetrieveContactAccountContactsDict,
+)
+from .contacts_account_contacts_response import ContactsAccountContactsResponse, ContactsAccountContactsResponseDict
+from .contacts_automation_entry_counts404_error import (
+    ContactsAutomationEntryCounts404Error,
+    ContactsAutomationEntryCounts404ErrorDict,
+)
+from .contacts_automation_entry_counts404_error_retrieve_contact_automation_entry_counts import (
+    ContactsAutomationEntryCounts404ErrorRetrieveContactAutomationEntryCounts,
+    ContactsAutomationEntryCounts404ErrorRetrieveContactAutomationEntryCountsDict,
+)
+from .contacts_automation_entry_counts_response import (
+    ContactsAutomationEntryCountsResponse,
+    ContactsAutomationEntryCountsResponseDict,
+)
+from .contacts_bounce_logs404_error import ContactsBounceLogs404Error, ContactsBounceLogs404ErrorDict
+from .contacts_bounce_logs404_error_retrieve_contact_bounce_logs import (
+    ContactsBounceLogs404ErrorRetrieveContactBounceLogs,
+    ContactsBounceLogs404ErrorRetrieveContactBounceLogsDict,
+)
+from .contacts_bounce_logs_response import ContactsBounceLogsResponse, ContactsBounceLogsResponseDict
+from .contacts_contact_automations404_error import (
+    ContactsContactAutomations404Error,
+    ContactsContactAutomations404ErrorDict,
+)
+from .contacts_contact_automations404_error_list_all_contactautomations_for_contact import (
+    ContactsContactAutomations404ErrorListAllContactautomationsForContact,
+    ContactsContactAutomations404ErrorListAllContactautomationsForContactDict,
+)
+from .contacts_contact_automations_response import (
+    ContactsContactAutomationsResponse,
+    ContactsContactAutomationsResponseDict,
+)
+from .contacts_contact_data404_error import ContactsContactData404Error, ContactsContactData404ErrorDict
+from .contacts_contact_data404_error_retrieve_contact_data import (
+    ContactsContactData404ErrorRetrieveContactData,
+    ContactsContactData404ErrorRetrieveContactDataDict,
+)
+from .contacts_contact_data_response import ContactsContactDataResponse, ContactsContactDataResponseDict
+from .contacts_contact_deals404_error import ContactsContactDeals404Error, ContactsContactDeals404ErrorDict
+from .contacts_contact_deals404_error_retrieve_contact_deals_list import (
+    ContactsContactDeals404ErrorRetrieveContactDealsList,
+    ContactsContactDeals404ErrorRetrieveContactDealsListDict,
+)
+from .contacts_contact_deals_response import ContactsContactDealsResponse, ContactsContactDealsResponseDict
+from .contacts_contact_goals404_error import ContactsContactGoals404Error, ContactsContactGoals404ErrorDict
+from .contacts_contact_goals404_error_retrieve_contact_goals import (
+    ContactsContactGoals404ErrorRetrieveContactGoals,
+    ContactsContactGoals404ErrorRetrieveContactGoalsDict,
+)
+from .contacts_contact_goals_response import ContactsContactGoalsResponse, ContactsContactGoalsResponseDict
+from .contacts_contact_lists404_error import ContactsContactLists404Error, ContactsContactLists404ErrorDict
+from .contacts_contact_lists404_error_retrieve_contact_list_memberships import (
+    ContactsContactLists404ErrorRetrieveContactListMemberships,
+    ContactsContactLists404ErrorRetrieveContactListMembershipsDict,
+)
+from .contacts_contact_lists_response import ContactsContactListsResponse, ContactsContactListsResponseDict
+from .contacts_contact_logs404_error import ContactsContactLogs404Error, ContactsContactLogs404ErrorDict
+from .contacts_contact_logs404_error_retrieve_contact_logs import (
+    ContactsContactLogs404ErrorRetrieveContactLogs,
+    ContactsContactLogs404ErrorRetrieveContactLogsDict,
+)
+from .contacts_contact_logs_response import ContactsContactLogsResponse, ContactsContactLogsResponseDict
+from .contacts_deals404_error import ContactsDeals404Error, ContactsDeals404ErrorDict
+from .contacts_deals404_error_retrieve_contact_deals import (
+    ContactsDeals404ErrorRetrieveContactDeals,
+    ContactsDeals404ErrorRetrieveContactDealsDict,
+)
+from .contacts_deals_response import ContactsDealsResponse, ContactsDealsResponseDict
+from .contacts_field_values404_error import ContactsFieldValues404Error, ContactsFieldValues404ErrorDict
+from .contacts_field_values404_error_retrieve_contact_field_values import (
+    ContactsFieldValues404ErrorRetrieveContactFieldValues,
+    ContactsFieldValues404ErrorRetrieveContactFieldValuesDict,
+)
+from .contacts_field_values_response import ContactsFieldValuesResponse, ContactsFieldValuesResponseDict
+from .contacts_geo_ips404_error import ContactsGeoIps404Error, ContactsGeoIps404ErrorDict
+from .contacts_geo_ips404_error_retrieve_contact_geo_ips import (
+    ContactsGeoIps404ErrorRetrieveContactGeoIps,
+    ContactsGeoIps404ErrorRetrieveContactGeoIpsDict,
+)
+from .contacts_geo_ips_response import ContactsGeoIpsResponse, ContactsGeoIpsResponseDict
+from .contacts_notes404_error import ContactsNotes404Error, ContactsNotes404ErrorDict
+from .contacts_notes404_error_retrieve_contact_notes import (
+    ContactsNotes404ErrorRetrieveContactNotes,
+    ContactsNotes404ErrorRetrieveContactNotesDict,
+)
+from .contacts_notes_response import ContactsNotesResponse, ContactsNotesResponseDict
+from .contacts_organization404_error import ContactsOrganization404Error, ContactsOrganization404ErrorDict
+from .contacts_organization404_error_retrieve_contact_organization import (
+    ContactsOrganization404ErrorRetrieveContactOrganization,
+    ContactsOrganization404ErrorRetrieveContactOrganizationDict,
+)
+from .contacts_organization_response import ContactsOrganizationResponse, ContactsOrganizationResponseDict
+from .contacts_plus_append404_error import ContactsPlusAppend404Error, ContactsPlusAppend404ErrorDict
+from .contacts_plus_append404_error_retrieve_contact_plus_append import (
+    ContactsPlusAppend404ErrorRetrieveContactPlusAppend,
+    ContactsPlusAppend404ErrorRetrieveContactPlusAppendDict,
+)
+from .contacts_plus_append_response import ContactsPlusAppendResponse, ContactsPlusAppendResponseDict
+from .contacts_request import ContactsRequest, ContactsRequestDict
+from .contacts_request_update_a_contact_new import (
+    ContactsRequestUpdateAContactNew,
+    ContactsRequestUpdateAContactNewDict,
+)
+from .contacts_response import ContactsResponse, ContactsResponseDict
+from .contacts_response_get_contact import ContactsResponseGetContact, ContactsResponseGetContactDict
+from .contacts_response_list_all_contacts import ContactsResponseListAllContacts, ContactsResponseListAllContactsDict
+from .contacts_response_list_all_contacts_with_score_values import (
+    ContactsResponseListAllContactsWithScoreValues,
+    ContactsResponseListAllContactsWithScoreValuesDict,
+)
+from .contacts_response_update_a_contact_new import (
+    ContactsResponseUpdateAContactNew,
+    ContactsResponseUpdateAContactNewDict,
+)
+from .contacts_score_values404_error import ContactsScoreValues404Error, ContactsScoreValues404ErrorDict
+from .contacts_score_values404_error_retrieve_a_contacts_score_value import (
+    ContactsScoreValues404ErrorRetrieveAContactsScoreValue,
+    ContactsScoreValues404ErrorRetrieveAContactsScoreValueDict,
+)
+from .contacts_score_values_response import ContactsScoreValuesResponse, ContactsScoreValuesResponseDict
+from .contacts_tracking_logs404_error import ContactsTrackingLogs404Error, ContactsTrackingLogs404ErrorDict
+from .contacts_tracking_logs404_error_retrieve_contact_tracking_logs import (
+    ContactsTrackingLogs404ErrorRetrieveContactTrackingLogs,
+    ContactsTrackingLogs404ErrorRetrieveContactTrackingLogsDict,
+)
+from .contacts_tracking_logs_response import ContactsTrackingLogsResponse, ContactsTrackingLogsResponseDict
+from .contacts_tracking_logs_response_get_contacts_tracking_logsevents import (
+    ContactsTrackingLogsResponseGetContactsTrackingLogsevents,
+    ContactsTrackingLogsResponseGetContactsTrackingLogseventsDict,
+)
+from .content_editor_markup404_error import ContentEditorMarkup404Error, ContentEditorMarkup404ErrorDict
+from .content_editor_markup404_error_get_editor_markup import (
+    ContentEditorMarkup404ErrorGetEditorMarkup,
+    ContentEditorMarkup404ErrorGetEditorMarkupDict,
+)
+from .content_editor_markup_response import ContentEditorMarkupResponse, ContentEditorMarkupResponseDict
+from .conversation_edit import ConversationEdit, ConversationEditDict
+from .conversation_read_simple import ConversationReadSimple, ConversationReadSimpleDict
+from .conversation_tag import ConversationTag, ConversationTagDict
+from .create_account_request import CreateAccountRequest, CreateAccountRequestDict
+from .create_custom_instruction_request import CreateCustomInstructionRequest, CreateCustomInstructionRequestDict
+from .create_custom_instruction_response import CreateCustomInstructionResponse, CreateCustomInstructionResponseDict
+from .create_profile_request import CreateProfileRequest, CreateProfileRequestDict
+from .create_profile_response import CreateProfileResponse, CreateProfileResponseDict
+from .credits_response import CreditsResponse, CreditsResponseDict
+from .currencies import Currencies, CurrenciesDict
+from .custom_instruction_list_response import CustomInstructionListResponse, CustomInstructionListResponseDict
+from .custom_instruction_response import CustomInstructionResponse, CustomInstructionResponseDict
+from .custom_objects_records400_error import CustomObjectsRecords400Error, CustomObjectsRecords400ErrorDict
+from .custom_objects_records400_error_model import (
+    CustomObjectsRecords400ErrorModel,
+    CustomObjectsRecords400ErrorModelDict,
+)
+from .custom_objects_records404_error import CustomObjectsRecords404Error, CustomObjectsRecords404ErrorDict
+from .custom_objects_records404_error_list_records_created_from_a_schema import (
+    CustomObjectsRecords404ErrorListRecordsCreatedFromASchema,
+    CustomObjectsRecords404ErrorListRecordsCreatedFromASchemaDict,
+)
+from .custom_objects_records422_error import CustomObjectsRecords422Error, CustomObjectsRecords422ErrorDict
+from .custom_objects_records422_error_create_or_update_record import (
+    CustomObjectsRecords422ErrorCreateOrUpdateRecord,
+    CustomObjectsRecords422ErrorCreateOrUpdateRecordDict,
+)
+from .custom_objects_records_external400_error import (
+    CustomObjectsRecordsExternal400Error,
+    CustomObjectsRecordsExternal400ErrorDict,
+)
+from .custom_objects_records_external400_error_delete_a_record_by_external_id import (
+    CustomObjectsRecordsExternal400ErrorDeleteARecordByExternalId,
+    CustomObjectsRecordsExternal400ErrorDeleteARecordByExternalIdDict,
+)
+from .custom_objects_records_request import CustomObjectsRecordsRequest, CustomObjectsRecordsRequestDict
+from .custom_objects_records_response import CustomObjectsRecordsResponse, CustomObjectsRecordsResponseDict
+from .custom_objects_records_response_create_or_update_record import (
+    CustomObjectsRecordsResponseCreateOrUpdateRecord,
+    CustomObjectsRecordsResponseCreateOrUpdateRecordDict,
+)
+from .custom_objects_records_response_get_a_single_record import (
+    CustomObjectsRecordsResponseGetASingleRecord,
+    CustomObjectsRecordsResponseGetASingleRecordDict,
+)
+from .custom_objects_schemas404_error import CustomObjectsSchemas404Error, CustomObjectsSchemas404ErrorDict
+from .custom_objects_schemas404_error_model import (
+    CustomObjectsSchemas404ErrorModel,
+    CustomObjectsSchemas404ErrorModelDict,
+)
+from .custom_objects_schemas422_error import CustomObjectsSchemas422Error, CustomObjectsSchemas422ErrorDict
+from .custom_objects_schemas422_error_update_a_schema import (
+    CustomObjectsSchemas422ErrorUpdateASchema,
+    CustomObjectsSchemas422ErrorUpdateASchemaDict,
+)
+from .custom_objects_schemas_child_response import (
+    CustomObjectsSchemasChildResponse,
+    CustomObjectsSchemasChildResponseDict,
+)
+from .custom_objects_schemas_fields_response import (
+    CustomObjectsSchemasFieldsResponse,
+    CustomObjectsSchemasFieldsResponseDict,
+)
+from .custom_objects_schemas_public_request import (
+    CustomObjectsSchemasPublicRequest,
+    CustomObjectsSchemasPublicRequestDict,
+)
+from .custom_objects_schemas_public_response import (
+    CustomObjectsSchemasPublicResponse,
+    CustomObjectsSchemasPublicResponseDict,
+)
+from .custom_objects_schemas_request import CustomObjectsSchemasRequest, CustomObjectsSchemasRequestDict
+from .custom_objects_schemas_request_update_a_schema import (
+    CustomObjectsSchemasRequestUpdateASchema,
+    CustomObjectsSchemasRequestUpdateASchemaDict,
+)
+from .custom_objects_schemas_response import CustomObjectsSchemasResponse, CustomObjectsSchemasResponseDict
+from .custom_objects_schemas_response_update_a_schema import (
+    CustomObjectsSchemasResponseUpdateASchema,
+    CustomObjectsSchemasResponseUpdateASchemaDict,
+)
+from .custom_objects_schemas_response_with_schema import (
+    CustomObjectsSchemasResponseWithSchema,
+    CustomObjectsSchemasResponseWithSchemaDict,
+)
+from .data import Data, DataDict
+from .deal import Deal, DealDict
+from .deal_active_campaign_api_v3_deals_api import DealActiveCampaignApiV3DealsApi, DealActiveCampaignApiV3DealsApiDict
+from .deal_contact_deals_response import DealContactDealsResponse, DealContactDealsResponseDict
+from .deal_contacts_contact_deals_response import DealContactsContactDealsResponse, DealContactsContactDealsResponseDict
+from .deal_contacts_deals_response import DealContactsDealsResponse, DealContactsDealsResponseDict
+from .deal_custom_field_data404_error import DealCustomFieldData404Error, DealCustomFieldData404ErrorDict
+from .deal_custom_field_data404_error_model import (
+    DealCustomFieldData404ErrorModel,
+    DealCustomFieldData404ErrorModelDict,
+)
+from .deal_custom_field_data422_error import DealCustomFieldData422Error, DealCustomFieldData422ErrorDict
+from .deal_custom_field_data422_error_update_a_custom_deal_field_value import (
+    DealCustomFieldData422ErrorUpdateACustomDealFieldValue,
+    DealCustomFieldData422ErrorUpdateACustomDealFieldValueDict,
+)
+from .deal_custom_field_data_bulk_create_request import (
+    DealCustomFieldDataBulkCreateRequest,
+    DealCustomFieldDataBulkCreateRequestDict,
+)
+from .deal_custom_field_data_bulk_create_response import (
+    DealCustomFieldDataBulkCreateResponse,
+    DealCustomFieldDataBulkCreateResponseDict,
+)
+from .deal_custom_field_data_bulk_update_request import (
+    DealCustomFieldDataBulkUpdateRequest,
+    DealCustomFieldDataBulkUpdateRequestDict,
+)
+from .deal_custom_field_data_bulk_update_response import (
+    DealCustomFieldDataBulkUpdateResponse,
+    DealCustomFieldDataBulkUpdateResponseDict,
+)
+from .deal_custom_field_data_request import DealCustomFieldDataRequest, DealCustomFieldDataRequestDict
+from .deal_custom_field_data_request_update_a_custom_deal_field_value import (
+    DealCustomFieldDataRequestUpdateACustomDealFieldValue,
+    DealCustomFieldDataRequestUpdateACustomDealFieldValueDict,
+)
+from .deal_custom_field_data_response import DealCustomFieldDataResponse, DealCustomFieldDataResponseDict
+from .deal_custom_field_data_response_create_custom_deal_field_value import (
+    DealCustomFieldDataResponseCreateCustomDealFieldValue,
+    DealCustomFieldDataResponseCreateCustomDealFieldValueDict,
+)
+from .deal_custom_field_data_response_create_custom_deal_field_value_with_errors_as_error_list import (
+    DealCustomFieldDataResponseCreateCustomDealFieldValueWithErrorsAsErrorList,
+    DealCustomFieldDataResponseCreateCustomDealFieldValueWithErrorsAsErrorListDict,
+)
+from .deal_custom_field_data_response_delete_a_custom_deal_field_data import (
+    DealCustomFieldDataResponseDeleteACustomDealFieldData,
+    DealCustomFieldDataResponseDeleteACustomDealFieldDataDict,
+)
+from .deal_custom_field_data_response_list_all_custom_fielddata_field_values import (
+    DealCustomFieldDataResponseListAllCustomFielddataFieldValues,
+    DealCustomFieldDataResponseListAllCustomFielddataFieldValuesDict,
+)
+from .deal_custom_field_datum import DealCustomFieldDatum, DealCustomFieldDatumDict
+from .deal_custom_field_datum_deal_custom_field_data_request import (
+    DealCustomFieldDatumDealCustomFieldDataRequest,
+    DealCustomFieldDatumDealCustomFieldDataRequestDict,
+)
+from .deal_custom_field_datum_deal_custom_field_data_response import (
+    DealCustomFieldDatumDealCustomFieldDataResponse,
+    DealCustomFieldDatumDealCustomFieldDataResponseDict,
+)
+from .deal_custom_field_meta404_error import DealCustomFieldMeta404Error, DealCustomFieldMeta404ErrorDict
+from .deal_custom_field_meta404_error_model import (
+    DealCustomFieldMeta404ErrorModel,
+    DealCustomFieldMeta404ErrorModelDict,
+)
+from .deal_custom_field_meta_request import DealCustomFieldMetaRequest, DealCustomFieldMetaRequestDict
+from .deal_custom_field_meta_request_update_a_custom_deal_field_meta import (
+    DealCustomFieldMetaRequestUpdateACustomDealFieldMeta,
+    DealCustomFieldMetaRequestUpdateACustomDealFieldMetaDict,
+)
+from .deal_custom_field_meta_response import DealCustomFieldMetaResponse, DealCustomFieldMetaResponseDict
+from .deal_custom_field_meta_response_delete_a_custom_deal_field_meta import (
+    DealCustomFieldMetaResponseDeleteACustomDealFieldMeta,
+    DealCustomFieldMetaResponseDeleteACustomDealFieldMetaDict,
+)
+from .deal_custom_field_meta_response_retrieve_all_custom_deal_field_meta import (
+    DealCustomFieldMetaResponseRetrieveAllCustomDealFieldMeta,
+    DealCustomFieldMetaResponseRetrieveAllCustomDealFieldMetaDict,
+)
+from .deal_custom_field_metum import DealCustomFieldMetum, DealCustomFieldMetumDict
+from .deal_custom_field_metum_deal_custom_field_meta_request import (
+    DealCustomFieldMetumDealCustomFieldMetaRequest,
+    DealCustomFieldMetumDealCustomFieldMetaRequestDict,
+)
+from .deal_custom_field_metum_deal_custom_field_meta_response import (
+    DealCustomFieldMetumDealCustomFieldMetaResponse,
+    DealCustomFieldMetumDealCustomFieldMetaResponseDict,
+)
+from .deal_custom_field_metum_deal_custom_field_meta_response_retrieve_all_custom_deal_field_meta import (
+    DealCustomFieldMetumDealCustomFieldMetaResponseRetrieveAllCustomDealFieldMeta,
+    DealCustomFieldMetumDealCustomFieldMetaResponseRetrieveAllCustomDealFieldMetaDict,
+)
+from .deal_deal_stages_deals_request import DealDealStagesDealsRequest, DealDealStagesDealsRequestDict
+from .deal_deal_stages_deals_response import DealDealStagesDealsResponse, DealDealStagesDealsResponseDict
+from .deal_deal_tasktypes_deal_tasks_response import (
+    DealDealTasktypesDealTasksResponse,
+    DealDealTasktypesDealTasksResponseDict,
+)
+from .deal_deals_bulk_update_request import DealDealsBulkUpdateRequest, DealDealsBulkUpdateRequestDict
+from .deal_deals_notes_response import DealDealsNotesResponse, DealDealsNotesResponseDict
+from .deal_deals_notes_response_update_a_deal_note import (
+    DealDealsNotesResponseUpdateADealNote,
+    DealDealsNotesResponseUpdateADealNoteDict,
+)
+from .deal_deals_request import DealDealsRequest, DealDealsRequestDict
+from .deal_deals_response import DealDealsResponse, DealDealsResponseDict
+from .deal_deals_response_retrieve_a_deal import DealDealsResponseRetrieveADeal, DealDealsResponseRetrieveADealDict
+from .deal_group import DealGroup, DealGroupDict
+from .deal_group_deal_group_get_inaccessible_deal_groups_response import (
+    DealGroupDealGroupGetInaccessibleDealGroupsResponse,
+    DealGroupDealGroupGetInaccessibleDealGroupsResponseDict,
+)
+from .deal_group_deal_groups_request import DealGroupDealGroupsRequest, DealGroupDealGroupsRequestDict
+from .deal_group_deal_groups_response import DealGroupDealGroupsResponse, DealGroupDealGroupsResponseDict
+from .deal_group_deal_groups_response_update_a_pipeline import (
+    DealGroupDealGroupsResponseUpdateAPipeline,
+    DealGroupDealGroupsResponseUpdateAPipelineDict,
+)
+from .deal_group_get_inaccessible_deal_groups422_error import (
+    DealGroupGetInaccessibleDealGroups422Error,
+    DealGroupGetInaccessibleDealGroups422ErrorDict,
+)
+from .deal_group_get_inaccessible_deal_groups422_error_retrieve_inaccessible_pipelines_by_user import (
+    DealGroupGetInaccessibleDealGroups422ErrorRetrieveInaccessiblePipelinesByUser,
+    DealGroupGetInaccessibleDealGroups422ErrorRetrieveInaccessiblePipelinesByUserDict,
+)
+from .deal_group_get_inaccessible_deal_groups_response import (
+    DealGroupGetInaccessibleDealGroupsResponse,
+    DealGroupGetInaccessibleDealGroupsResponseDict,
+)
+from .deal_group_user import DealGroupUser, DealGroupUserDict
+from .deal_group_with_cdate import DealGroupWithCdate, DealGroupWithCdateDict
+from .deal_groups_request import DealGroupsRequest, DealGroupsRequestDict
+from .deal_groups_request_update_a_pipeline import (
+    DealGroupsRequestUpdateAPipeline,
+    DealGroupsRequestUpdateAPipelineDict,
+)
+from .deal_groups_response import DealGroupsResponse, DealGroupsResponseDict
+from .deal_groups_response_list_all_pipelines import (
+    DealGroupsResponseListAllPipelines,
+    DealGroupsResponseListAllPipelinesDict,
+)
+from .deal_groups_response_retrieve_a_pipeline import (
+    DealGroupsResponseRetrieveAPipeline,
+    DealGroupsResponseRetrieveAPipelineDict,
+)
+from .deal_groups_response_update_a_pipeline import (
+    DealGroupsResponseUpdateAPipeline,
+    DealGroupsResponseUpdateAPipelineDict,
+)
+from .deal_role import DealRole, DealRoleDict
+from .deal_roles_request import DealRolesRequest, DealRolesRequestDict
+from .deal_roles_response import DealRolesResponse, DealRolesResponseDict
+from .deal_roles_response_create_a_deal_role import (
+    DealRolesResponseCreateADealRole,
+    DealRolesResponseCreateADealRoleDict,
+)
+from .deal_stage import DealStage, DealStageDict
+from .deal_stage_deal_stages_request import DealStageDealStagesRequest, DealStageDealStagesRequestDict
+from .deal_stage_deal_stages_request_update_a_deal_stage import (
+    DealStageDealStagesRequestUpdateADealStage,
+    DealStageDealStagesRequestUpdateADealStageDict,
+)
+from .deal_stage_deal_stages_response import DealStageDealStagesResponse, DealStageDealStagesResponseDict
+from .deal_stage_with_cdate_as_string import DealStageWithCdateAsString, DealStageWithCdateAsStringDict
+from .deal_stages_deals422_error import DealStagesDeals422Error, DealStagesDeals422ErrorDict
+from .deal_stages_deals422_error_move_deals_to_another_deal_stage import (
+    DealStagesDeals422ErrorMoveDealsToAnotherDealStage,
+    DealStagesDeals422ErrorMoveDealsToAnotherDealStageDict,
+)
+from .deal_stages_deals_request import DealStagesDealsRequest, DealStagesDealsRequestDict
+from .deal_stages_deals_response import DealStagesDealsResponse, DealStagesDealsResponseDict
+from .deal_stages_request import DealStagesRequest, DealStagesRequestDict
+from .deal_stages_request_update_a_deal_stage import (
+    DealStagesRequestUpdateADealStage,
+    DealStagesRequestUpdateADealStageDict,
+)
+from .deal_stages_response import DealStagesResponse, DealStagesResponseDict
+from .deal_stages_response_list_all_deal_stages import (
+    DealStagesResponseListAllDealStages,
+    DealStagesResponseListAllDealStagesDict,
+)
+from .deal_stages_response_retrieve_a_deal_stage import (
+    DealStagesResponseRetrieveADealStage,
+    DealStagesResponseRetrieveADealStageDict,
+)
+from .deal_task import DealTask, DealTaskDict
+from .deal_task_deal_tasks_request import DealTaskDealTasksRequest, DealTaskDealTasksRequestDict
+from .deal_task_deal_tasks_response import DealTaskDealTasksResponse, DealTaskDealTasksResponseDict
+from .deal_task_deal_tasks_response_get_task import (
+    DealTaskDealTasksResponseGetTask,
+    DealTaskDealTasksResponseGetTaskDict,
+)
+from .deal_task_deal_tasktypes_deal_tasks_request import (
+    DealTaskDealTasktypesDealTasksRequest,
+    DealTaskDealTasktypesDealTasksRequestDict,
+)
+from .deal_task_deal_tasktypes_deal_tasks_response import (
+    DealTaskDealTasktypesDealTasksResponse,
+    DealTaskDealTasktypesDealTasksResponseDict,
+)
+from .deal_tasks_request import DealTasksRequest, DealTasksRequestDict
+from .deal_tasks_request_update_task import DealTasksRequestUpdateTask, DealTasksRequestUpdateTaskDict
+from .deal_tasks_response import DealTasksResponse, DealTasksResponseDict
+from .deal_tasks_response_get_task import DealTasksResponseGetTask, DealTasksResponseGetTaskDict
+from .deal_tasktype import DealTasktype, DealTasktypeDict
+from .deal_tasktype_active_campaign_api_v3_tasks_api import (
+    DealTasktypeActiveCampaignApiV3TasksApi,
+    DealTasktypeActiveCampaignApiV3TasksApiDict,
+)
+from .deal_tasktype_deal_tasktypes_request import DealTasktypeDealTasktypesRequest, DealTasktypeDealTasktypesRequestDict
+from .deal_tasktype_deal_tasktypes_response import (
+    DealTasktypeDealTasktypesResponse,
+    DealTasktypeDealTasktypesResponseDict,
+)
+from .deal_tasktype_deal_tasktypes_response_list_all_deal_task_types import (
+    DealTasktypeDealTasktypesResponseListAllDealTaskTypes,
+    DealTasktypeDealTasktypesResponseListAllDealTaskTypesDict,
+)
+from .deal_tasktypes_deal_tasks_request import DealTasktypesDealTasksRequest, DealTasktypesDealTasksRequestDict
+from .deal_tasktypes_deal_tasks_response import DealTasktypesDealTasksResponse, DealTasktypesDealTasksResponseDict
+from .deal_tasktypes_request import DealTasktypesRequest, DealTasktypesRequestDict
+from .deal_tasktypes_request_update_a_deal_task_type import (
+    DealTasktypesRequestUpdateADealTaskType,
+    DealTasktypesRequestUpdateADealTaskTypeDict,
+)
+from .deal_tasktypes_response import DealTasktypesResponse, DealTasktypesResponseDict
+from .deal_tasktypes_response_list_all_deal_task_types import (
+    DealTasktypesResponseListAllDealTaskTypes,
+    DealTasktypesResponseListAllDealTaskTypesDict,
+)
+from .deals_bucket import DealsBucket, DealsBucketDict
+from .deals_bulk_update422_error import DealsBulkUpdate422Error, DealsBulkUpdate422ErrorDict
+from .deals_bulk_update422_error_bulk_update_deal_owners import (
+    DealsBulkUpdate422ErrorBulkUpdateDealOwners,
+    DealsBulkUpdate422ErrorBulkUpdateDealOwnersDict,
+)
+from .deals_bulk_update_request import DealsBulkUpdateRequest, DealsBulkUpdateRequestDict
+from .deals_bulk_update_response import DealsBulkUpdateResponse, DealsBulkUpdateResponseDict
+from .deals_bulk_update_response_bulk_update_deal_owners import (
+    DealsBulkUpdateResponseBulkUpdateDealOwners,
+    DealsBulkUpdateResponseBulkUpdateDealOwnersDict,
+)
+from .deals_notes_request import DealsNotesRequest, DealsNotesRequestDict
+from .deals_notes_request_update_a_deal_note import (
+    DealsNotesRequestUpdateADealNote,
+    DealsNotesRequestUpdateADealNoteDict,
+)
+from .deals_notes_response import DealsNotesResponse, DealsNotesResponseDict
+from .deals_notes_response_update_a_deal_note import (
+    DealsNotesResponseUpdateADealNote,
+    DealsNotesResponseUpdateADealNoteDict,
+)
+from .deals_request import DealsRequest, DealsRequestDict
+from .deals_request_update_a_deal_new import DealsRequestUpdateADealNew, DealsRequestUpdateADealNewDict
+from .deals_response import DealsResponse, DealsResponseDict
+from .deals_response_retrieve_a_deal import DealsResponseRetrieveADeal, DealsResponseRetrieveADealDict
+from .details import Details, DetailsDict
+from .document_download_url_response import DocumentDownloadUrlResponse, DocumentDownloadUrlResponseDict
+from .ecom_customer import EcomCustomer, EcomCustomerDict
+from .ecom_customer_ecom_customers_request import EcomCustomerEcomCustomersRequest, EcomCustomerEcomCustomersRequestDict
+from .ecom_customer_ecom_customers_response import (
+    EcomCustomerEcomCustomersResponse,
+    EcomCustomerEcomCustomersResponseDict,
+)
+from .ecom_customer_ecom_customers_response_get_customer import (
+    EcomCustomerEcomCustomersResponseGetCustomer,
+    EcomCustomerEcomCustomersResponseGetCustomerDict,
+)
+from .ecom_customer_with_total_revenue import EcomCustomerWithTotalRevenue, EcomCustomerWithTotalRevenueDict
+from .ecom_customers_request import EcomCustomersRequest, EcomCustomersRequestDict
+from .ecom_customers_request_update_customer import (
+    EcomCustomersRequestUpdateCustomer,
+    EcomCustomersRequestUpdateCustomerDict,
+)
+from .ecom_customers_response import EcomCustomersResponse, EcomCustomersResponseDict
+from .ecom_customers_response_get_customer import EcomCustomersResponseGetCustomer, EcomCustomersResponseGetCustomerDict
+from .ecom_customers_response_list_all_customers import (
+    EcomCustomersResponseListAllCustomers,
+    EcomCustomersResponseListAllCustomersDict,
+)
+from .ecom_customers_response_update_customer import (
+    EcomCustomersResponseUpdateCustomer,
+    EcomCustomersResponseUpdateCustomerDict,
+)
+from .ecom_order import EcomOrder, EcomOrderDict
+from .ecom_order_discount import EcomOrderDiscount, EcomOrderDiscountDict
+from .ecom_order_ecom_orders_request import EcomOrderEcomOrdersRequest, EcomOrderEcomOrdersRequestDict
+from .ecom_order_ecom_orders_response import EcomOrderEcomOrdersResponse, EcomOrderEcomOrdersResponseDict
+from .ecom_order_ecom_orders_response_get_order import (
+    EcomOrderEcomOrdersResponseGetOrder,
+    EcomOrderEcomOrdersResponseGetOrderDict,
+)
+from .ecom_order_ecom_orders_response_update_order import (
+    EcomOrderEcomOrdersResponseUpdateOrder,
+    EcomOrderEcomOrdersResponseUpdateOrderDict,
+)
+from .ecom_order_product import EcomOrderProduct, EcomOrderProductDict
+from .ecom_order_product_with_orderid import EcomOrderProductWithOrderid, EcomOrderProductWithOrderidDict
+from .ecom_order_products404_error import EcomOrderProducts404Error, EcomOrderProducts404ErrorDict
+from .ecom_order_products404_error_retrieve_an_ecomorderproduct import (
+    EcomOrderProducts404ErrorRetrieveAnEcomorderproduct,
+    EcomOrderProducts404ErrorRetrieveAnEcomorderproductDict,
+)
+from .ecom_order_products_response import EcomOrderProductsResponse, EcomOrderProductsResponseDict
+from .ecom_order_products_response_retrieve_an_ecomorderproduct import (
+    EcomOrderProductsResponseRetrieveAnEcomorderproduct,
+    EcomOrderProductsResponseRetrieveAnEcomorderproductDict,
+)
+from .ecom_orders_order_products_response import EcomOrdersOrderProductsResponse, EcomOrdersOrderProductsResponseDict
+from .ecom_orders_request import EcomOrdersRequest, EcomOrdersRequestDict
+from .ecom_orders_request_update_order import EcomOrdersRequestUpdateOrder, EcomOrdersRequestUpdateOrderDict
+from .ecom_orders_response import EcomOrdersResponse, EcomOrdersResponseDict
+from .ecom_orders_response_get_order import EcomOrdersResponseGetOrder, EcomOrdersResponseGetOrderDict
+from .ecom_orders_response_update_order import EcomOrdersResponseUpdateOrder, EcomOrdersResponseUpdateOrderDict
+from .entry import Entry, EntryDict
+from .error import Error, ErrorDict
+from .error_active_campaign_api_v3_custom_objects_api import (
+    ErrorActiveCampaignApiV3CustomObjectsApi,
+    ErrorActiveCampaignApiV3CustomObjectsApiDict,
+)
+from .error_active_campaign_api_v3_fields_api import (
+    ErrorActiveCampaignApiV3FieldsApi,
+    ErrorActiveCampaignApiV3FieldsApiDict,
+)
+from .error_active_campaign_api_v3_tasks_api import (
+    ErrorActiveCampaignApiV3TasksApi,
+    ErrorActiveCampaignApiV3TasksApiDict,
+)
+from .error_contact_tags404_error import ErrorContactTags404Error, ErrorContactTags404ErrorDict
+from .error_contact_tags422_error import ErrorContactTags422Error, ErrorContactTags422ErrorDict
+from .error_deal_custom_field_data_response import (
+    ErrorDealCustomFieldDataResponse,
+    ErrorDealCustomFieldDataResponseDict,
+)
+from .error_deal_stages_deals422_error import ErrorDealStagesDeals422Error, ErrorDealStagesDeals422ErrorDict
+from .error_detail import ErrorDetail, ErrorDetailDict
+from .error_detail_do import ErrorDetailDo, ErrorDetailDoDict
+from .error_group_members404_error import ErrorGroupMembers404Error, ErrorGroupMembers404ErrorDict
+from .error_lists_exclusions422_error import ErrorListsExclusions422Error, ErrorListsExclusions422ErrorDict
+from .error_response400_root_do import ErrorResponse400RootDo, ErrorResponse400RootDoDict
+from .error_response400_root_do_error import ErrorResponse400RootDoError, ErrorResponse400RootDoErrorDict
+from .error_response404_root_do import ErrorResponse404RootDo, ErrorResponse404RootDoDict
+from .error_response404_root_do_error import ErrorResponse404RootDoError, ErrorResponse404RootDoErrorDict
+from .error_response_root_do import ErrorResponseRootDo, ErrorResponseRootDoDict
+from .error_response_root_do_error import ErrorResponseRootDoError, ErrorResponseRootDoErrorDict
+from .error_response_root_do_error_segments_match_one_api import (
+    ErrorResponseRootDoErrorSegmentsMatchOneApi,
+    ErrorResponseRootDoErrorSegmentsMatchOneApiDict,
+)
+from .error_response_root_do_segments_match_one_api import (
+    ErrorResponseRootDoSegmentsMatchOneApi,
+    ErrorResponseRootDoSegmentsMatchOneApiDict,
+)
+from .error_source_do import ErrorSourceDo, ErrorSourceDoDict
+from .error_stripo_config422_error import ErrorStripoConfig422Error, ErrorStripoConfig422ErrorDict
+from .error_with_detail import ErrorWithDetail, ErrorWithDetailDict
+from .error_with_detail_without_status import ErrorWithDetailWithoutStatus, ErrorWithDetailWithoutStatusDict
+from .error_with_status import ErrorWithStatus, ErrorWithStatusDict
+from .event_request import EventRequest, EventRequestDict
+from .event_response import EventResponse, EventResponseDict
+from .event_tracking import EventTracking, EventTrackingDict
+from .event_tracking_event import EventTrackingEvent, EventTrackingEventDict
+from .event_tracking_event_event_tracking_events_response import (
+    EventTrackingEventEventTrackingEventsResponse,
+    EventTrackingEventEventTrackingEventsResponseDict,
+)
+from .event_tracking_events_request import EventTrackingEventsRequest, EventTrackingEventsRequestDict
+from .event_tracking_events_response import EventTrackingEventsResponse, EventTrackingEventsResponseDict
+from .event_tracking_request import EventTrackingRequest, EventTrackingRequestDict
+from .exclusion import Exclusion, ExclusionDict
+from .failure_detail import FailureDetail, FailureDetailDict
+from .failure_details_response import FailureDetailsResponse, FailureDetailsResponseDict
+from .failure_reason import FailureReason, FailureReasonDict
+from .field_account import FieldAccount, FieldAccountDict
+from .field_active_campaign_api_v3_bulk_import_api import (
+    FieldActiveCampaignApiV3BulkImportApi,
+    FieldActiveCampaignApiV3BulkImportApiDict,
+)
+from .field_active_campaign_api_v3_custom_objects_api import (
+    FieldActiveCampaignApiV3CustomObjectsApi,
+    FieldActiveCampaignApiV3CustomObjectsApiDict,
+)
+from .field_active_campaign_api_v3_fields_api import (
+    FieldActiveCampaignApiV3FieldsApi,
+    FieldActiveCampaignApiV3FieldsApiDict,
+)
+from .field_do import FieldDo, FieldDoDict
+from .field_do_segments_api import FieldDoSegmentsApi, FieldDoSegmentsApiDict
+from .field_fields_request import FieldFieldsRequest, FieldFieldsRequestDict
+from .field_fields_response import FieldFieldsResponse, FieldFieldsResponseDict
+from .field_fields_response_retrieve_a_custom_field_contact import (
+    FieldFieldsResponseRetrieveACustomFieldContact,
+    FieldFieldsResponseRetrieveACustomFieldContactDict,
+)
+from .field_fields_response_update_a_field import FieldFieldsResponseUpdateAField, FieldFieldsResponseUpdateAFieldDict
+from .field_model import FieldModel, FieldModelDict
+from .field_option import FieldOption, FieldOptionDict
+from .field_option_bulk422_error import FieldOptionBulk422Error, FieldOptionBulk422ErrorDict
+from .field_option_bulk422_error_create_custom_field_options import (
+    FieldOptionBulk422ErrorCreateCustomFieldOptions,
+    FieldOptionBulk422ErrorCreateCustomFieldOptionsDict,
+)
+from .field_option_bulk_request import FieldOptionBulkRequest, FieldOptionBulkRequestDict
+from .field_option_bulk_response import FieldOptionBulkResponse, FieldOptionBulkResponseDict
+from .field_rel import FieldRel, FieldRelDict
+from .field_rel_field_rels_request import FieldRelFieldRelsRequest, FieldRelFieldRelsRequestDict
+from .field_rel_field_rels_response import FieldRelFieldRelsResponse, FieldRelFieldRelsResponseDict
+from .field_rels403_error import FieldRels403Error, FieldRels403ErrorDict
+from .field_rels403_error_model import FieldRels403ErrorModel, FieldRels403ErrorModelDict
+from .field_rels_request import FieldRelsRequest, FieldRelsRequestDict
+from .field_rels_response import FieldRelsResponse, FieldRelsResponseDict
+from .field_schema import FieldSchema, FieldSchemaDict
+from .field_schema_custom_objects_schemas_child_response import (
+    FieldSchemaCustomObjectsSchemasChildResponse,
+    FieldSchemaCustomObjectsSchemasChildResponseDict,
+)
+from .field_schema_custom_objects_schemas_public_response import (
+    FieldSchemaCustomObjectsSchemasPublicResponse,
+    FieldSchemaCustomObjectsSchemasPublicResponseDict,
+)
+from .field_value import FieldValue, FieldValueDict
+from .field_value_active_campaign_api_v3_fields_api import (
+    FieldValueActiveCampaignApiV3FieldsApi,
+    FieldValueActiveCampaignApiV3FieldsApiDict,
+)
+from .field_value_contact_sync_response import FieldValueContactSyncResponse, FieldValueContactSyncResponseDict
+from .field_value_contacts_field_values_response import (
+    FieldValueContactsFieldValuesResponse,
+    FieldValueContactsFieldValuesResponseDict,
+)
+from .field_value_contacts_response import FieldValueContactsResponse, FieldValueContactsResponseDict
+from .field_value_field_values_request import FieldValueFieldValuesRequest, FieldValueFieldValuesRequestDict
+from .field_value_field_values_response import FieldValueFieldValuesResponse, FieldValueFieldValuesResponseDict
+from .field_value_field_values_response_retrieve_a_fieldvalues import (
+    FieldValueFieldValuesResponseRetrieveAFieldvalues,
+    FieldValueFieldValuesResponseRetrieveAFieldvaluesDict,
+)
+from .field_value_with_cdate import FieldValueWithCdate, FieldValueWithCdateDict
+from .field_values403_error import FieldValues403Error, FieldValues403ErrorDict
+from .field_values403_error_model import FieldValues403ErrorModel, FieldValues403ErrorModelDict
+from .field_values_request import FieldValuesRequest, FieldValuesRequestDict
+from .field_values_request_update_a_custom_field_value_for_contact import (
+    FieldValuesRequestUpdateACustomFieldValueForContact,
+    FieldValuesRequestUpdateACustomFieldValueForContactDict,
+)
+from .field_values_response import FieldValuesResponse, FieldValuesResponseDict
+from .field_values_response_list_all_custom_field_values import (
+    FieldValuesResponseListAllCustomFieldValues,
+    FieldValuesResponseListAllCustomFieldValuesDict,
+)
+from .field_values_response_retrieve_a_fieldvalues import (
+    FieldValuesResponseRetrieveAFieldvalues,
+    FieldValuesResponseRetrieveAFieldvaluesDict,
+)
+from .field_values_response_update_a_custom_field_value_for_contact import (
+    FieldValuesResponseUpdateACustomFieldValueForContact,
+    FieldValuesResponseUpdateACustomFieldValueForContactDict,
+)
+from .field_with_inherited import FieldWithInherited, FieldWithInheritedDict
+from .field_with_slug import FieldWithSlug, FieldWithSlugDict
+from .field_with_value import FieldWithValue, FieldWithValueDict
+from .field_with_value_with_value_as_number import FieldWithValueWithValueAsNumber, FieldWithValueWithValueAsNumberDict
+from .fields403_error import Fields403Error, Fields403ErrorDict
+from .fields403_error_model import Fields403ErrorModel, Fields403ErrorModelDict
+from .fields404_error import Fields404Error, Fields404ErrorDict
+from .fields404_error_delete_a_field import Fields404ErrorDeleteAField, Fields404ErrorDeleteAFieldDict
+from .fields_request import FieldsRequest, FieldsRequestDict
+from .fields_request_update_a_field import FieldsRequestUpdateAField, FieldsRequestUpdateAFieldDict
+from .fields_response import FieldsResponse, FieldsResponseDict
+from .fields_response_create_a_contact_custom_field import (
+    FieldsResponseCreateAContactCustomField,
+    FieldsResponseCreateAContactCustomFieldDict,
+)
+from .fields_response_retrieve_a_custom_field_contact import (
+    FieldsResponseRetrieveACustomFieldContact,
+    FieldsResponseRetrieveACustomFieldContactDict,
+)
+from .fields_response_update_a_field import FieldsResponseUpdateAField, FieldsResponseUpdateAFieldDict
+from .flow_execution_contact_filter_edit import FlowExecutionContactFilterEdit, FlowExecutionContactFilterEditDict
+from .flow_execution_contact_list_simple import FlowExecutionContactListSimple, FlowExecutionContactListSimpleDict
+from .flow_execution_contact_read_detail import FlowExecutionContactReadDetail, FlowExecutionContactReadDetailDict
+from .flow_execution_create_request import FlowExecutionCreateRequest, FlowExecutionCreateRequestDict
+from .flow_execution_edit import FlowExecutionEdit, FlowExecutionEditDict
+from .flow_execution_list import FlowExecutionList, FlowExecutionListDict
+from .flow_execution_read_detail import FlowExecutionReadDetail, FlowExecutionReadDetailDict
+from .flow_execution_step_read_detail import FlowExecutionStepReadDetail, FlowExecutionStepReadDetailDict
+from .flow_execution_step_whats_app_message import (
+    FlowExecutionStepWhatsAppMessage,
+    FlowExecutionStepWhatsAppMessageDict,
+)
+from .flow_list_read import FlowListRead, FlowListReadDict
+from .flow_simple_read import FlowSimpleRead, FlowSimpleReadDict
+from .flow_step_contact_update_custom_property import (
+    FlowStepContactUpdateCustomProperty,
+    FlowStepContactUpdateCustomPropertyDict,
+)
+from .flow_step_edit import FlowStepEdit, FlowStepEditDict
+from .flow_step_time_window import FlowStepTimeWindow, FlowStepTimeWindowDict
+from .flow_version_simple_list_read import FlowVersionSimpleListRead, FlowVersionSimpleListReadDict
+from .flow_version_simple_read import FlowVersionSimpleRead, FlowVersionSimpleReadDict
+from .fonts import Fonts, FontsDict
+from .form import Form, FormDict
+from .form_forms_response import FormFormsResponse, FormFormsResponseDict
+from .forms403_error import Forms403Error, Forms403ErrorDict
+from .forms403_error_retrieve_forms import Forms403ErrorRetrieveForms, Forms403ErrorRetrieveFormsDict
+from .forms_response import FormsResponse, FormsResponseDict
+from .forms_response_forms1 import FormsResponseForms1, FormsResponseForms1Dict
+from .geo_address import GeoAddress, GeoAddressDict
+from .geo_ip import GeoIp, GeoIpDict
+from .geo_ips_geo_address404_error import GeoIpsGeoAddress404Error, GeoIpsGeoAddress404ErrorDict
+from .geo_ips_geo_address404_error_retrieve_a_contacts_geo_ip_address import (
+    GeoIpsGeoAddress404ErrorRetrieveAContactsGeoIpAddress,
+    GeoIpsGeoAddress404ErrorRetrieveAContactsGeoIpAddressDict,
+)
+from .geo_ips_geo_address_response import GeoIpsGeoAddressResponse, GeoIpsGeoAddressResponseDict
+from .group import Group, GroupDict
+from .group_definition import GroupDefinition, GroupDefinitionDict
+from .group_definition_group_definitions_response import (
+    GroupDefinitionGroupDefinitionsResponse,
+    GroupDefinitionGroupDefinitionsResponseDict,
+)
+from .group_definitions_request import GroupDefinitionsRequest, GroupDefinitionsRequestDict
+from .group_definitions_response import GroupDefinitionsResponse, GroupDefinitionsResponseDict
+from .group_groups_request import GroupGroupsRequest, GroupGroupsRequestDict
+from .group_groups_response import GroupGroupsResponse, GroupGroupsResponseDict
+from .group_groups_response_update_a_group import GroupGroupsResponseUpdateAGroup, GroupGroupsResponseUpdateAGroupDict
+from .group_limit import GroupLimit, GroupLimitDict
+from .group_limits_response import GroupLimitsResponse, GroupLimitsResponseDict
+from .group_member import GroupMember, GroupMemberDict
+from .group_member_group_members_response import GroupMemberGroupMembersResponse, GroupMemberGroupMembersResponseDict
+from .group_member_group_members_response_get_custom_field_to_field_group import (
+    GroupMemberGroupMembersResponseGetCustomFieldToFieldGroup,
+    GroupMemberGroupMembersResponseGetCustomFieldToFieldGroupDict,
+)
+from .group_members403_error import GroupMembers403Error, GroupMembers403ErrorDict
+from .group_members403_error_model import GroupMembers403ErrorModel, GroupMembers403ErrorModelDict
+from .group_members404_error import GroupMembers404Error, GroupMembers404ErrorDict
+from .group_members404_error_model import GroupMembers404ErrorModel, GroupMembers404ErrorModelDict
+from .group_members404_error_with_errors import GroupMembers404ErrorWithErrors, GroupMembers404ErrorWithErrorsDict
+from .group_members404_error_with_errors_model import (
+    GroupMembers404ErrorWithErrorsModel,
+    GroupMembers404ErrorWithErrorsModelDict,
+)
+from .group_members422_error import GroupMembers422Error, GroupMembers422ErrorDict
+from .group_members422_error_model import GroupMembers422ErrorModel, GroupMembers422ErrorModelDict
+from .group_members_request import GroupMembersRequest, GroupMembersRequestDict
+from .group_members_request_update_custom_field_field_group import (
+    GroupMembersRequestUpdateCustomFieldFieldGroup,
+    GroupMembersRequestUpdateCustomFieldFieldGroupDict,
+)
+from .group_members_response import GroupMembersResponse, GroupMembersResponseDict
+from .group_members_response_get_all_custom_field_groups import (
+    GroupMembersResponseGetAllCustomFieldGroups,
+    GroupMembersResponseGetAllCustomFieldGroupsDict,
+)
+from .group_members_response_get_custom_field_to_field_group import (
+    GroupMembersResponseGetCustomFieldToFieldGroup,
+    GroupMembersResponseGetCustomFieldToFieldGroupDict,
+)
+from .group_with_p_admin import GroupWithPAdmin, GroupWithPAdminDict
+from .groups403_error import Groups403Error, Groups403ErrorDict
+from .groups403_error_model import Groups403ErrorModel, Groups403ErrorModelDict
+from .groups_request import GroupsRequest, GroupsRequestDict
+from .groups_request_update_a_group import GroupsRequestUpdateAGroup, GroupsRequestUpdateAGroupDict
+from .groups_response import GroupsResponse, GroupsResponseDict
+from .groups_response_list_all_groups import GroupsResponseListAllGroups, GroupsResponseListAllGroupsDict
+from .groups_response_retrieve_a_group import GroupsResponseRetrieveAGroup, GroupsResponseRetrieveAGroupDict
+from .groups_response_update_a_group import GroupsResponseUpdateAGroup, GroupsResponseUpdateAGroupDict
+from .header import Header, HeaderDict
+from .icons import Icons, IconsDict
+from .icons_schema import IconsSchema, IconsSchemaDict
+from .import_bulk_import_request import ImportBulkImportRequest, ImportBulkImportRequestDict
+from .import_bulk_import_response import ImportBulkImportResponse, ImportBulkImportResponseDict
+from .import_info400_error import ImportInfo400Error, ImportInfo400ErrorDict
+from .import_info400_error_bulk_import_status_info import (
+    ImportInfo400ErrorBulkImportStatusInfo,
+    ImportInfo400ErrorBulkImportStatusInfoDict,
+)
+from .import_info_response import ImportInfoResponse, ImportInfoResponseDict
+from .insight_card_metadata import InsightCardMetadata, InsightCardMetadataDict
+from .insight_card_response import InsightCardResponse, InsightCardResponseDict
+from .invalid_field_value import InvalidFieldValue, InvalidFieldValueDict
+from .invalid_template_id import InvalidTemplateId, InvalidTemplateIdDict
+from .labels import Labels, LabelsDict
+from .labels_schema import LabelsSchema, LabelsSchemaDict
+from .labels_variant_jltayb import LabelsVariantJltayb, LabelsVariantJltaybDict
+from .links import Links, LinksDict
+from .links_account import LinksAccount, LinksAccountDict
+from .links_account_contact import LinksAccountContact, LinksAccountContactDict
+from .links_account_custom_field_datum import LinksAccountCustomFieldDatum, LinksAccountCustomFieldDatumDict
+from .links_account_custom_field_metum import LinksAccountCustomFieldMetum, LinksAccountCustomFieldMetumDict
+from .links_active_campaign_api_v3_addresses_api import (
+    LinksActiveCampaignApiV3AddressesApi,
+    LinksActiveCampaignApiV3AddressesApiDict,
+)
+from .links_active_campaign_api_v3_automations_api import (
+    LinksActiveCampaignApiV3AutomationsApi,
+    LinksActiveCampaignApiV3AutomationsApiDict,
+)
+from .links_active_campaign_api_v3_calendars_api import (
+    LinksActiveCampaignApiV3CalendarsApi,
+    LinksActiveCampaignApiV3CalendarsApiDict,
+)
+from .links_active_campaign_api_v3_campaigns_api import (
+    LinksActiveCampaignApiV3CampaignsApi,
+    LinksActiveCampaignApiV3CampaignsApiDict,
+)
+from .links_active_campaign_api_v3_contacts_api import (
+    LinksActiveCampaignApiV3ContactsApi,
+    LinksActiveCampaignApiV3ContactsApiDict,
+)
+from .links_active_campaign_api_v3_ecommerce_api import (
+    LinksActiveCampaignApiV3EcommerceApi,
+    LinksActiveCampaignApiV3EcommerceApiDict,
+)
+from .links_active_campaign_api_v3_fields_api import (
+    LinksActiveCampaignApiV3FieldsApi,
+    LinksActiveCampaignApiV3FieldsApiDict,
+)
+from .links_active_campaign_api_v3_forms_api import (
+    LinksActiveCampaignApiV3FormsApi,
+    LinksActiveCampaignApiV3FormsApiDict,
+)
+from .links_active_campaign_api_v3_groups_api import (
+    LinksActiveCampaignApiV3GroupsApi,
+    LinksActiveCampaignApiV3GroupsApiDict,
+)
+from .links_active_campaign_api_v3_lists_api import (
+    LinksActiveCampaignApiV3ListsApi,
+    LinksActiveCampaignApiV3ListsApiDict,
+)
+from .links_active_campaign_api_v3_messages_api import (
+    LinksActiveCampaignApiV3MessagesApi,
+    LinksActiveCampaignApiV3MessagesApiDict,
+)
+from .links_active_campaign_api_v3_other_api import (
+    LinksActiveCampaignApiV3OtherApi,
+    LinksActiveCampaignApiV3OtherApiDict,
+)
+from .links_active_campaign_api_v3_saved_responses_api import (
+    LinksActiveCampaignApiV3SavedResponsesApi,
+    LinksActiveCampaignApiV3SavedResponsesApiDict,
+)
+from .links_active_campaign_api_v3_tags_api import LinksActiveCampaignApiV3TagsApi, LinksActiveCampaignApiV3TagsApiDict
+from .links_active_campaign_api_v3_tasks_api import (
+    LinksActiveCampaignApiV3TasksApi,
+    LinksActiveCampaignApiV3TasksApiDict,
+)
+from .links_active_campaign_api_v3_users_api import (
+    LinksActiveCampaignApiV3UsersApi,
+    LinksActiveCampaignApiV3UsersApiDict,
+)
+from .links_automation import LinksAutomation, LinksAutomationDict
+from .links_bounce_log import LinksBounceLog, LinksBounceLogDict
+from .links_campaign import LinksCampaign, LinksCampaignDict
+from .links_campaigns_links_response import LinksCampaignsLinksResponse, LinksCampaignsLinksResponseDict
+from .links_config import LinksConfig, LinksConfigDict
+from .links_connection import LinksConnection, LinksConnectionDict
+from .links_contact import LinksContact, LinksContactDict
+from .links_contact_active_campaign_api_v3_fields_api import (
+    LinksContactActiveCampaignApiV3FieldsApi,
+    LinksContactActiveCampaignApiV3FieldsApiDict,
+)
+from .links_contact_automation import LinksContactAutomation, LinksContactAutomationDict
+from .links_contact_deal import LinksContactDeal, LinksContactDealDict
+from .links_contact_goal import LinksContactGoal, LinksContactGoalDict
+from .links_contact_list import LinksContactList, LinksContactListDict
+from .links_contact_tag import LinksContactTag, LinksContactTagDict
+from .links_deal import LinksDeal, LinksDealDict
+from .links_deal_active_campaign_api_v3_deals_api import (
+    LinksDealActiveCampaignApiV3DealsApi,
+    LinksDealActiveCampaignApiV3DealsApiDict,
+)
+from .links_deal_contact_deals_response import LinksDealContactDealsResponse, LinksDealContactDealsResponseDict
+from .links_deal_custom_field_datum import LinksDealCustomFieldDatum, LinksDealCustomFieldDatumDict
+from .links_deal_custom_field_metum import LinksDealCustomFieldMetum, LinksDealCustomFieldMetumDict
+from .links_deal_deal_tasktypes_deal_tasks_response import (
+    LinksDealDealTasktypesDealTasksResponse,
+    LinksDealDealTasktypesDealTasksResponseDict,
+)
+from .links_deal_group import LinksDealGroup, LinksDealGroupDict
+from .links_deal_group_deal_group_get_inaccessible_deal_groups_response import (
+    LinksDealGroupDealGroupGetInaccessibleDealGroupsResponse,
+    LinksDealGroupDealGroupGetInaccessibleDealGroupsResponseDict,
+)
+from .links_deal_group_user import LinksDealGroupUser, LinksDealGroupUserDict
+from .links_deal_role import LinksDealRole, LinksDealRoleDict
+from .links_deal_stage import LinksDealStage, LinksDealStageDict
+from .links_deal_task import LinksDealTask, LinksDealTaskDict
+from .links_deal_task_deal_tasktypes_deal_tasks_response import (
+    LinksDealTaskDealTasktypesDealTasksResponse,
+    LinksDealTaskDealTasktypesDealTasksResponseDict,
+)
+from .links_ecom_order import LinksEcomOrder, LinksEcomOrderDict
+from .links_ecom_order_product import LinksEcomOrderProduct, LinksEcomOrderProductDict
+from .links_field_option import LinksFieldOption, LinksFieldOptionDict
+from .links_field_value import LinksFieldValue, LinksFieldValueDict
+from .links_geo_ip import LinksGeoIp, LinksGeoIpDict
+from .links_group import LinksGroup, LinksGroupDict
+from .links_group_definition import LinksGroupDefinition, LinksGroupDefinitionDict
+from .links_group_limit import LinksGroupLimit, LinksGroupLimitDict
+from .links_links_campaigns_links_response import LinksLinksCampaignsLinksResponse, LinksLinksCampaignsLinksResponseDict
+from .links_list_group import LinksListGroup, LinksListGroupDict
+from .links_message import LinksMessage, LinksMessageDict
+from .links_note import LinksNote, LinksNoteDict
+from .links_score_value import LinksScoreValue, LinksScoreValueDict
+from .links_tasktype_outcome_rel import LinksTasktypeOutcomeRel, LinksTasktypeOutcomeRelDict
+from .links_user import LinksUser, LinksUserDict
+from .links_user_group import LinksUserGroup, LinksUserGroupDict
+from .links_with_automation import LinksWithAutomation, LinksWithAutomationDict
+from .links_with_bounce_logs import LinksWithBounceLogs, LinksWithBounceLogsDict
+from .links_with_contact import LinksWithContact, LinksWithContactDict
+from .links_with_deal import LinksWithDeal, LinksWithDealDict
+from .links_with_deal_activities import LinksWithDealActivities, LinksWithDealActivitiesDict
+from .list_account_for_snapshot_response import ListAccountForSnapshotResponse, ListAccountForSnapshotResponseDict
+from .list_group import ListGroup, ListGroupDict
+from .list_group_list_groups_response import ListGroupListGroupsResponse, ListGroupListGroupsResponseDict
+from .list_groups403_error import ListGroups403Error, ListGroups403ErrorDict
+from .list_groups403_error_create_a_list_group_permission import (
+    ListGroups403ErrorCreateAListGroupPermission,
+    ListGroups403ErrorCreateAListGroupPermissionDict,
+)
+from .list_groups_request import ListGroupsRequest, ListGroupsRequestDict
+from .list_groups_response import ListGroupsResponse, ListGroupsResponseDict
+from .list_lists_response import ListListsResponse, ListListsResponseDict
+from .list_model import ListModel, ListModelDict
+from .list_with_userid import ListWithUserid, ListWithUseridDict
+from .lists403_error import Lists403Error, Lists403ErrorDict
+from .lists403_error_delete_a_list import Lists403ErrorDeleteAList, Lists403ErrorDeleteAListDict
+from .lists403_error_delete_a_list_model import Lists403ErrorDeleteAListModel, Lists403ErrorDeleteAListModelDict
+from .lists403_error_model import Lists403ErrorModel, Lists403ErrorModelDict
+from .lists404_error import Lists404Error, Lists404ErrorDict
+from .lists404_error_retrieve_a_list import Lists404ErrorRetrieveAList, Lists404ErrorRetrieveAListDict
+from .lists_exclusions403_error import ListsExclusions403Error, ListsExclusions403ErrorDict
+from .lists_exclusions403_error_update_an_exclusion import (
+    ListsExclusions403ErrorUpdateAnExclusion,
+    ListsExclusions403ErrorUpdateAnExclusionDict,
+)
+from .lists_exclusions404_error import ListsExclusions404Error, ListsExclusions404ErrorDict
+from .lists_exclusions404_error_model import ListsExclusions404ErrorModel, ListsExclusions404ErrorModelDict
+from .lists_exclusions422_error import ListsExclusions422Error, ListsExclusions422ErrorDict
+from .lists_exclusions422_error_model import ListsExclusions422ErrorModel, ListsExclusions422ErrorModelDict
+from .lists_exclusions_request import ListsExclusionsRequest, ListsExclusionsRequestDict
+from .lists_exclusions_response import ListsExclusionsResponse, ListsExclusionsResponseDict
+from .lists_exclusions_response_exclusions_retrieve_a_list import (
+    ListsExclusionsResponseExclusionsRetrieveAList,
+    ListsExclusionsResponseExclusionsRetrieveAListDict,
+)
+from .lists_request import ListsRequest, ListsRequestDict
+from .lists_response import ListsResponse, ListsResponseDict
+from .lists_response_retrieve_a_list import ListsResponseRetrieveAList, ListsResponseRetrieveAListDict
+from .lists_response_retrieve_all_lists import ListsResponseRetrieveAllLists, ListsResponseRetrieveAllListsDict
+from .local_event import LocalEvent, LocalEventDict
+from .locale_catalogs_response import LocaleCatalogsResponse, LocaleCatalogsResponseDict
+from .localevent403_error import Localevent403Error, Localevent403ErrorDict
+from .localevent403_error_local_events import Localevent403ErrorLocalEvents, Localevent403ErrorLocalEventsDict
+from .localevent_request import LocaleventRequest, LocaleventRequestDict
+from .location_message import LocationMessage, LocationMessageDict
+from .match_all_attribute_do import MatchAllAttributeDo, MatchAllAttributeDoDict
+from .match_all_data_do import MatchAllDataDo, MatchAllDataDoDict
+from .match_all_response_root_do import MatchAllResponseRootDo, MatchAllResponseRootDoDict
+from .match_attribute_do import MatchAttributeDo, MatchAttributeDoDict
+from .match_data_do import MatchDataDo, MatchDataDoDict
+from .match_response_root_do import MatchResponseRootDo, MatchResponseRootDoDict
+from .message import Message, MessageDict
+from .message_messages_request import MessageMessagesRequest, MessageMessagesRequestDict
+from .message_messages_response import MessageMessagesResponse, MessageMessagesResponseDict
+from .message_messages_response_list_all_messages import (
+    MessageMessagesResponseListAllMessages,
+    MessageMessagesResponseListAllMessagesDict,
+)
+from .message_messages_response_retrieve_a_message import (
+    MessageMessagesResponseRetrieveAMessage,
+    MessageMessagesResponseRetrieveAMessageDict,
+)
+from .message_messages_response_update_a_message import (
+    MessageMessagesResponseUpdateAMessage,
+    MessageMessagesResponseUpdateAMessageDict,
+)
+from .messages404_error import Messages404Error, Messages404ErrorDict
+from .messages404_error_model import Messages404ErrorModel, Messages404ErrorModelDict
+from .messages_request import MessagesRequest, MessagesRequestDict
+from .messages_request_update_a_message import MessagesRequestUpdateAMessage, MessagesRequestUpdateAMessageDict
+from .messages_response import MessagesResponse, MessagesResponseDict
+from .messages_response_list_all_messages import MessagesResponseListAllMessages, MessagesResponseListAllMessagesDict
+from .messages_response_retrieve_a_message import MessagesResponseRetrieveAMessage, MessagesResponseRetrieveAMessageDict
+from .messages_response_update_a_message import MessagesResponseUpdateAMessage, MessagesResponseUpdateAMessageDict
+from .meta import Meta, MetaDict
+from .meta_account_contacts_response import MetaAccountContactsResponse, MetaAccountContactsResponseDict
+from .meta_account_contacts_response_retrieve_an_association import (
+    MetaAccountContactsResponseRetrieveAnAssociation,
+    MetaAccountContactsResponseRetrieveAnAssociationDict,
+)
+from .meta_active_campaign_api_v3_addresses_api import (
+    MetaActiveCampaignApiV3AddressesApi,
+    MetaActiveCampaignApiV3AddressesApiDict,
+)
+from .meta_active_campaign_api_v3_automations_api import (
+    MetaActiveCampaignApiV3AutomationsApi,
+    MetaActiveCampaignApiV3AutomationsApiDict,
+)
+from .meta_active_campaign_api_v3_contacts_api import (
+    MetaActiveCampaignApiV3ContactsApi,
+    MetaActiveCampaignApiV3ContactsApiDict,
+)
+from .meta_active_campaign_api_v3_custom_objects_api import (
+    MetaActiveCampaignApiV3CustomObjectsApi,
+    MetaActiveCampaignApiV3CustomObjectsApiDict,
+)
+from .meta_active_campaign_api_v3_deals_api import MetaActiveCampaignApiV3DealsApi, MetaActiveCampaignApiV3DealsApiDict
+from .meta_active_campaign_sms_broadcast_broadcasts_api import (
+    MetaActiveCampaignSmsBroadcastBroadcastsApi,
+    MetaActiveCampaignSmsBroadcastBroadcastsApiDict,
+)
+from .meta_active_campaign_sms_broadcast_recipients_api import (
+    MetaActiveCampaignSmsBroadcastRecipientsApi,
+    MetaActiveCampaignSmsBroadcastRecipientsApiDict,
+)
+from .meta_broadcast_list_response import MetaBroadcastListResponse, MetaBroadcastListResponseDict
+from .meta_contact_automations_response import MetaContactAutomationsResponse, MetaContactAutomationsResponseDict
+from .meta_contact_deals_response import MetaContactDealsResponse, MetaContactDealsResponseDict
+from .meta_contacts_response import MetaContactsResponse, MetaContactsResponseDict
+from .meta_lists_exclusions_response import MetaListsExclusionsResponse, MetaListsExclusionsResponseDict
+from .meta_prism_url_whitelistings_response import (
+    MetaPrismUrlWhitelistingsResponse,
+    MetaPrismUrlWhitelistingsResponseDict,
+)
+from .meta_without_currencies import MetaWithoutCurrencies, MetaWithoutCurrenciesDict
+from .missing_deal_ids_parameter import MissingDealIdsParameter, MissingDealIdsParameterDict
+from .non_existing_user import NonExistingUser, NonExistingUserDict
+from .note import Note, NoteDict
+from .note_accounts_notes_response import NoteAccountsNotesResponse, NoteAccountsNotesResponseDict
+from .note_active_campaign_api_v3_contacts_api import (
+    NoteActiveCampaignApiV3ContactsApi,
+    NoteActiveCampaignApiV3ContactsApiDict,
+)
+from .note_active_campaign_api_v3_deals_api import NoteActiveCampaignApiV3DealsApi, NoteActiveCampaignApiV3DealsApiDict
+from .note_active_campaign_api_v3_notes_api import NoteActiveCampaignApiV3NotesApi, NoteActiveCampaignApiV3NotesApiDict
+from .note_deals_notes_request import NoteDealsNotesRequest, NoteDealsNotesRequestDict
+from .note_deals_notes_response import NoteDealsNotesResponse, NoteDealsNotesResponseDict
+from .note_notes_request import NoteNotesRequest, NoteNotesRequestDict
+from .note_notes_request_update_a_note import NoteNotesRequestUpdateANote, NoteNotesRequestUpdateANoteDict
+from .note_notes_response import NoteNotesResponse, NoteNotesResponseDict
+from .note_without_is_draft import NoteWithoutIsDraft, NoteWithoutIsDraftDict
+from .notes403_error import Notes403Error, Notes403ErrorDict
+from .notes403_error_model import Notes403ErrorModel, Notes403ErrorModelDict
+from .notes_request import NotesRequest, NotesRequestDict
+from .notes_request_update_a_note import NotesRequestUpdateANote, NotesRequestUpdateANoteDict
+from .notes_response import NotesResponse, NotesResponseDict
+from .notes_response_create_a_note import NotesResponseCreateANote, NotesResponseCreateANoteDict
+from .notes_response_retrieve_a_note import NotesResponseRetrieveANote, NotesResponseRetrieveANoteDict
+from .notes_response_update_a_note import NotesResponseUpdateANote, NotesResponseUpdateANoteDict
+from .options import Options, OptionsDict
+from .options_form import OptionsForm, OptionsFormDict
+from .order_discounts import OrderDiscounts, OrderDiscountsDict
+from .order_discounts_ecom_order import OrderDiscountsEcomOrder, OrderDiscountsEcomOrderDict
+from .order_products import OrderProducts, OrderProductsDict
+from .order_products_ecom_order import OrderProductsEcomOrder, OrderProductsEcomOrderDict
+from .organization import Organization, OrganizationDict
+from .other_error import OtherError, OtherErrorDict
+from .owner import Owner, OwnerDict
+from .owner_note import OwnerNote, OwnerNoteDict
+from .page_do import PageDo, PageDoDict
+from .page_input import PageInput, PageInputDict
+from .page_input_meta import PageInputMeta, PageInputMetaDict
+from .paginated_conversation_read_simple_list import (
+    PaginatedConversationReadSimpleList,
+    PaginatedConversationReadSimpleListDict,
+)
+from .paginated_flow_execution_contact_list_simple_list import (
+    PaginatedFlowExecutionContactListSimpleList,
+    PaginatedFlowExecutionContactListSimpleListDict,
+)
+from .paginated_flow_execution_list_list import PaginatedFlowExecutionListList, PaginatedFlowExecutionListListDict
+from .paginated_whats_app_template_simple_read_list import (
+    PaginatedWhatsAppTemplateSimpleReadList,
+    PaginatedWhatsAppTemplateSimpleReadListDict,
+)
+from .pagination import Pagination, PaginationDict
+from .param_model import ParamModel, ParamModelDict
+from .patched_contact_edit import PatchedContactEdit, PatchedContactEditDict
+from .patched_conversation_edit import PatchedConversationEdit, PatchedConversationEditDict
+from .personalization import Personalization, PersonalizationDict
+from .personalization_personalizations_request import (
+    PersonalizationPersonalizationsRequest,
+    PersonalizationPersonalizationsRequestDict,
+)
+from .personalization_personalizations_response import (
+    PersonalizationPersonalizationsResponse,
+    PersonalizationPersonalizationsResponseDict,
+)
+from .personalization_personalizations_response_edit_variable import (
+    PersonalizationPersonalizationsResponseEditVariable,
+    PersonalizationPersonalizationsResponseEditVariableDict,
+)
+from .personalization_personalizations_response_retrieve_variable import (
+    PersonalizationPersonalizationsResponseRetrieveVariable,
+    PersonalizationPersonalizationsResponseRetrieveVariableDict,
+)
+from .personalizations400_error import Personalizations400Error, Personalizations400ErrorDict
+from .personalizations400_error_delete_variable import (
+    Personalizations400ErrorDeleteVariable,
+    Personalizations400ErrorDeleteVariableDict,
+)
+from .personalizations404_error import Personalizations404Error, Personalizations404ErrorDict
+from .personalizations404_error_model import Personalizations404ErrorModel, Personalizations404ErrorModelDict
+from .personalizations_lock_response import PersonalizationsLockResponse, PersonalizationsLockResponseDict
+from .personalizations_request import PersonalizationsRequest, PersonalizationsRequestDict
+from .personalizations_response import PersonalizationsResponse, PersonalizationsResponseDict
+from .personalizations_response_create_variable import (
+    PersonalizationsResponseCreateVariable,
+    PersonalizationsResponseCreateVariableDict,
+)
+from .personalizations_response_edit_variable import (
+    PersonalizationsResponseEditVariable,
+    PersonalizationsResponseEditVariableDict,
+)
+from .personalizations_response_retrieve_variable import (
+    PersonalizationsResponseRetrieveVariable,
+    PersonalizationsResponseRetrieveVariableDict,
+)
+from .personalizations_unlock_response import PersonalizationsUnlockResponse, PersonalizationsUnlockResponseDict
+from .pipeline_list_pagination import PipelineListPagination, PipelineListPaginationDict
+from .pipeline_list_response import PipelineListResponse, PipelineListResponseDict
+from .pipeline_response import PipelineResponse, PipelineResponseDict
+from .pipeline_summary import PipelineSummary, PipelineSummaryDict
+from .pipeline_sync_config_response import PipelineSyncConfigResponse, PipelineSyncConfigResponseDict
+from .pipeline_sync_target_response import PipelineSyncTargetResponse, PipelineSyncTargetResponseDict
+from .pipelines_list_response import PipelinesListResponse, PipelinesListResponseDict
+from .pipelines_summary import PipelinesSummary, PipelinesSummaryDict
+from .pipelines_summary_response import PipelinesSummaryResponse, PipelinesSummaryResponseDict
+from .plus_append import PlusAppend, PlusAppendDict
+from .prism_url_whitelistings_request import PrismUrlWhitelistingsRequest, PrismUrlWhitelistingsRequestDict
+from .prism_url_whitelistings_response import PrismUrlWhitelistingsResponse, PrismUrlWhitelistingsResponseDict
+from .product_entitlement_dto import ProductEntitlementDto, ProductEntitlementDtoDict
+from .product_entitlement_limit_dto import ProductEntitlementLimitDto, ProductEntitlementLimitDtoDict
+from .product_entitlement_pricing_dto import ProductEntitlementPricingDto, ProductEntitlementPricingDtoDict
+from .profile_document_list_response import ProfileDocumentListResponse, ProfileDocumentListResponseDict
+from .profile_document_response import ProfileDocumentResponse, ProfileDocumentResponseDict
+from .profile_list_response import ProfileListResponse, ProfileListResponseDict
+from .profile_response import ProfileResponse, ProfileResponseDict
+from .query import Query, QueryDict
+from .query_log import QueryLog, QueryLogDict
+from .quota_status_response import QuotaStatusResponse, QuotaStatusResponseDict
+from .range_info import RangeInfo, RangeInfoDict
+from .recipient import Recipient, RecipientDict
+from .recipients_response import RecipientsResponse, RecipientsResponseDict
+from .record import Record, RecordDict
+from .record_custom_objects_records_request import (
+    RecordCustomObjectsRecordsRequest,
+    RecordCustomObjectsRecordsRequestDict,
+)
+from .record_custom_objects_records_response import (
+    RecordCustomObjectsRecordsResponse,
+    RecordCustomObjectsRecordsResponseDict,
+)
+from .records_external400_error import RecordsExternal400Error, RecordsExternal400ErrorDict
+from .records_external400_error_get_a_single_record_using_external_id import (
+    RecordsExternal400ErrorGetASingleRecordUsingExternalId,
+    RecordsExternal400ErrorGetASingleRecordUsingExternalIdDict,
+)
+from .records_external_response import RecordsExternalResponse, RecordsExternalResponseDict
+from .relationship import Relationship, RelationshipDict
+from .relationship_schema import RelationshipSchema, RelationshipSchemaDict
+from .relationships import Relationships, RelationshipsDict
+from .relationships_record import RelationshipsRecord, RelationshipsRecordDict
+from .relationships_record_custom_objects_records_request import (
+    RelationshipsRecordCustomObjectsRecordsRequest,
+    RelationshipsRecordCustomObjectsRecordsRequestDict,
+)
+from .relationships_record_custom_objects_records_response import (
+    RelationshipsRecordCustomObjectsRecordsResponse,
+    RelationshipsRecordCustomObjectsRecordsResponseDict,
+)
+from .relationships_schema import RelationshipsSchema, RelationshipsSchemaDict
+from .relationships_schema_custom_objects_schemas_child_response import (
+    RelationshipsSchemaCustomObjectsSchemasChildResponse,
+    RelationshipsSchemaCustomObjectsSchemasChildResponseDict,
+)
+from .relationships_with_inherited import RelationshipsWithInherited, RelationshipsWithInheritedDict
+from .reply import Reply, ReplyDict
+from .root_do import RootDo, RootDoDict
+from .root_error_do import RootErrorDo, RootErrorDoDict
+from .root_error_do_error import RootErrorDoError, RootErrorDoErrorDict
+from .root_success_do import RootSuccessDo, RootSuccessDoDict
+from .saved_response import SavedResponse, SavedResponseDict
+from .saved_response_saved_responses_request import (
+    SavedResponseSavedResponsesRequest,
+    SavedResponseSavedResponsesRequestDict,
+)
+from .saved_response_saved_responses_response import (
+    SavedResponseSavedResponsesResponse,
+    SavedResponseSavedResponsesResponseDict,
+)
+from .saved_response_saved_responses_response_update_a_saved_response import (
+    SavedResponseSavedResponsesResponseUpdateASavedResponse,
+    SavedResponseSavedResponsesResponseUpdateASavedResponseDict,
+)
+from .saved_response_with_ldate import SavedResponseWithLdate, SavedResponseWithLdateDict
+from .saved_responses404_error import SavedResponses404Error, SavedResponses404ErrorDict
+from .saved_responses404_error_retrieve_a_savedresponse import (
+    SavedResponses404ErrorRetrieveASavedresponse,
+    SavedResponses404ErrorRetrieveASavedresponseDict,
+)
+from .saved_responses422_error import SavedResponses422Error, SavedResponses422ErrorDict
+from .saved_responses422_error_saved_responses import (
+    SavedResponses422ErrorSavedResponses,
+    SavedResponses422ErrorSavedResponsesDict,
+)
+from .saved_responses422_error_update_a_saved_response import (
+    SavedResponses422ErrorUpdateASavedResponse,
+    SavedResponses422ErrorUpdateASavedResponseDict,
+)
+from .saved_responses422_error_update_a_saved_response_model import (
+    SavedResponses422ErrorUpdateASavedResponseModel,
+    SavedResponses422ErrorUpdateASavedResponseModelDict,
+)
+from .saved_responses_request import SavedResponsesRequest, SavedResponsesRequestDict
+from .saved_responses_request_update_a_saved_response import (
+    SavedResponsesRequestUpdateASavedResponse,
+    SavedResponsesRequestUpdateASavedResponseDict,
+)
+from .saved_responses_response import SavedResponsesResponse, SavedResponsesResponseDict
+from .saved_responses_response_get_a_savedresponse import (
+    SavedResponsesResponseGetASavedresponse,
+    SavedResponsesResponseGetASavedresponseDict,
+)
+from .saved_responses_response_list_all_saved_responses import (
+    SavedResponsesResponseListAllSavedResponses,
+    SavedResponsesResponseListAllSavedResponsesDict,
+)
+from .saved_responses_response_update_a_saved_response import (
+    SavedResponsesResponseUpdateASavedResponse,
+    SavedResponsesResponseUpdateASavedResponseDict,
+)
+from .schema import Schema, SchemaDict
+from .schema_accepted import SchemaAccepted, SchemaAcceptedDict
+from .schema_custom_objects_schemas_child_response import (
+    SchemaCustomObjectsSchemasChildResponse,
+    SchemaCustomObjectsSchemasChildResponseDict,
+)
+from .schema_custom_objects_schemas_fields_response import (
+    SchemaCustomObjectsSchemasFieldsResponse,
+    SchemaCustomObjectsSchemasFieldsResponseDict,
+)
+from .schema_custom_objects_schemas_public_request import (
+    SchemaCustomObjectsSchemasPublicRequest,
+    SchemaCustomObjectsSchemasPublicRequestDict,
+)
+from .schema_custom_objects_schemas_public_response import (
+    SchemaCustomObjectsSchemasPublicResponse,
+    SchemaCustomObjectsSchemasPublicResponseDict,
+)
+from .schema_custom_objects_schemas_request import (
+    SchemaCustomObjectsSchemasRequest,
+    SchemaCustomObjectsSchemasRequestDict,
+)
+from .schema_custom_objects_schemas_request_update_a_schema import (
+    SchemaCustomObjectsSchemasRequestUpdateASchema,
+    SchemaCustomObjectsSchemasRequestUpdateASchemaDict,
+)
+from .schema_custom_objects_schemas_response import (
+    SchemaCustomObjectsSchemasResponse,
+    SchemaCustomObjectsSchemasResponseDict,
+)
+from .score import Score, ScoreDict
+from .score_value import ScoreValue, ScoreValueDict
+from .scores404_error import Scores404Error, Scores404ErrorDict
+from .scores404_error_retrieve_a_score import Scores404ErrorRetrieveAScore, Scores404ErrorRetrieveAScoreDict
+from .scores_response import ScoresResponse, ScoresResponseDict
+from .scores_response_list_all_scores import ScoresResponseListAllScores, ScoresResponseListAllScoresDict
+from .segment_count_history_attribute_do import SegmentCountHistoryAttributeDo, SegmentCountHistoryAttributeDoDict
+from .segment_count_history_data_do import SegmentCountHistoryDataDo, SegmentCountHistoryDataDoDict
+from .segment_count_history_response_root_do import (
+    SegmentCountHistoryResponseRootDo,
+    SegmentCountHistoryResponseRootDoDict,
+)
+from .segment_counts_totals_object import SegmentCountsTotalsObject, SegmentCountsTotalsObjectDict
+from .segment_data_do import SegmentDataDo, SegmentDataDoDict
+from .segment_do import SegmentDo, SegmentDoDict
+from .segment_do_segments_api import SegmentDoSegmentsApi, SegmentDoSegmentsApiDict
+from .segment_summary_counts_object_containing_all_counts import (
+    SegmentSummaryCountsObjectContainingAllCounts,
+    SegmentSummaryCountsObjectContainingAllCountsDict,
+)
+from .segment_summary_data_do import SegmentSummaryDataDo, SegmentSummaryDataDoDict
+from .segment_summary_do import SegmentSummaryDo, SegmentSummaryDoDict
+from .segment_summary_root_do import SegmentSummaryRootDo, SegmentSummaryRootDoDict
+from .segment_summary_root_do_error import SegmentSummaryRootDoError, SegmentSummaryRootDoErrorDict
+from .segment_summary_root_do_with_data import SegmentSummaryRootDoWithData, SegmentSummaryRootDoWithDataDict
+from .settings_response import SettingsResponse, SettingsResponseDict
+from .simple_channel import SimpleChannel, SimpleChannelDict
+from .simple_user import SimpleUser, SimpleUserDict
+from .site_tracking import SiteTracking, SiteTrackingDict
+from .site_tracking_domain import SiteTrackingDomain, SiteTrackingDomainDict
+from .site_tracking_request import SiteTrackingRequest, SiteTrackingRequestDict
+from .site_tracking_response import SiteTrackingResponse, SiteTrackingResponseDict
+from .site_tracking_site_tracking_request import SiteTrackingSiteTrackingRequest, SiteTrackingSiteTrackingRequestDict
+from .slug_conflict import SlugConflict, SlugConflictDict
+from .sms_broadcasts_export_request import SmsBroadcastsExportRequest, SmsBroadcastsExportRequestDict
+from .sms_broadcasts_metrics_request import SmsBroadcastsMetricsRequest, SmsBroadcastsMetricsRequestDict
+from .sms_broadcasts_metrics_snapshot_request import (
+    SmsBroadcastsMetricsSnapshotRequest,
+    SmsBroadcastsMetricsSnapshotRequestDict,
+)
+from .sms_broadcasts_recipients_export_request import (
+    SmsBroadcastsRecipientsExportRequest,
+    SmsBroadcastsRecipientsExportRequestDict,
+)
+from .sms_credits import SmsCredits, SmsCreditsDict
+from .snapshot import Snapshot, SnapshotDict
+from .snapshot_response import SnapshotResponse, SnapshotResponseDict
+from .source import Source, SourceDict
+from .source_active_campaign_api_v3_custom_objects_api import (
+    SourceActiveCampaignApiV3CustomObjectsApi,
+    SourceActiveCampaignApiV3CustomObjectsApiDict,
+)
+from .start import Start, StartDict
+from .step_conditional_condition import StepConditionalCondition, StepConditionalConditionDict
+from .step_conditional_multilpe_path import StepConditionalMultilpePath, StepConditionalMultilpePathDict
+from .stripo_config422_error import StripoConfig422Error, StripoConfig422ErrorDict
+from .stripo_config422_error_stripo_config import StripoConfig422ErrorStripoConfig, StripoConfig422ErrorStripoConfigDict
+from .stripo_config_response import StripoConfigResponse, StripoConfigResponseDict
+from .stripo_personalization_tags_response import (
+    StripoPersonalizationTagsResponse,
+    StripoPersonalizationTagsResponseDict,
+)
+from .style import Style, StyleDict
+from .style_form import StyleForm, StyleFormDict
+from .submitdata import Submitdata, SubmitdataDict
+from .subscribe import Subscribe, SubscribeDict
+from .success_model import SuccessModel, SuccessModelDict
+from .tag_active_campaign_api_v3_tags_api import TagActiveCampaignApiV3TagsApi, TagActiveCampaignApiV3TagsApiDict
+from .tag_tags_request import TagTagsRequest, TagTagsRequestDict
+from .tag_tags_response import TagTagsResponse, TagTagsResponseDict
+from .tag_tags_response_retrieve_a_tag import TagTagsResponseRetrieveATag, TagTagsResponseRetrieveATagDict
+from .tags404_error import Tags404Error, Tags404ErrorDict
+from .tags404_error_model import Tags404ErrorModel, Tags404ErrorModelDict
+from .tags_request import TagsRequest, TagsRequestDict
+from .tags_request_update_a_tag import TagsRequestUpdateATag, TagsRequestUpdateATagDict
+from .tags_response import TagsResponse, TagsResponseDict
+from .tags_response_retrieve_a_tag import TagsResponseRetrieveATag, TagsResponseRetrieveATagDict
+from .tags_response_retrieve_all_tags import TagsResponseRetrieveAllTags, TagsResponseRetrieveAllTagsDict
+from .task_notifications_request import TaskNotificationsRequest, TaskNotificationsRequestDict
+from .task_outccomes404_error import TaskOutccomes404Error, TaskOutccomes404ErrorDict
+from .task_outccomes404_error_delete_a_task_outcome import (
+    TaskOutccomes404ErrorDeleteATaskOutcome,
+    TaskOutccomes404ErrorDeleteATaskOutcomeDict,
+)
+from .task_outccomes422_error import TaskOutccomes422Error, TaskOutccomes422ErrorDict
+from .task_outccomes422_error_update_a_task_outcome import (
+    TaskOutccomes422ErrorUpdateATaskOutcome,
+    TaskOutccomes422ErrorUpdateATaskOutcomeDict,
+)
+from .task_outccomes_request import TaskOutccomesRequest, TaskOutccomesRequestDict
+from .task_outccomes_response import TaskOutccomesResponse, TaskOutccomesResponseDict
+from .task_outcome import TaskOutcome, TaskOutcomeDict
+from .task_outcome_task_outcomes_response import TaskOutcomeTaskOutcomesResponse, TaskOutcomeTaskOutcomesResponseDict
+from .task_outcome_with_updated_by import TaskOutcomeWithUpdatedBy, TaskOutcomeWithUpdatedByDict
+from .task_outcomes404_error import TaskOutcomes404Error, TaskOutcomes404ErrorDict
+from .task_outcomes404_error_retrieve_a_task_outcome import (
+    TaskOutcomes404ErrorRetrieveATaskOutcome,
+    TaskOutcomes404ErrorRetrieveATaskOutcomeDict,
+)
+from .task_outcomes422_error import TaskOutcomes422Error, TaskOutcomes422ErrorDict
+from .task_outcomes422_error_create_a_task_outcome import (
+    TaskOutcomes422ErrorCreateATaskOutcome,
+    TaskOutcomes422ErrorCreateATaskOutcomeDict,
+)
+from .task_outcomes_request import TaskOutcomesRequest, TaskOutcomesRequestDict
+from .task_outcomes_response import TaskOutcomesResponse, TaskOutcomesResponseDict
+from .task_outcomes_response_create_a_task_outcome import (
+    TaskOutcomesResponseCreateATaskOutcome,
+    TaskOutcomesResponseCreateATaskOutcomeDict,
+)
+from .task_outcomes_response_list_all_task_outcomes import (
+    TaskOutcomesResponseListAllTaskOutcomes,
+    TaskOutcomesResponseListAllTaskOutcomesDict,
+)
+from .task_outcomes_response_retrieve_a_task_outcome import (
+    TaskOutcomesResponseRetrieveATaskOutcome,
+    TaskOutcomesResponseRetrieveATaskOutcomeDict,
+)
+from .tasktype_outcome_rel import TasktypeOutcomeRel, TasktypeOutcomeRelDict
+from .tasktype_outcome_rels404_error import TasktypeOutcomeRels404Error, TasktypeOutcomeRels404ErrorDict
+from .tasktype_outcome_rels404_error_model import TasktypeOutcomeRels404ErrorModel, TasktypeOutcomeRels404ErrorModelDict
+from .tasktype_outcome_rels422_error import TasktypeOutcomeRels422Error, TasktypeOutcomeRels422ErrorDict
+from .tasktype_outcome_rels422_error_create_a_task_outcome1 import (
+    TasktypeOutcomeRels422ErrorCreateATaskOutcome1,
+    TasktypeOutcomeRels422ErrorCreateATaskOutcome1Dict,
+)
+from .tasktype_outcome_rels_request import TasktypeOutcomeRelsRequest, TasktypeOutcomeRelsRequestDict
+from .tasktype_outcome_rels_request_update_a_task_outcome1 import (
+    TasktypeOutcomeRelsRequestUpdateATaskOutcome1,
+    TasktypeOutcomeRelsRequestUpdateATaskOutcome1Dict,
+)
+from .tasktype_outcome_rels_response import TasktypeOutcomeRelsResponse, TasktypeOutcomeRelsResponseDict
+from .tasktype_outcome_rels_response_list_all_task_type_outcome_relations import (
+    TasktypeOutcomeRelsResponseListAllTaskTypeOutcomeRelations,
+    TasktypeOutcomeRelsResponseListAllTaskTypeOutcomeRelationsDict,
+)
+from .tasktype_outcome_rels_response_retrieve_a_task_type_outcome_relation import (
+    TasktypeOutcomeRelsResponseRetrieveATaskTypeOutcomeRelation,
+    TasktypeOutcomeRelsResponseRetrieveATaskTypeOutcomeRelationDict,
+)
+from .tasktype_outcome_rels_response_update_a_task_outcome1 import (
+    TasktypeOutcomeRelsResponseUpdateATaskOutcome1,
+    TasktypeOutcomeRelsResponseUpdateATaskOutcome1Dict,
+)
+from .tasktype_outcome_rels_response_update_a_task_outcome1_with_errors import (
+    TasktypeOutcomeRelsResponseUpdateATaskOutcome1WithErrors,
+    TasktypeOutcomeRelsResponseUpdateATaskOutcome1WithErrorsDict,
+)
+from .template import Template, TemplateDict
+from .templates404_error import Templates404Error, Templates404ErrorDict
+from .templates404_error_retrieve_a_template import (
+    Templates404ErrorRetrieveATemplate,
+    Templates404ErrorRetrieveATemplateDict,
+)
+from .templates_response import TemplatesResponse, TemplatesResponseDict
+from .top_account import TopAccount, TopAccountDict
+from .tracking_log import TrackingLog, TrackingLogDict
+from .tracking_logs_contact_response import TrackingLogsContactResponse, TrackingLogsContactResponseDict
+from .unions import (
+    ActionRequestMethod,
+    ActionRequestMethodDict,
+    AnswerPhoneDefaultCountry,
+    AnswerPhoneDefaultCountryDict,
+    AnswerType,
+    AnswerTypeDict,
+    AssignAccountsToProfileRequestPatchAiCustomizationsProfilesAssignAccountsOneOf,
+    AssignAccountsToProfileRequestPatchAiCustomizationsProfilesAssignAccountsOneOfDict,
+    AssignedAccounts,
+    AssignedAccountsDict,
+    BodyFileType,
+    BodyFileTypeDict,
+    BodyType,
+    BodyTypeDict,
+    ContactsResponseListAllContactsOneOf,
+    ContactsResponseListAllContactsOneOfDict,
+    CustomObjectsSchemasFieldsResponseDeleteAField1,
+    CustomObjectsSchemasFieldsResponseDeleteAField1Dict,
+    CustomObjectsSchemasResponseCreateASchema,
+    CustomObjectsSchemasResponseCreateASchemaDict,
+    DataActiveCampaignApiV3AccountsApi,
+    DataActiveCampaignApiV3AccountsApiDict,
+    DealCustomFieldDataResponseCreateCustomDealFieldValueOneOf,
+    DealCustomFieldDataResponseCreateCustomDealFieldValueOneOfDict,
+    DealGroupGetInaccessibleDealGroupsResponseRetrieveInaccessiblePipelinesByUser,
+    DealGroupGetInaccessibleDealGroupsResponseRetrieveInaccessiblePipelinesByUserDict,
+    Entitlements,
+    EntitlementsDict,
+    FieldsResponseCreateAContactCustomFieldOneOf,
+    FieldsResponseCreateAContactCustomFieldOneOfDict,
+    HostedAccounts,
+    HostedAccountsDict,
+    ImportBulkImportResponseBulkImportContacts,
+    ImportBulkImportResponseBulkImportContactsDict,
+    Parameters,
+    ParametersApiViolation,
+    ParametersApiViolationDict,
+    ParametersDict,
+    Pipelines,
+    PipelinesDict,
+    Profiles,
+    ProfilesDict,
+    TasktypeOutcomeRelsResponseUpdateATaskOutcome1OneOf,
+    TasktypeOutcomeRelsResponseUpdateATaskOutcome1OneOfDict,
+    TemplateShareResponse,
+    TemplateShareResponseDict,
+    TimeWindowType,
+    TimeWindowTypeDict,
+    UpdateCustomInstructionRequestPatchAiCustomizationsInstructionsUpdateOneOf,
+    UpdateCustomInstructionRequestPatchAiCustomizationsInstructionsUpdateOneOfDict,
+    Violations,
+    ViolationsDict,
+)
+from .unsubscribe import Unsubscribe, UnsubscribeDict
+from .update_custom_instruction_request import UpdateCustomInstructionRequest, UpdateCustomInstructionRequestDict
+from .update_custom_instruction_request_patch_ai_customizations_instructions_update import (
+    UpdateCustomInstructionRequestPatchAiCustomizationsInstructionsUpdate,
+    UpdateCustomInstructionRequestPatchAiCustomizationsInstructionsUpdateDict,
+)
+from .update_custom_instruction_request_patch_ai_customizations_instructions_update_with_custom_instruction import (
+    UpdateCustomInstructionRequestPatchAiCustomizationsInstructionsUpdateWithCustomInstruction,
+    UpdateCustomInstructionRequestPatchAiCustomizationsInstructionsUpdateWithCustomInstructionDict,
+)
+from .update_document_request import UpdateDocumentRequest, UpdateDocumentRequestDict
+from .update_profile_request import UpdateProfileRequest, UpdateProfileRequestDict
+from .update_settings_request import UpdateSettingsRequest, UpdateSettingsRequestDict
+from .update_state_insight_card_request import UpdateStateInsightCardRequest, UpdateStateInsightCardRequestDict
+from .update_state_metadata_insight_card_request import (
+    UpdateStateMetadataInsightCardRequest,
+    UpdateStateMetadataInsightCardRequestDict,
+)
+from .uploaded_account_file import UploadedAccountFile, UploadedAccountFileDict
+from .upsert_pipeline_sync_request import UpsertPipelineSyncRequest, UpsertPipelineSyncRequestDict
+from .upsert_pipeline_sync_target_request import UpsertPipelineSyncTargetRequest, UpsertPipelineSyncTargetRequestDict
+from .usd import Usd, UsdDict
+from .user import User, UserDict
+from .user_basic_edit import UserBasicEdit, UserBasicEditDict
+from .user_group import UserGroup, UserGroupDict
+from .user_simple import UserSimple, UserSimpleDict
+from .user_users_request import UserUsersRequest, UserUsersRequestDict
+from .user_users_response import UserUsersResponse, UserUsersResponseDict
+from .user_users_response_update_user import UserUsersResponseUpdateUser, UserUsersResponseUpdateUserDict
+from .user_with_phone import UserWithPhone, UserWithPhoneDict
+from .users_email_response import UsersEmailResponse, UsersEmailResponseDict
+from .users_me_response import UsersMeResponse, UsersMeResponseDict
+from .users_request import UsersRequest, UsersRequestDict
+from .users_request_update_user import UsersRequestUpdateUser, UsersRequestUpdateUserDict
+from .users_response import UsersResponse, UsersResponseDict
+from .users_response_get_user import UsersResponseGetUser, UsersResponseGetUserDict
+from .users_response_list_all_users import UsersResponseListAllUsers, UsersResponseListAllUsersDict
+from .users_response_update_user import UsersResponseUpdateUser, UsersResponseUpdateUserDict
+from .users_username_response import UsersUsernameResponse, UsersUsernameResponseDict
+from .webhook import Webhook, WebhookDict
+from .webhook_events_response import WebhookEventsResponse, WebhookEventsResponseDict
+from .webhook_webhooks_request import WebhookWebhooksRequest, WebhookWebhooksRequestDict
+from .webhook_webhooks_response import WebhookWebhooksResponse, WebhookWebhooksResponseDict
+from .webhooks_request import WebhooksRequest, WebhooksRequestDict
+from .webhooks_request_update_webhook import WebhooksRequestUpdateWebhook, WebhooksRequestUpdateWebhookDict
+from .webhooks_response import WebhooksResponse, WebhooksResponseDict
+from .whats_app_message import WhatsAppMessage, WhatsAppMessageDict
+from .whats_app_message_simple import WhatsAppMessageSimple, WhatsAppMessageSimpleDict
+from .whats_app_message_without_context import WhatsAppMessageWithoutContext, WhatsAppMessageWithoutContextDict
+from .whats_app_template_read import WhatsAppTemplateRead, WhatsAppTemplateReadDict
+from .whats_app_template_send import WhatsAppTemplateSend, WhatsAppTemplateSendDict
+from .whats_app_template_send_public_response import (
+    WhatsAppTemplateSendPublicResponse,
+    WhatsAppTemplateSendPublicResponseDict,
+)
+from .whats_app_template_simple_read import WhatsAppTemplateSimpleRead, WhatsAppTemplateSimpleReadDict
+
+__all__ = [
+    "enums",
+    "unions",
+    "Accepted",
+    "AcceptedDict",
+    "Account",
+    "AccountAccountsNotesResponse",
+    "AccountAccountsNotesResponseDict",
+    "AccountAccountsNotesResponseUpdateAAccountNote",
+    "AccountAccountsNotesResponseUpdateAAccountNoteDict",
+    "AccountAccountsRequest",
+    "AccountAccountsRequestDict",
+    "AccountAccountsResponse",
+    "AccountAccountsResponseDict",
+    "AccountAccountsResponseRetrieveAnAccount",
+    "AccountAccountsResponseRetrieveAnAccountDict",
+    "AccountCloningStatusListPagination",
+    "AccountCloningStatusListPaginationDict",
+    "AccountCloningStatusListResponse",
+    "AccountCloningStatusListResponseDict",
+    "AccountCloningStatusResponse",
+    "AccountCloningStatusResponseDict",
+    "AccountContact",
+    "AccountContactAccountContactsResponse",
+    "AccountContactAccountContactsResponseDict",
+    "AccountContactDict",
+    "AccountContactWithCreatedTimestamp",
+    "AccountContactWithCreatedTimestampDict",
+    "AccountContacts404Error",
+    "AccountContacts404ErrorDict",
+    "AccountContacts404ErrorModel",
+    "AccountContacts404ErrorModelDict",
+    "AccountContacts422Error",
+    "AccountContacts422ErrorCreateAnAccount1",
+    "AccountContacts422ErrorCreateAnAccount1Dict",
+    "AccountContacts422ErrorDict",
+    "AccountContactsRequest",
+    "AccountContactsRequestDict",
+    "AccountContactsResponse",
+    "AccountContactsResponseCreateAnAccount1",
+    "AccountContactsResponseCreateAnAccount1Dict",
+    "AccountContactsResponseDict",
+    "AccountContactsResponseListAllAssociations1",
+    "AccountContactsResponseListAllAssociations1Dict",
+    "AccountContactsResponseRetrieveAnAssociation",
+    "AccountContactsResponseRetrieveAnAssociationDict",
+    "AccountContactsResponseUpdateAnAssociation1",
+    "AccountContactsResponseUpdateAnAssociation1Dict",
+    "AccountCustomFieldData404Error",
+    "AccountCustomFieldData404ErrorDict",
+    "AccountCustomFieldData404ErrorModel",
+    "AccountCustomFieldData404ErrorModelDict",
+    "AccountCustomFieldDataBulkCreateRequest",
+    "AccountCustomFieldDataBulkCreateRequestDict",
+    "AccountCustomFieldDataBulkCreateResponse",
+    "AccountCustomFieldDataBulkCreateResponseDict",
+    "AccountCustomFieldDataBulkUpdateRequest",
+    "AccountCustomFieldDataBulkUpdateRequestDict",
+    "AccountCustomFieldDataBulkUpdateResponse",
+    "AccountCustomFieldDataBulkUpdateResponseDict",
+    "AccountCustomFieldDataRequest",
+    "AccountCustomFieldDataRequestDict",
+    "AccountCustomFieldDataRequestUpdateACustomFieldValue",
+    "AccountCustomFieldDataRequestUpdateACustomFieldValueDict",
+    "AccountCustomFieldDataResponse",
+    "AccountCustomFieldDataResponseDeleteACustomFieldValue",
+    "AccountCustomFieldDataResponseDeleteACustomFieldValueDict",
+    "AccountCustomFieldDataResponseDict",
+    "AccountCustomFieldDataResponseListAllCustomFieldValues2",
+    "AccountCustomFieldDataResponseListAllCustomFieldValues2Dict",
+    "AccountCustomFieldDataResponseRetrieveACustomFieldValue",
+    "AccountCustomFieldDataResponseRetrieveACustomFieldValueDict",
+    "AccountCustomFieldDataResponseUpdateACustomFieldValue",
+    "AccountCustomFieldDataResponseUpdateACustomFieldValueDict",
+    "AccountCustomFieldDatum",
+    "AccountCustomFieldDatumAccountCustomFieldDataRequest",
+    "AccountCustomFieldDatumAccountCustomFieldDataRequestDict",
+    "AccountCustomFieldDatumAccountCustomFieldDataResponse",
+    "AccountCustomFieldDatumAccountCustomFieldDataResponseDict",
+    "AccountCustomFieldDatumDict",
+    "AccountCustomFieldDatumWithId",
+    "AccountCustomFieldDatumWithIdDict",
+    "AccountCustomFieldMeta404Error",
+    "AccountCustomFieldMeta404ErrorDict",
+    "AccountCustomFieldMeta404ErrorModel",
+    "AccountCustomFieldMeta404ErrorModelDict",
+    "AccountCustomFieldMetaRequest",
+    "AccountCustomFieldMetaRequestDict",
+    "AccountCustomFieldMetaRequestUpdateACustomField",
+    "AccountCustomFieldMetaRequestUpdateACustomFieldDict",
+    "AccountCustomFieldMetaResponse",
+    "AccountCustomFieldMetaResponseDeleteACustomField",
+    "AccountCustomFieldMetaResponseDeleteACustomFieldDict",
+    "AccountCustomFieldMetaResponseDict",
+    "AccountCustomFieldMetaResponseListAllCustomFieldsMeta",
+    "AccountCustomFieldMetaResponseListAllCustomFieldsMetaDict",
+    "AccountCustomFieldMetum",
+    "AccountCustomFieldMetumAccountCustomFieldMetaRequest",
+    "AccountCustomFieldMetumAccountCustomFieldMetaRequestDict",
+    "AccountCustomFieldMetumAccountCustomFieldMetaResponse",
+    "AccountCustomFieldMetumAccountCustomFieldMetaResponseDict",
+    "AccountCustomFieldMetumAccountCustomFieldMetaResponseListAllCustomFieldsMeta",
+    "AccountCustomFieldMetumAccountCustomFieldMetaResponseListAllCustomFieldsMetaDict",
+    "AccountCustomFieldMetumDict",
+    "AccountDict",
+    "AccountForSnapshotResponse",
+    "AccountForSnapshotResponseDict",
+    "Accounts422Error",
+    "Accounts422ErrorCreateAnAccountNew",
+    "Accounts422ErrorCreateAnAccountNewDict",
+    "Accounts422ErrorDict",
+    "AccountsBulkDeleteResponse",
+    "AccountsBulkDeleteResponseDict",
+    "AccountsNotesRequest",
+    "AccountsNotesRequestDict",
+    "AccountsNotesResponse",
+    "AccountsNotesResponseDict",
+    "AccountsNotesResponseUpdateAAccountNote",
+    "AccountsNotesResponseUpdateAAccountNoteDict",
+    "AccountsRequest",
+    "AccountsRequestDict",
+    "AccountsRequestUpdateAnAccountNew",
+    "AccountsRequestUpdateAnAccountNewDict",
+    "AccountsResponse",
+    "AccountsResponseCreateAnAccountNew",
+    "AccountsResponseCreateAnAccountNewDict",
+    "AccountsResponseDict",
+    "AccountsResponseRetrieveAnAccount",
+    "AccountsResponseRetrieveAnAccountDict",
+    "Action",
+    "ActionActiondata",
+    "ActionActiondataDict",
+    "ActionDict",
+    "ActionRequestMethod",
+    "ActionRequestMethodDict",
+    "Actiondata",
+    "ActiondataDict",
+    "ActiondataForm",
+    "ActiondataFormDict",
+    "AdditionalCriteriaDo",
+    "AdditionalCriteriaDoDict",
+    "AdditionalCriteriaElementDo",
+    "AdditionalCriteriaElementDoDict",
+    "AdditionalCriteriaRootDo",
+    "AdditionalCriteriaRootDoDict",
+    "Address",
+    "AddressAddressesResponse",
+    "AddressAddressesResponseDict",
+    "AddressDict",
+    "AddressGroups404Error",
+    "AddressGroups404ErrorDeleteAnAddressgroup",
+    "AddressGroups404ErrorDeleteAnAddressgroupDict",
+    "AddressGroups404ErrorDict",
+    "AddressLists404Error",
+    "AddressLists404ErrorDeleteAnAddresslist",
+    "AddressLists404ErrorDeleteAnAddresslistDict",
+    "AddressLists404ErrorDict",
+    "AddressWithCompanyName",
+    "AddressWithCompanyNameDict",
+    "Addresses404Error",
+    "Addresses404ErrorDict",
+    "Addresses404ErrorModel",
+    "Addresses404ErrorModelDict",
+    "AddressesRequest",
+    "AddressesRequestDict",
+    "AddressesResponse",
+    "AddressesResponseDict",
+    "AddressesResponseListAllAddresses",
+    "AddressesResponseListAllAddressesDict",
+    "AddressesResponseRetrieveAnAddress",
+    "AddressesResponseRetrieveAnAddressDict",
+    "AddressesResponseUpdateAnAddress",
+    "AddressesResponseUpdateAnAddressDict",
+    "AggFieldDo",
+    "AggFieldDoDict",
+    "AggregateDo",
+    "AggregateDoDict",
+    "AiBroadcastRequest",
+    "AiBroadcastRequestDict",
+    "AiBroadcastResponse",
+    "AiBroadcastResponseDict",
+    "AiBroadcastStatus",
+    "AiBroadcastStatusDict",
+    "AiBroadcastUpdateRequest",
+    "AiBroadcastUpdateRequestDict",
+    "AiCustomizationsPaginationMetadata",
+    "AiCustomizationsPaginationMetadataDict",
+    "AllMessagesArr",
+    "AllMessagesArrDict",
+    "Am2CreateSnapshotRequest",
+    "Am2CreateSnapshotRequestDict",
+    "Am2GetSnapshotsResponse",
+    "Am2GetSnapshotsResponseDict",
+    "Am2SnapshotResponse",
+    "Am2SnapshotResponseDict",
+    "AnswerPhoneDefaultCountry",
+    "AnswerPhoneDefaultCountryDict",
+    "AnswerType",
+    "AnswerTypeDict",
+    "ApiAiCustomizationsV1ProfilesChildAccountsResponse",
+    "ApiAiCustomizationsV1ProfilesChildAccountsResponseDict",
+    "ApiErrorResponse",
+    "ApiErrorResponseDict",
+    "ApiErrorResponseError",
+    "ApiErrorResponseErrorDict",
+    "ApiViolation",
+    "ApiViolationDict",
+    "Array",
+    "ArrayAccountCustomFieldDataBulkUpdateRequest",
+    "ArrayAccountCustomFieldDataBulkUpdateRequestDict",
+    "ArrayActiveCampaignApiV3DealsApi",
+    "ArrayActiveCampaignApiV3DealsApiDict",
+    "ArrayDealCustomFieldDataBulkUpdateRequest",
+    "ArrayDealCustomFieldDataBulkUpdateRequestDict",
+    "ArrayDict",
+    "AssignAccountsToProfileRequest",
+    "AssignAccountsToProfileRequestDict",
+    "AssignAccountsToProfileRequestPatchAiCustomizationsProfilesAssignAccounts",
+    "AssignAccountsToProfileRequestPatchAiCustomizationsProfilesAssignAccountsDict",
+    "AssignAccountsToProfileRequestPatchAiCustomizationsProfilesAssignAccountsOneOf",
+    "AssignAccountsToProfileRequestPatchAiCustomizationsProfilesAssignAccountsOneOfDict",
+    "AssignedAccounts",
+    "AssignedAccountsDict",
+    "Attributes",
+    "AttributesDict",
+    "Automation",
+    "AutomationAutomationsResponse",
+    "AutomationAutomationsResponseDict",
+    "AutomationDict",
+    "AutomationEntryCount",
+    "AutomationEntryCountDict",
+    "AutomationsResponse",
+    "AutomationsResponseDict",
+    "AutomationsResponseGetAutomationsById",
+    "AutomationsResponseGetAutomationsByIdDict",
+    "BodyFileType",
+    "BodyFileTypeDict",
+    "BodyType",
+    "BodyTypeDict",
+    "Border",
+    "BorderDict",
+    "BounceLog",
+    "BounceLogDict",
+    "Branding",
+    "BrandingBrandingsRequest",
+    "BrandingBrandingsRequestDict",
+    "BrandingDict",
+    "BrandingsRequest",
+    "BrandingsRequestDict",
+    "BrandingsResponse",
+    "BrandingsResponseBrandings",
+    "BrandingsResponseBrandingsDict",
+    "BrandingsResponseDict",
+    "BroadcastCreateRequest",
+    "BroadcastCreateRequestDict",
+    "BroadcastList",
+    "BroadcastListDict",
+    "BroadcastListResponse",
+    "BroadcastListResponseDict",
+    "BroadcastListsResponse",
+    "BroadcastListsResponseDict",
+    "BroadcastMessage",
+    "BroadcastMessageDict",
+    "BroadcastMetrics",
+    "BroadcastMetricsDict",
+    "BroadcastMetricsResponse",
+    "BroadcastMetricsResponseDict",
+    "BroadcastUpdateRequest",
+    "BroadcastUpdateRequestDict",
+    "Button",
+    "ButtonDict",
+    "ByTime",
+    "ByTimeDict",
+    "Calendar",
+    "CalendarCalendarsRequest",
+    "CalendarCalendarsRequestDict",
+    "CalendarCalendarsResponse",
+    "CalendarCalendarsResponseDict",
+    "CalendarDict",
+    "CalendarWithUserid",
+    "CalendarWithUseridDict",
+    "Calendars404Error",
+    "Calendars404ErrorDict",
+    "Calendars404ErrorListAllCalendarFeeds1",
+    "Calendars404ErrorListAllCalendarFeeds1Dict",
+    "CalendarsRequest",
+    "CalendarsRequestDict",
+    "CalendarsRequestUpdateACalendarFeed",
+    "CalendarsRequestUpdateACalendarFeedDict",
+    "CalendarsResponse",
+    "CalendarsResponseDict",
+    "CalendarsResponseListAllCalendarFeeds",
+    "CalendarsResponseListAllCalendarFeeds1",
+    "CalendarsResponseListAllCalendarFeeds1Dict",
+    "CalendarsResponseListAllCalendarFeedsDict",
+    "Callback",
+    "CallbackDict",
+    "Campaign",
+    "Campaign400Error",
+    "Campaign400ErrorCreateCampaign",
+    "Campaign400ErrorCreateCampaignDict",
+    "Campaign400ErrorDict",
+    "CampaignCampaignsResponse",
+    "CampaignCampaignsResponseDict",
+    "CampaignDict",
+    "CampaignRequest",
+    "CampaignRequestDict",
+    "CampaignResponse",
+    "CampaignResponseDict",
+    "CampaignsCopyResponse",
+    "CampaignsCopyResponseDict",
+    "CampaignsEditRequest",
+    "CampaignsEditRequestDict",
+    "CampaignsLinksResponse",
+    "CampaignsLinksResponseDict",
+    "CampaignsResponse",
+    "CampaignsResponseDict",
+    "CampaignsResponseRetrieveACampaign",
+    "CampaignsResponseRetrieveACampaignDict",
+    "Cfield",
+    "CfieldDict",
+    "CfieldForm",
+    "CfieldFormDict",
+    "ChildAccountData",
+    "ChildAccountDataDict",
+    "ChildAccountListResponse",
+    "ChildAccountListResponseDict",
+    "ChildAccountProfileResponse",
+    "ChildAccountProfileResponseDict",
+    "ChildAccountResponse",
+    "ChildAccountResponseDict",
+    "ChildAccountsPaginationMetadata",
+    "ChildAccountsPaginationMetadataDict",
+    "ChildAccountsProduct",
+    "ChildAccountsProductDict",
+    "ColorPickerBrandKit",
+    "ColorPickerBrandKitDict",
+    "Colors",
+    "ColorsDict",
+    "CompanyLocation",
+    "CompanyLocationDict",
+    "ConditionDo",
+    "ConditionDoDict",
+    "ConditionGroupDo",
+    "ConditionGroupDoDict",
+    "ConditionGroupDoSegmentsApi",
+    "ConditionGroupDoSegmentsApiDict",
+    "ConditionGroupFieldDo",
+    "ConditionGroupFieldDoDict",
+    "ConfigModel",
+    "ConfigModelDict",
+    "Configs404Error",
+    "Configs404ErrorDict",
+    "Configs404ErrorSetConfig",
+    "Configs404ErrorSetConfigDict",
+    "ConfigsResponse",
+    "ConfigsResponseDict",
+    "Connection",
+    "ConnectionActiveCampaignApiV3OtherApi",
+    "ConnectionActiveCampaignApiV3OtherApiDict",
+    "ConnectionConnectionsRequest",
+    "ConnectionConnectionsRequestDict",
+    "ConnectionConnectionsResponse",
+    "ConnectionConnectionsResponseDict",
+    "ConnectionConnectionsResponseListAllConnections",
+    "ConnectionConnectionsResponseListAllConnectionsDict",
+    "ConnectionConnectionsResponseUpdateConnection",
+    "ConnectionConnectionsResponseUpdateConnectionDict",
+    "ConnectionDict",
+    "ConnectionsRequest",
+    "ConnectionsRequestDict",
+    "ConnectionsRequestUpdateConnection",
+    "ConnectionsRequestUpdateConnectionDict",
+    "ConnectionsResponse",
+    "ConnectionsResponseDict",
+    "ConnectionsResponseListAllConnections",
+    "ConnectionsResponseListAllConnectionsDict",
+    "ConnectionsResponseUpdateConnection",
+    "ConnectionsResponseUpdateConnectionDict",
+    "Contact",
+    "ContactActiveCampaignApiV3ContactsApi",
+    "ContactActiveCampaignApiV3ContactsApiDict",
+    "ContactActiveCampaignApiV3FieldsApi",
+    "ContactActiveCampaignApiV3FieldsApiDict",
+    "ContactActiveCampaignApiV3OtherApi",
+    "ContactActiveCampaignApiV3OtherApiDict",
+    "ContactAutomation",
+    "ContactAutomationContactAutomationsRequest",
+    "ContactAutomationContactAutomationsRequestDict",
+    "ContactAutomationContactAutomationsResponse",
+    "ContactAutomationContactAutomationsResponseDict",
+    "ContactAutomationContactAutomationsResponseListAllContactAutomations",
+    "ContactAutomationContactAutomationsResponseListAllContactAutomationsDict",
+    "ContactAutomationContactAutomationsResponseRetrieveAContactautomation",
+    "ContactAutomationContactAutomationsResponseRetrieveAContactautomationDict",
+    "ContactAutomationContactsContactAutomationsResponse",
+    "ContactAutomationContactsContactAutomationsResponseDict",
+    "ContactAutomationDict",
+    "ContactAutomations403Error",
+    "ContactAutomations403ErrorDict",
+    "ContactAutomations403ErrorModel",
+    "ContactAutomations403ErrorModelDict",
+    "ContactAutomations404Error",
+    "ContactAutomations404ErrorDict",
+    "ContactAutomations404ErrorRetrieveAContactautomation",
+    "ContactAutomations404ErrorRetrieveAContactautomationDict",
+    "ContactAutomationsRequest",
+    "ContactAutomationsRequestDict",
+    "ContactAutomationsResponse",
+    "ContactAutomationsResponseDict",
+    "ContactAutomationsResponseListAllContactAutomations",
+    "ContactAutomationsResponseListAllContactAutomationsDict",
+    "ContactAutomationsResponseRetrieveAContactautomation",
+    "ContactAutomationsResponseRetrieveAContactautomationDict",
+    "ContactContactAutomationsResponse",
+    "ContactContactAutomationsResponseDict",
+    "ContactContactListsResponse",
+    "ContactContactListsResponseDict",
+    "ContactContactSyncRequest",
+    "ContactContactSyncRequestDict",
+    "ContactContactSyncResponse",
+    "ContactContactSyncResponseDict",
+    "ContactContactsContactDealsResponse",
+    "ContactContactsContactDealsResponseDict",
+    "ContactContactsRequest",
+    "ContactContactsRequestDict",
+    "ContactContactsResponse",
+    "ContactContactsResponseDict",
+    "ContactContactsResponseGetContact",
+    "ContactContactsResponseGetContactDict",
+    "ContactContactsResponseListAllContacts",
+    "ContactContactsResponseListAllContactsDict",
+    "ContactContactsResponseListAllContactsWithScoreValues",
+    "ContactContactsResponseListAllContactsWithScoreValuesDict",
+    "ContactContactsResponseUpdateAContactNew",
+    "ContactContactsResponseUpdateAContactNewDict",
+    "ContactCreateFail",
+    "ContactCreateFailDict",
+    "ContactDatum",
+    "ContactDatumDict",
+    "ContactDeal",
+    "ContactDealContactDealsRequest",
+    "ContactDealContactDealsRequestDict",
+    "ContactDealContactDealsRequestUpdateASecondaryContact",
+    "ContactDealContactDealsRequestUpdateASecondaryContactDict",
+    "ContactDealContactDealsResponse",
+    "ContactDealContactDealsResponseDict",
+    "ContactDealContactDealsResponseListAllSecondaryContacts",
+    "ContactDealContactDealsResponseListAllSecondaryContactsDict",
+    "ContactDealContactDealsResponseRetrieveASecondaryContact",
+    "ContactDealContactDealsResponseRetrieveASecondaryContactDict",
+    "ContactDealContactDealsResponseUpdateASecondaryContactWithDeals",
+    "ContactDealContactDealsResponseUpdateASecondaryContactWithDealsDict",
+    "ContactDealDict",
+    "ContactDeals404Error",
+    "ContactDeals404ErrorDict",
+    "ContactDeals404ErrorModel",
+    "ContactDeals404ErrorModelDict",
+    "ContactDeals422Error",
+    "ContactDeals422ErrorDict",
+    "ContactDeals422ErrorModel",
+    "ContactDeals422ErrorModelDict",
+    "ContactDealsRequest",
+    "ContactDealsRequestDict",
+    "ContactDealsRequestUpdateASecondaryContact",
+    "ContactDealsRequestUpdateASecondaryContactDict",
+    "ContactDealsResponse",
+    "ContactDealsResponseDict",
+    "ContactDealsResponseListAllSecondaryContacts",
+    "ContactDealsResponseListAllSecondaryContactsDict",
+    "ContactDealsResponseRetrieveASecondaryContact",
+    "ContactDealsResponseRetrieveASecondaryContactDict",
+    "ContactDealsResponseUpdateASecondaryContactWithDeals",
+    "ContactDealsResponseUpdateASecondaryContactWithDealsDict",
+    "ContactDealsResponseWithErrors",
+    "ContactDealsResponseWithErrorsDict",
+    "ContactDict",
+    "ContactFieldValuesResponse",
+    "ContactFieldValuesResponseDict",
+    "ContactGoal",
+    "ContactGoalDict",
+    "ContactList",
+    "ContactListContactListsRequest",
+    "ContactListContactListsRequestDict",
+    "ContactListContactListsResponse",
+    "ContactListContactListsResponseDict",
+    "ContactListContactsContactListsResponse",
+    "ContactListContactsContactListsResponseDict",
+    "ContactListDict",
+    "ContactListsRequest",
+    "ContactListsRequestDict",
+    "ContactListsResponse",
+    "ContactListsResponseDict",
+    "ContactMessage",
+    "ContactMessageDict",
+    "ContactNote",
+    "ContactNoteDict",
+    "ContactReadSimple",
+    "ContactReadSimpleDict",
+    "ContactSyncRequest",
+    "ContactSyncRequestDict",
+    "ContactSyncResponse",
+    "ContactSyncResponseDict",
+    "ContactTag",
+    "ContactTagContactTagsResponse",
+    "ContactTagContactTagsResponseDict",
+    "ContactTagDict",
+    "ContactTagWhatsAppFlowsApi",
+    "ContactTagWhatsAppFlowsApiDict",
+    "ContactTags404Error",
+    "ContactTags404ErrorCreateContactTag",
+    "ContactTags404ErrorCreateContactTagDict",
+    "ContactTags404ErrorDict",
+    "ContactTags404ErrorRemoveAContactsTag",
+    "ContactTags404ErrorRemoveAContactsTagDict",
+    "ContactTags404ErrorRemoveAContactsTagModel",
+    "ContactTags404ErrorRemoveAContactsTagModelDict",
+    "ContactTags422Error",
+    "ContactTags422ErrorCreateContactTag",
+    "ContactTags422ErrorCreateContactTagDict",
+    "ContactTags422ErrorDict",
+    "ContactTagsRequest",
+    "ContactTagsRequestDict",
+    "ContactTagsResponse",
+    "ContactTagsResponseDict",
+    "Contacts404Error",
+    "Contacts404ErrorDict",
+    "Contacts404ErrorModel",
+    "Contacts404ErrorModelDict",
+    "Contacts422Error",
+    "Contacts422ErrorCreateANewContact",
+    "Contacts422ErrorCreateANewContactDict",
+    "Contacts422ErrorDict",
+    "ContactsAccountContacts404Error",
+    "ContactsAccountContacts404ErrorDict",
+    "ContactsAccountContacts404ErrorRetrieveContactAccountContacts",
+    "ContactsAccountContacts404ErrorRetrieveContactAccountContactsDict",
+    "ContactsAccountContactsResponse",
+    "ContactsAccountContactsResponseDict",
+    "ContactsAutomationEntryCounts404Error",
+    "ContactsAutomationEntryCounts404ErrorDict",
+    "ContactsAutomationEntryCounts404ErrorRetrieveContactAutomationEntryCounts",
+    "ContactsAutomationEntryCounts404ErrorRetrieveContactAutomationEntryCountsDict",
+    "ContactsAutomationEntryCountsResponse",
+    "ContactsAutomationEntryCountsResponseDict",
+    "ContactsBounceLogs404Error",
+    "ContactsBounceLogs404ErrorDict",
+    "ContactsBounceLogs404ErrorRetrieveContactBounceLogs",
+    "ContactsBounceLogs404ErrorRetrieveContactBounceLogsDict",
+    "ContactsBounceLogsResponse",
+    "ContactsBounceLogsResponseDict",
+    "ContactsContactAutomations404Error",
+    "ContactsContactAutomations404ErrorDict",
+    "ContactsContactAutomations404ErrorListAllContactautomationsForContact",
+    "ContactsContactAutomations404ErrorListAllContactautomationsForContactDict",
+    "ContactsContactAutomationsResponse",
+    "ContactsContactAutomationsResponseDict",
+    "ContactsContactData404Error",
+    "ContactsContactData404ErrorDict",
+    "ContactsContactData404ErrorRetrieveContactData",
+    "ContactsContactData404ErrorRetrieveContactDataDict",
+    "ContactsContactDataResponse",
+    "ContactsContactDataResponseDict",
+    "ContactsContactDeals404Error",
+    "ContactsContactDeals404ErrorDict",
+    "ContactsContactDeals404ErrorRetrieveContactDealsList",
+    "ContactsContactDeals404ErrorRetrieveContactDealsListDict",
+    "ContactsContactDealsResponse",
+    "ContactsContactDealsResponseDict",
+    "ContactsContactGoals404Error",
+    "ContactsContactGoals404ErrorDict",
+    "ContactsContactGoals404ErrorRetrieveContactGoals",
+    "ContactsContactGoals404ErrorRetrieveContactGoalsDict",
+    "ContactsContactGoalsResponse",
+    "ContactsContactGoalsResponseDict",
+    "ContactsContactLists404Error",
+    "ContactsContactLists404ErrorDict",
+    "ContactsContactLists404ErrorRetrieveContactListMemberships",
+    "ContactsContactLists404ErrorRetrieveContactListMembershipsDict",
+    "ContactsContactListsResponse",
+    "ContactsContactListsResponseDict",
+    "ContactsContactLogs404Error",
+    "ContactsContactLogs404ErrorDict",
+    "ContactsContactLogs404ErrorRetrieveContactLogs",
+    "ContactsContactLogs404ErrorRetrieveContactLogsDict",
+    "ContactsContactLogsResponse",
+    "ContactsContactLogsResponseDict",
+    "ContactsDeals404Error",
+    "ContactsDeals404ErrorDict",
+    "ContactsDeals404ErrorRetrieveContactDeals",
+    "ContactsDeals404ErrorRetrieveContactDealsDict",
+    "ContactsDealsResponse",
+    "ContactsDealsResponseDict",
+    "ContactsFieldValues404Error",
+    "ContactsFieldValues404ErrorDict",
+    "ContactsFieldValues404ErrorRetrieveContactFieldValues",
+    "ContactsFieldValues404ErrorRetrieveContactFieldValuesDict",
+    "ContactsFieldValuesResponse",
+    "ContactsFieldValuesResponseDict",
+    "ContactsGeoIps404Error",
+    "ContactsGeoIps404ErrorDict",
+    "ContactsGeoIps404ErrorRetrieveContactGeoIps",
+    "ContactsGeoIps404ErrorRetrieveContactGeoIpsDict",
+    "ContactsGeoIpsResponse",
+    "ContactsGeoIpsResponseDict",
+    "ContactsNotes404Error",
+    "ContactsNotes404ErrorDict",
+    "ContactsNotes404ErrorRetrieveContactNotes",
+    "ContactsNotes404ErrorRetrieveContactNotesDict",
+    "ContactsNotesResponse",
+    "ContactsNotesResponseDict",
+    "ContactsOrganization404Error",
+    "ContactsOrganization404ErrorDict",
+    "ContactsOrganization404ErrorRetrieveContactOrganization",
+    "ContactsOrganization404ErrorRetrieveContactOrganizationDict",
+    "ContactsOrganizationResponse",
+    "ContactsOrganizationResponseDict",
+    "ContactsPlusAppend404Error",
+    "ContactsPlusAppend404ErrorDict",
+    "ContactsPlusAppend404ErrorRetrieveContactPlusAppend",
+    "ContactsPlusAppend404ErrorRetrieveContactPlusAppendDict",
+    "ContactsPlusAppendResponse",
+    "ContactsPlusAppendResponseDict",
+    "ContactsRequest",
+    "ContactsRequestDict",
+    "ContactsRequestUpdateAContactNew",
+    "ContactsRequestUpdateAContactNewDict",
+    "ContactsResponse",
+    "ContactsResponseDict",
+    "ContactsResponseGetContact",
+    "ContactsResponseGetContactDict",
+    "ContactsResponseListAllContacts",
+    "ContactsResponseListAllContactsDict",
+    "ContactsResponseListAllContactsOneOf",
+    "ContactsResponseListAllContactsOneOfDict",
+    "ContactsResponseListAllContactsWithScoreValues",
+    "ContactsResponseListAllContactsWithScoreValuesDict",
+    "ContactsResponseUpdateAContactNew",
+    "ContactsResponseUpdateAContactNewDict",
+    "ContactsScoreValues404Error",
+    "ContactsScoreValues404ErrorDict",
+    "ContactsScoreValues404ErrorRetrieveAContactsScoreValue",
+    "ContactsScoreValues404ErrorRetrieveAContactsScoreValueDict",
+    "ContactsScoreValuesResponse",
+    "ContactsScoreValuesResponseDict",
+    "ContactsTrackingLogs404Error",
+    "ContactsTrackingLogs404ErrorDict",
+    "ContactsTrackingLogs404ErrorRetrieveContactTrackingLogs",
+    "ContactsTrackingLogs404ErrorRetrieveContactTrackingLogsDict",
+    "ContactsTrackingLogsResponse",
+    "ContactsTrackingLogsResponseDict",
+    "ContactsTrackingLogsResponseGetContactsTrackingLogsevents",
+    "ContactsTrackingLogsResponseGetContactsTrackingLogseventsDict",
+    "ContentEditorMarkup404Error",
+    "ContentEditorMarkup404ErrorDict",
+    "ContentEditorMarkup404ErrorGetEditorMarkup",
+    "ContentEditorMarkup404ErrorGetEditorMarkupDict",
+    "ContentEditorMarkupResponse",
+    "ContentEditorMarkupResponseDict",
+    "ConversationEdit",
+    "ConversationEditDict",
+    "ConversationReadSimple",
+    "ConversationReadSimpleDict",
+    "ConversationTag",
+    "ConversationTagDict",
+    "CreateAccountRequest",
+    "CreateAccountRequestDict",
+    "CreateCustomInstructionRequest",
+    "CreateCustomInstructionRequestDict",
+    "CreateCustomInstructionResponse",
+    "CreateCustomInstructionResponseDict",
+    "CreateProfileRequest",
+    "CreateProfileRequestDict",
+    "CreateProfileResponse",
+    "CreateProfileResponseDict",
+    "CreditsResponse",
+    "CreditsResponseDict",
+    "Currencies",
+    "CurrenciesDict",
+    "CustomInstructionListResponse",
+    "CustomInstructionListResponseDict",
+    "CustomInstructionResponse",
+    "CustomInstructionResponseDict",
+    "CustomObjectsRecords400Error",
+    "CustomObjectsRecords400ErrorDict",
+    "CustomObjectsRecords400ErrorModel",
+    "CustomObjectsRecords400ErrorModelDict",
+    "CustomObjectsRecords404Error",
+    "CustomObjectsRecords404ErrorDict",
+    "CustomObjectsRecords404ErrorListRecordsCreatedFromASchema",
+    "CustomObjectsRecords404ErrorListRecordsCreatedFromASchemaDict",
+    "CustomObjectsRecords422Error",
+    "CustomObjectsRecords422ErrorCreateOrUpdateRecord",
+    "CustomObjectsRecords422ErrorCreateOrUpdateRecordDict",
+    "CustomObjectsRecords422ErrorDict",
+    "CustomObjectsRecordsExternal400Error",
+    "CustomObjectsRecordsExternal400ErrorDeleteARecordByExternalId",
+    "CustomObjectsRecordsExternal400ErrorDeleteARecordByExternalIdDict",
+    "CustomObjectsRecordsExternal400ErrorDict",
+    "CustomObjectsRecordsRequest",
+    "CustomObjectsRecordsRequestDict",
+    "CustomObjectsRecordsResponse",
+    "CustomObjectsRecordsResponseCreateOrUpdateRecord",
+    "CustomObjectsRecordsResponseCreateOrUpdateRecordDict",
+    "CustomObjectsRecordsResponseDict",
+    "CustomObjectsRecordsResponseGetASingleRecord",
+    "CustomObjectsRecordsResponseGetASingleRecordDict",
+    "CustomObjectsSchemas404Error",
+    "CustomObjectsSchemas404ErrorDict",
+    "CustomObjectsSchemas404ErrorModel",
+    "CustomObjectsSchemas404ErrorModelDict",
+    "CustomObjectsSchemas422Error",
+    "CustomObjectsSchemas422ErrorDict",
+    "CustomObjectsSchemas422ErrorUpdateASchema",
+    "CustomObjectsSchemas422ErrorUpdateASchemaDict",
+    "CustomObjectsSchemasChildResponse",
+    "CustomObjectsSchemasChildResponseDict",
+    "CustomObjectsSchemasFieldsResponse",
+    "CustomObjectsSchemasFieldsResponseDeleteAField1",
+    "CustomObjectsSchemasFieldsResponseDeleteAField1Dict",
+    "CustomObjectsSchemasFieldsResponseDict",
+    "CustomObjectsSchemasPublicRequest",
+    "CustomObjectsSchemasPublicRequestDict",
+    "CustomObjectsSchemasPublicResponse",
+    "CustomObjectsSchemasPublicResponseDict",
+    "CustomObjectsSchemasRequest",
+    "CustomObjectsSchemasRequestDict",
+    "CustomObjectsSchemasRequestUpdateASchema",
+    "CustomObjectsSchemasRequestUpdateASchemaDict",
+    "CustomObjectsSchemasResponse",
+    "CustomObjectsSchemasResponseCreateASchema",
+    "CustomObjectsSchemasResponseCreateASchemaDict",
+    "CustomObjectsSchemasResponseDict",
+    "CustomObjectsSchemasResponseUpdateASchema",
+    "CustomObjectsSchemasResponseUpdateASchemaDict",
+    "CustomObjectsSchemasResponseWithSchema",
+    "CustomObjectsSchemasResponseWithSchemaDict",
+    "Data",
+    "DataActiveCampaignApiV3AccountsApi",
+    "DataActiveCampaignApiV3AccountsApiDict",
+    "DataDict",
+    "Deal",
+    "DealActiveCampaignApiV3DealsApi",
+    "DealActiveCampaignApiV3DealsApiDict",
+    "DealContactDealsResponse",
+    "DealContactDealsResponseDict",
+    "DealContactsContactDealsResponse",
+    "DealContactsContactDealsResponseDict",
+    "DealContactsDealsResponse",
+    "DealContactsDealsResponseDict",
+    "DealCustomFieldData404Error",
+    "DealCustomFieldData404ErrorDict",
+    "DealCustomFieldData404ErrorModel",
+    "DealCustomFieldData404ErrorModelDict",
+    "DealCustomFieldData422Error",
+    "DealCustomFieldData422ErrorDict",
+    "DealCustomFieldData422ErrorUpdateACustomDealFieldValue",
+    "DealCustomFieldData422ErrorUpdateACustomDealFieldValueDict",
+    "DealCustomFieldDataBulkCreateRequest",
+    "DealCustomFieldDataBulkCreateRequestDict",
+    "DealCustomFieldDataBulkCreateResponse",
+    "DealCustomFieldDataBulkCreateResponseDict",
+    "DealCustomFieldDataBulkUpdateRequest",
+    "DealCustomFieldDataBulkUpdateRequestDict",
+    "DealCustomFieldDataBulkUpdateResponse",
+    "DealCustomFieldDataBulkUpdateResponseDict",
+    "DealCustomFieldDataRequest",
+    "DealCustomFieldDataRequestDict",
+    "DealCustomFieldDataRequestUpdateACustomDealFieldValue",
+    "DealCustomFieldDataRequestUpdateACustomDealFieldValueDict",
+    "DealCustomFieldDataResponse",
+    "DealCustomFieldDataResponseCreateCustomDealFieldValue",
+    "DealCustomFieldDataResponseCreateCustomDealFieldValueDict",
+    "DealCustomFieldDataResponseCreateCustomDealFieldValueOneOf",
+    "DealCustomFieldDataResponseCreateCustomDealFieldValueOneOfDict",
+    "DealCustomFieldDataResponseCreateCustomDealFieldValueWithErrorsAsErrorList",
+    "DealCustomFieldDataResponseCreateCustomDealFieldValueWithErrorsAsErrorListDict",
+    "DealCustomFieldDataResponseDeleteACustomDealFieldData",
+    "DealCustomFieldDataResponseDeleteACustomDealFieldDataDict",
+    "DealCustomFieldDataResponseDict",
+    "DealCustomFieldDataResponseListAllCustomFielddataFieldValues",
+    "DealCustomFieldDataResponseListAllCustomFielddataFieldValuesDict",
+    "DealCustomFieldDatum",
+    "DealCustomFieldDatumDealCustomFieldDataRequest",
+    "DealCustomFieldDatumDealCustomFieldDataRequestDict",
+    "DealCustomFieldDatumDealCustomFieldDataResponse",
+    "DealCustomFieldDatumDealCustomFieldDataResponseDict",
+    "DealCustomFieldDatumDict",
+    "DealCustomFieldMeta404Error",
+    "DealCustomFieldMeta404ErrorDict",
+    "DealCustomFieldMeta404ErrorModel",
+    "DealCustomFieldMeta404ErrorModelDict",
+    "DealCustomFieldMetaRequest",
+    "DealCustomFieldMetaRequestDict",
+    "DealCustomFieldMetaRequestUpdateACustomDealFieldMeta",
+    "DealCustomFieldMetaRequestUpdateACustomDealFieldMetaDict",
+    "DealCustomFieldMetaResponse",
+    "DealCustomFieldMetaResponseDeleteACustomDealFieldMeta",
+    "DealCustomFieldMetaResponseDeleteACustomDealFieldMetaDict",
+    "DealCustomFieldMetaResponseDict",
+    "DealCustomFieldMetaResponseRetrieveAllCustomDealFieldMeta",
+    "DealCustomFieldMetaResponseRetrieveAllCustomDealFieldMetaDict",
+    "DealCustomFieldMetum",
+    "DealCustomFieldMetumDealCustomFieldMetaRequest",
+    "DealCustomFieldMetumDealCustomFieldMetaRequestDict",
+    "DealCustomFieldMetumDealCustomFieldMetaResponse",
+    "DealCustomFieldMetumDealCustomFieldMetaResponseDict",
+    "DealCustomFieldMetumDealCustomFieldMetaResponseRetrieveAllCustomDealFieldMeta",
+    "DealCustomFieldMetumDealCustomFieldMetaResponseRetrieveAllCustomDealFieldMetaDict",
+    "DealCustomFieldMetumDict",
+    "DealDealStagesDealsRequest",
+    "DealDealStagesDealsRequestDict",
+    "DealDealStagesDealsResponse",
+    "DealDealStagesDealsResponseDict",
+    "DealDealTasktypesDealTasksResponse",
+    "DealDealTasktypesDealTasksResponseDict",
+    "DealDealsBulkUpdateRequest",
+    "DealDealsBulkUpdateRequestDict",
+    "DealDealsNotesResponse",
+    "DealDealsNotesResponseDict",
+    "DealDealsNotesResponseUpdateADealNote",
+    "DealDealsNotesResponseUpdateADealNoteDict",
+    "DealDealsRequest",
+    "DealDealsRequestDict",
+    "DealDealsResponse",
+    "DealDealsResponseDict",
+    "DealDealsResponseRetrieveADeal",
+    "DealDealsResponseRetrieveADealDict",
+    "DealDict",
+    "DealGroup",
+    "DealGroupDealGroupGetInaccessibleDealGroupsResponse",
+    "DealGroupDealGroupGetInaccessibleDealGroupsResponseDict",
+    "DealGroupDealGroupsRequest",
+    "DealGroupDealGroupsRequestDict",
+    "DealGroupDealGroupsResponse",
+    "DealGroupDealGroupsResponseDict",
+    "DealGroupDealGroupsResponseUpdateAPipeline",
+    "DealGroupDealGroupsResponseUpdateAPipelineDict",
+    "DealGroupDict",
+    "DealGroupGetInaccessibleDealGroups422Error",
+    "DealGroupGetInaccessibleDealGroups422ErrorDict",
+    "DealGroupGetInaccessibleDealGroups422ErrorRetrieveInaccessiblePipelinesByUser",
+    "DealGroupGetInaccessibleDealGroups422ErrorRetrieveInaccessiblePipelinesByUserDict",
+    "DealGroupGetInaccessibleDealGroupsResponse",
+    "DealGroupGetInaccessibleDealGroupsResponseDict",
+    "DealGroupGetInaccessibleDealGroupsResponseRetrieveInaccessiblePipelinesByUser",
+    "DealGroupGetInaccessibleDealGroupsResponseRetrieveInaccessiblePipelinesByUserDict",
+    "DealGroupUser",
+    "DealGroupUserDict",
+    "DealGroupWithCdate",
+    "DealGroupWithCdateDict",
+    "DealGroupsRequest",
+    "DealGroupsRequestDict",
+    "DealGroupsRequestUpdateAPipeline",
+    "DealGroupsRequestUpdateAPipelineDict",
+    "DealGroupsResponse",
+    "DealGroupsResponseDict",
+    "DealGroupsResponseListAllPipelines",
+    "DealGroupsResponseListAllPipelinesDict",
+    "DealGroupsResponseRetrieveAPipeline",
+    "DealGroupsResponseRetrieveAPipelineDict",
+    "DealGroupsResponseUpdateAPipeline",
+    "DealGroupsResponseUpdateAPipelineDict",
+    "DealRole",
+    "DealRoleDict",
+    "DealRolesRequest",
+    "DealRolesRequestDict",
+    "DealRolesResponse",
+    "DealRolesResponseCreateADealRole",
+    "DealRolesResponseCreateADealRoleDict",
+    "DealRolesResponseDict",
+    "DealStage",
+    "DealStageDealStagesRequest",
+    "DealStageDealStagesRequestDict",
+    "DealStageDealStagesRequestUpdateADealStage",
+    "DealStageDealStagesRequestUpdateADealStageDict",
+    "DealStageDealStagesResponse",
+    "DealStageDealStagesResponseDict",
+    "DealStageDict",
+    "DealStageWithCdateAsString",
+    "DealStageWithCdateAsStringDict",
+    "DealStagesDeals422Error",
+    "DealStagesDeals422ErrorDict",
+    "DealStagesDeals422ErrorMoveDealsToAnotherDealStage",
+    "DealStagesDeals422ErrorMoveDealsToAnotherDealStageDict",
+    "DealStagesDealsRequest",
+    "DealStagesDealsRequestDict",
+    "DealStagesDealsResponse",
+    "DealStagesDealsResponseDict",
+    "DealStagesRequest",
+    "DealStagesRequestDict",
+    "DealStagesRequestUpdateADealStage",
+    "DealStagesRequestUpdateADealStageDict",
+    "DealStagesResponse",
+    "DealStagesResponseDict",
+    "DealStagesResponseListAllDealStages",
+    "DealStagesResponseListAllDealStagesDict",
+    "DealStagesResponseRetrieveADealStage",
+    "DealStagesResponseRetrieveADealStageDict",
+    "DealTask",
+    "DealTaskDealTasksRequest",
+    "DealTaskDealTasksRequestDict",
+    "DealTaskDealTasksResponse",
+    "DealTaskDealTasksResponseDict",
+    "DealTaskDealTasksResponseGetTask",
+    "DealTaskDealTasksResponseGetTaskDict",
+    "DealTaskDealTasktypesDealTasksRequest",
+    "DealTaskDealTasktypesDealTasksRequestDict",
+    "DealTaskDealTasktypesDealTasksResponse",
+    "DealTaskDealTasktypesDealTasksResponseDict",
+    "DealTaskDict",
+    "DealTasksRequest",
+    "DealTasksRequestDict",
+    "DealTasksRequestUpdateTask",
+    "DealTasksRequestUpdateTaskDict",
+    "DealTasksResponse",
+    "DealTasksResponseDict",
+    "DealTasksResponseGetTask",
+    "DealTasksResponseGetTaskDict",
+    "DealTasktype",
+    "DealTasktypeActiveCampaignApiV3TasksApi",
+    "DealTasktypeActiveCampaignApiV3TasksApiDict",
+    "DealTasktypeDealTasktypesRequest",
+    "DealTasktypeDealTasktypesRequestDict",
+    "DealTasktypeDealTasktypesResponse",
+    "DealTasktypeDealTasktypesResponseDict",
+    "DealTasktypeDealTasktypesResponseListAllDealTaskTypes",
+    "DealTasktypeDealTasktypesResponseListAllDealTaskTypesDict",
+    "DealTasktypeDict",
+    "DealTasktypesDealTasksRequest",
+    "DealTasktypesDealTasksRequestDict",
+    "DealTasktypesDealTasksResponse",
+    "DealTasktypesDealTasksResponseDict",
+    "DealTasktypesRequest",
+    "DealTasktypesRequestDict",
+    "DealTasktypesRequestUpdateADealTaskType",
+    "DealTasktypesRequestUpdateADealTaskTypeDict",
+    "DealTasktypesResponse",
+    "DealTasktypesResponseDict",
+    "DealTasktypesResponseListAllDealTaskTypes",
+    "DealTasktypesResponseListAllDealTaskTypesDict",
+    "DealsBucket",
+    "DealsBucketDict",
+    "DealsBulkUpdate422Error",
+    "DealsBulkUpdate422ErrorBulkUpdateDealOwners",
+    "DealsBulkUpdate422ErrorBulkUpdateDealOwnersDict",
+    "DealsBulkUpdate422ErrorDict",
+    "DealsBulkUpdateRequest",
+    "DealsBulkUpdateRequestDict",
+    "DealsBulkUpdateResponse",
+    "DealsBulkUpdateResponseBulkUpdateDealOwners",
+    "DealsBulkUpdateResponseBulkUpdateDealOwnersDict",
+    "DealsBulkUpdateResponseDict",
+    "DealsNotesRequest",
+    "DealsNotesRequestDict",
+    "DealsNotesRequestUpdateADealNote",
+    "DealsNotesRequestUpdateADealNoteDict",
+    "DealsNotesResponse",
+    "DealsNotesResponseDict",
+    "DealsNotesResponseUpdateADealNote",
+    "DealsNotesResponseUpdateADealNoteDict",
+    "DealsRequest",
+    "DealsRequestDict",
+    "DealsRequestUpdateADealNew",
+    "DealsRequestUpdateADealNewDict",
+    "DealsResponse",
+    "DealsResponseDict",
+    "DealsResponseRetrieveADeal",
+    "DealsResponseRetrieveADealDict",
+    "Details",
+    "DetailsDict",
+    "DocumentDownloadUrlResponse",
+    "DocumentDownloadUrlResponseDict",
+    "EcomCustomer",
+    "EcomCustomerDict",
+    "EcomCustomerEcomCustomersRequest",
+    "EcomCustomerEcomCustomersRequestDict",
+    "EcomCustomerEcomCustomersResponse",
+    "EcomCustomerEcomCustomersResponseDict",
+    "EcomCustomerEcomCustomersResponseGetCustomer",
+    "EcomCustomerEcomCustomersResponseGetCustomerDict",
+    "EcomCustomerWithTotalRevenue",
+    "EcomCustomerWithTotalRevenueDict",
+    "EcomCustomersRequest",
+    "EcomCustomersRequestDict",
+    "EcomCustomersRequestUpdateCustomer",
+    "EcomCustomersRequestUpdateCustomerDict",
+    "EcomCustomersResponse",
+    "EcomCustomersResponseDict",
+    "EcomCustomersResponseGetCustomer",
+    "EcomCustomersResponseGetCustomerDict",
+    "EcomCustomersResponseListAllCustomers",
+    "EcomCustomersResponseListAllCustomersDict",
+    "EcomCustomersResponseUpdateCustomer",
+    "EcomCustomersResponseUpdateCustomerDict",
+    "EcomOrder",
+    "EcomOrderDict",
+    "EcomOrderDiscount",
+    "EcomOrderDiscountDict",
+    "EcomOrderEcomOrdersRequest",
+    "EcomOrderEcomOrdersRequestDict",
+    "EcomOrderEcomOrdersResponse",
+    "EcomOrderEcomOrdersResponseDict",
+    "EcomOrderEcomOrdersResponseGetOrder",
+    "EcomOrderEcomOrdersResponseGetOrderDict",
+    "EcomOrderEcomOrdersResponseUpdateOrder",
+    "EcomOrderEcomOrdersResponseUpdateOrderDict",
+    "EcomOrderProduct",
+    "EcomOrderProductDict",
+    "EcomOrderProductWithOrderid",
+    "EcomOrderProductWithOrderidDict",
+    "EcomOrderProducts404Error",
+    "EcomOrderProducts404ErrorDict",
+    "EcomOrderProducts404ErrorRetrieveAnEcomorderproduct",
+    "EcomOrderProducts404ErrorRetrieveAnEcomorderproductDict",
+    "EcomOrderProductsResponse",
+    "EcomOrderProductsResponseDict",
+    "EcomOrderProductsResponseRetrieveAnEcomorderproduct",
+    "EcomOrderProductsResponseRetrieveAnEcomorderproductDict",
+    "EcomOrdersOrderProductsResponse",
+    "EcomOrdersOrderProductsResponseDict",
+    "EcomOrdersRequest",
+    "EcomOrdersRequestDict",
+    "EcomOrdersRequestUpdateOrder",
+    "EcomOrdersRequestUpdateOrderDict",
+    "EcomOrdersResponse",
+    "EcomOrdersResponseDict",
+    "EcomOrdersResponseGetOrder",
+    "EcomOrdersResponseGetOrderDict",
+    "EcomOrdersResponseUpdateOrder",
+    "EcomOrdersResponseUpdateOrderDict",
+    "Entitlements",
+    "EntitlementsDict",
+    "Entry",
+    "EntryDict",
+    "Error",
+    "ErrorActiveCampaignApiV3CustomObjectsApi",
+    "ErrorActiveCampaignApiV3CustomObjectsApiDict",
+    "ErrorActiveCampaignApiV3FieldsApi",
+    "ErrorActiveCampaignApiV3FieldsApiDict",
+    "ErrorActiveCampaignApiV3TasksApi",
+    "ErrorActiveCampaignApiV3TasksApiDict",
+    "ErrorContactTags404Error",
+    "ErrorContactTags404ErrorDict",
+    "ErrorContactTags422Error",
+    "ErrorContactTags422ErrorDict",
+    "ErrorDealCustomFieldDataResponse",
+    "ErrorDealCustomFieldDataResponseDict",
+    "ErrorDealStagesDeals422Error",
+    "ErrorDealStagesDeals422ErrorDict",
+    "ErrorDetail",
+    "ErrorDetailDict",
+    "ErrorDetailDo",
+    "ErrorDetailDoDict",
+    "ErrorDict",
+    "ErrorGroupMembers404Error",
+    "ErrorGroupMembers404ErrorDict",
+    "ErrorListsExclusions422Error",
+    "ErrorListsExclusions422ErrorDict",
+    "ErrorResponse400RootDo",
+    "ErrorResponse400RootDoDict",
+    "ErrorResponse400RootDoError",
+    "ErrorResponse400RootDoErrorDict",
+    "ErrorResponse404RootDo",
+    "ErrorResponse404RootDoDict",
+    "ErrorResponse404RootDoError",
+    "ErrorResponse404RootDoErrorDict",
+    "ErrorResponseRootDo",
+    "ErrorResponseRootDoDict",
+    "ErrorResponseRootDoError",
+    "ErrorResponseRootDoErrorDict",
+    "ErrorResponseRootDoErrorSegmentsMatchOneApi",
+    "ErrorResponseRootDoErrorSegmentsMatchOneApiDict",
+    "ErrorResponseRootDoSegmentsMatchOneApi",
+    "ErrorResponseRootDoSegmentsMatchOneApiDict",
+    "ErrorSourceDo",
+    "ErrorSourceDoDict",
+    "ErrorStripoConfig422Error",
+    "ErrorStripoConfig422ErrorDict",
+    "ErrorWithDetail",
+    "ErrorWithDetailDict",
+    "ErrorWithDetailWithoutStatus",
+    "ErrorWithDetailWithoutStatusDict",
+    "ErrorWithStatus",
+    "ErrorWithStatusDict",
+    "EventRequest",
+    "EventRequestDict",
+    "EventResponse",
+    "EventResponseDict",
+    "EventTracking",
+    "EventTrackingDict",
+    "EventTrackingEvent",
+    "EventTrackingEventDict",
+    "EventTrackingEventEventTrackingEventsResponse",
+    "EventTrackingEventEventTrackingEventsResponseDict",
+    "EventTrackingEventsRequest",
+    "EventTrackingEventsRequestDict",
+    "EventTrackingEventsResponse",
+    "EventTrackingEventsResponseDict",
+    "EventTrackingRequest",
+    "EventTrackingRequestDict",
+    "Exclusion",
+    "ExclusionDict",
+    "FailureDetail",
+    "FailureDetailDict",
+    "FailureDetailsResponse",
+    "FailureDetailsResponseDict",
+    "FailureReason",
+    "FailureReasonDict",
+    "FieldAccount",
+    "FieldAccountDict",
+    "FieldActiveCampaignApiV3BulkImportApi",
+    "FieldActiveCampaignApiV3BulkImportApiDict",
+    "FieldActiveCampaignApiV3CustomObjectsApi",
+    "FieldActiveCampaignApiV3CustomObjectsApiDict",
+    "FieldActiveCampaignApiV3FieldsApi",
+    "FieldActiveCampaignApiV3FieldsApiDict",
+    "FieldDo",
+    "FieldDoDict",
+    "FieldDoSegmentsApi",
+    "FieldDoSegmentsApiDict",
+    "FieldFieldsRequest",
+    "FieldFieldsRequestDict",
+    "FieldFieldsResponse",
+    "FieldFieldsResponseDict",
+    "FieldFieldsResponseRetrieveACustomFieldContact",
+    "FieldFieldsResponseRetrieveACustomFieldContactDict",
+    "FieldFieldsResponseUpdateAField",
+    "FieldFieldsResponseUpdateAFieldDict",
+    "FieldModel",
+    "FieldModelDict",
+    "FieldOption",
+    "FieldOptionBulk422Error",
+    "FieldOptionBulk422ErrorCreateCustomFieldOptions",
+    "FieldOptionBulk422ErrorCreateCustomFieldOptionsDict",
+    "FieldOptionBulk422ErrorDict",
+    "FieldOptionBulkRequest",
+    "FieldOptionBulkRequestDict",
+    "FieldOptionBulkResponse",
+    "FieldOptionBulkResponseDict",
+    "FieldOptionDict",
+    "FieldRel",
+    "FieldRelDict",
+    "FieldRelFieldRelsRequest",
+    "FieldRelFieldRelsRequestDict",
+    "FieldRelFieldRelsResponse",
+    "FieldRelFieldRelsResponseDict",
+    "FieldRels403Error",
+    "FieldRels403ErrorDict",
+    "FieldRels403ErrorModel",
+    "FieldRels403ErrorModelDict",
+    "FieldRelsRequest",
+    "FieldRelsRequestDict",
+    "FieldRelsResponse",
+    "FieldRelsResponseDict",
+    "FieldSchema",
+    "FieldSchemaCustomObjectsSchemasChildResponse",
+    "FieldSchemaCustomObjectsSchemasChildResponseDict",
+    "FieldSchemaCustomObjectsSchemasPublicResponse",
+    "FieldSchemaCustomObjectsSchemasPublicResponseDict",
+    "FieldSchemaDict",
+    "FieldValue",
+    "FieldValueActiveCampaignApiV3FieldsApi",
+    "FieldValueActiveCampaignApiV3FieldsApiDict",
+    "FieldValueContactSyncResponse",
+    "FieldValueContactSyncResponseDict",
+    "FieldValueContactsFieldValuesResponse",
+    "FieldValueContactsFieldValuesResponseDict",
+    "FieldValueContactsResponse",
+    "FieldValueContactsResponseDict",
+    "FieldValueDict",
+    "FieldValueFieldValuesRequest",
+    "FieldValueFieldValuesRequestDict",
+    "FieldValueFieldValuesResponse",
+    "FieldValueFieldValuesResponseDict",
+    "FieldValueFieldValuesResponseRetrieveAFieldvalues",
+    "FieldValueFieldValuesResponseRetrieveAFieldvaluesDict",
+    "FieldValueWithCdate",
+    "FieldValueWithCdateDict",
+    "FieldValues403Error",
+    "FieldValues403ErrorDict",
+    "FieldValues403ErrorModel",
+    "FieldValues403ErrorModelDict",
+    "FieldValuesRequest",
+    "FieldValuesRequestDict",
+    "FieldValuesRequestUpdateACustomFieldValueForContact",
+    "FieldValuesRequestUpdateACustomFieldValueForContactDict",
+    "FieldValuesResponse",
+    "FieldValuesResponseDict",
+    "FieldValuesResponseListAllCustomFieldValues",
+    "FieldValuesResponseListAllCustomFieldValuesDict",
+    "FieldValuesResponseRetrieveAFieldvalues",
+    "FieldValuesResponseRetrieveAFieldvaluesDict",
+    "FieldValuesResponseUpdateACustomFieldValueForContact",
+    "FieldValuesResponseUpdateACustomFieldValueForContactDict",
+    "FieldWithInherited",
+    "FieldWithInheritedDict",
+    "FieldWithSlug",
+    "FieldWithSlugDict",
+    "FieldWithValue",
+    "FieldWithValueDict",
+    "FieldWithValueWithValueAsNumber",
+    "FieldWithValueWithValueAsNumberDict",
+    "Fields403Error",
+    "Fields403ErrorDict",
+    "Fields403ErrorModel",
+    "Fields403ErrorModelDict",
+    "Fields404Error",
+    "Fields404ErrorDeleteAField",
+    "Fields404ErrorDeleteAFieldDict",
+    "Fields404ErrorDict",
+    "FieldsRequest",
+    "FieldsRequestDict",
+    "FieldsRequestUpdateAField",
+    "FieldsRequestUpdateAFieldDict",
+    "FieldsResponse",
+    "FieldsResponseCreateAContactCustomField",
+    "FieldsResponseCreateAContactCustomFieldDict",
+    "FieldsResponseCreateAContactCustomFieldOneOf",
+    "FieldsResponseCreateAContactCustomFieldOneOfDict",
+    "FieldsResponseDict",
+    "FieldsResponseRetrieveACustomFieldContact",
+    "FieldsResponseRetrieveACustomFieldContactDict",
+    "FieldsResponseUpdateAField",
+    "FieldsResponseUpdateAFieldDict",
+    "FlowExecutionContactFilterEdit",
+    "FlowExecutionContactFilterEditDict",
+    "FlowExecutionContactListSimple",
+    "FlowExecutionContactListSimpleDict",
+    "FlowExecutionContactReadDetail",
+    "FlowExecutionContactReadDetailDict",
+    "FlowExecutionCreateRequest",
+    "FlowExecutionCreateRequestDict",
+    "FlowExecutionEdit",
+    "FlowExecutionEditDict",
+    "FlowExecutionList",
+    "FlowExecutionListDict",
+    "FlowExecutionReadDetail",
+    "FlowExecutionReadDetailDict",
+    "FlowExecutionStepReadDetail",
+    "FlowExecutionStepReadDetailDict",
+    "FlowExecutionStepWhatsAppMessage",
+    "FlowExecutionStepWhatsAppMessageDict",
+    "FlowListRead",
+    "FlowListReadDict",
+    "FlowSimpleRead",
+    "FlowSimpleReadDict",
+    "FlowStepContactUpdateCustomProperty",
+    "FlowStepContactUpdateCustomPropertyDict",
+    "FlowStepEdit",
+    "FlowStepEditDict",
+    "FlowStepTimeWindow",
+    "FlowStepTimeWindowDict",
+    "FlowVersionSimpleListRead",
+    "FlowVersionSimpleListReadDict",
+    "FlowVersionSimpleRead",
+    "FlowVersionSimpleReadDict",
+    "Fonts",
+    "FontsDict",
+    "Form",
+    "FormDict",
+    "FormFormsResponse",
+    "FormFormsResponseDict",
+    "Forms403Error",
+    "Forms403ErrorDict",
+    "Forms403ErrorRetrieveForms",
+    "Forms403ErrorRetrieveFormsDict",
+    "FormsResponse",
+    "FormsResponseDict",
+    "FormsResponseForms1",
+    "FormsResponseForms1Dict",
+    "GeoAddress",
+    "GeoAddressDict",
+    "GeoIp",
+    "GeoIpDict",
+    "GeoIpsGeoAddress404Error",
+    "GeoIpsGeoAddress404ErrorDict",
+    "GeoIpsGeoAddress404ErrorRetrieveAContactsGeoIpAddress",
+    "GeoIpsGeoAddress404ErrorRetrieveAContactsGeoIpAddressDict",
+    "GeoIpsGeoAddressResponse",
+    "GeoIpsGeoAddressResponseDict",
+    "Group",
+    "GroupDefinition",
+    "GroupDefinitionDict",
+    "GroupDefinitionGroupDefinitionsResponse",
+    "GroupDefinitionGroupDefinitionsResponseDict",
+    "GroupDefinitionsRequest",
+    "GroupDefinitionsRequestDict",
+    "GroupDefinitionsResponse",
+    "GroupDefinitionsResponseDict",
+    "GroupDict",
+    "GroupGroupsRequest",
+    "GroupGroupsRequestDict",
+    "GroupGroupsResponse",
+    "GroupGroupsResponseDict",
+    "GroupGroupsResponseUpdateAGroup",
+    "GroupGroupsResponseUpdateAGroupDict",
+    "GroupLimit",
+    "GroupLimitDict",
+    "GroupLimitsResponse",
+    "GroupLimitsResponseDict",
+    "GroupMember",
+    "GroupMemberDict",
+    "GroupMemberGroupMembersResponse",
+    "GroupMemberGroupMembersResponseDict",
+    "GroupMemberGroupMembersResponseGetCustomFieldToFieldGroup",
+    "GroupMemberGroupMembersResponseGetCustomFieldToFieldGroupDict",
+    "GroupMembers403Error",
+    "GroupMembers403ErrorDict",
+    "GroupMembers403ErrorModel",
+    "GroupMembers403ErrorModelDict",
+    "GroupMembers404Error",
+    "GroupMembers404ErrorDict",
+    "GroupMembers404ErrorModel",
+    "GroupMembers404ErrorModelDict",
+    "GroupMembers404ErrorWithErrors",
+    "GroupMembers404ErrorWithErrorsDict",
+    "GroupMembers404ErrorWithErrorsModel",
+    "GroupMembers404ErrorWithErrorsModelDict",
+    "GroupMembers422Error",
+    "GroupMembers422ErrorDict",
+    "GroupMembers422ErrorModel",
+    "GroupMembers422ErrorModelDict",
+    "GroupMembersRequest",
+    "GroupMembersRequestDict",
+    "GroupMembersRequestUpdateCustomFieldFieldGroup",
+    "GroupMembersRequestUpdateCustomFieldFieldGroupDict",
+    "GroupMembersResponse",
+    "GroupMembersResponseDict",
+    "GroupMembersResponseGetAllCustomFieldGroups",
+    "GroupMembersResponseGetAllCustomFieldGroupsDict",
+    "GroupMembersResponseGetCustomFieldToFieldGroup",
+    "GroupMembersResponseGetCustomFieldToFieldGroupDict",
+    "GroupWithPAdmin",
+    "GroupWithPAdminDict",
+    "Groups403Error",
+    "Groups403ErrorDict",
+    "Groups403ErrorModel",
+    "Groups403ErrorModelDict",
+    "GroupsRequest",
+    "GroupsRequestDict",
+    "GroupsRequestUpdateAGroup",
+    "GroupsRequestUpdateAGroupDict",
+    "GroupsResponse",
+    "GroupsResponseDict",
+    "GroupsResponseListAllGroups",
+    "GroupsResponseListAllGroupsDict",
+    "GroupsResponseRetrieveAGroup",
+    "GroupsResponseRetrieveAGroupDict",
+    "GroupsResponseUpdateAGroup",
+    "GroupsResponseUpdateAGroupDict",
+    "Header",
+    "HeaderDict",
+    "HostedAccounts",
+    "HostedAccountsDict",
+    "Icons",
+    "IconsDict",
+    "IconsSchema",
+    "IconsSchemaDict",
+    "ImportBulkImportRequest",
+    "ImportBulkImportRequestDict",
+    "ImportBulkImportResponse",
+    "ImportBulkImportResponseBulkImportContacts",
+    "ImportBulkImportResponseBulkImportContactsDict",
+    "ImportBulkImportResponseDict",
+    "ImportInfo400Error",
+    "ImportInfo400ErrorBulkImportStatusInfo",
+    "ImportInfo400ErrorBulkImportStatusInfoDict",
+    "ImportInfo400ErrorDict",
+    "ImportInfoResponse",
+    "ImportInfoResponseDict",
+    "InsightCardMetadata",
+    "InsightCardMetadataDict",
+    "InsightCardResponse",
+    "InsightCardResponseDict",
+    "InvalidFieldValue",
+    "InvalidFieldValueDict",
+    "InvalidTemplateId",
+    "InvalidTemplateIdDict",
+    "Labels",
+    "LabelsDict",
+    "LabelsSchema",
+    "LabelsSchemaDict",
+    "LabelsVariantJltayb",
+    "LabelsVariantJltaybDict",
+    "Links",
+    "LinksAccount",
+    "LinksAccountContact",
+    "LinksAccountContactDict",
+    "LinksAccountCustomFieldDatum",
+    "LinksAccountCustomFieldDatumDict",
+    "LinksAccountCustomFieldMetum",
+    "LinksAccountCustomFieldMetumDict",
+    "LinksAccountDict",
+    "LinksActiveCampaignApiV3AddressesApi",
+    "LinksActiveCampaignApiV3AddressesApiDict",
+    "LinksActiveCampaignApiV3AutomationsApi",
+    "LinksActiveCampaignApiV3AutomationsApiDict",
+    "LinksActiveCampaignApiV3CalendarsApi",
+    "LinksActiveCampaignApiV3CalendarsApiDict",
+    "LinksActiveCampaignApiV3CampaignsApi",
+    "LinksActiveCampaignApiV3CampaignsApiDict",
+    "LinksActiveCampaignApiV3ContactsApi",
+    "LinksActiveCampaignApiV3ContactsApiDict",
+    "LinksActiveCampaignApiV3EcommerceApi",
+    "LinksActiveCampaignApiV3EcommerceApiDict",
+    "LinksActiveCampaignApiV3FieldsApi",
+    "LinksActiveCampaignApiV3FieldsApiDict",
+    "LinksActiveCampaignApiV3FormsApi",
+    "LinksActiveCampaignApiV3FormsApiDict",
+    "LinksActiveCampaignApiV3GroupsApi",
+    "LinksActiveCampaignApiV3GroupsApiDict",
+    "LinksActiveCampaignApiV3ListsApi",
+    "LinksActiveCampaignApiV3ListsApiDict",
+    "LinksActiveCampaignApiV3MessagesApi",
+    "LinksActiveCampaignApiV3MessagesApiDict",
+    "LinksActiveCampaignApiV3OtherApi",
+    "LinksActiveCampaignApiV3OtherApiDict",
+    "LinksActiveCampaignApiV3SavedResponsesApi",
+    "LinksActiveCampaignApiV3SavedResponsesApiDict",
+    "LinksActiveCampaignApiV3TagsApi",
+    "LinksActiveCampaignApiV3TagsApiDict",
+    "LinksActiveCampaignApiV3TasksApi",
+    "LinksActiveCampaignApiV3TasksApiDict",
+    "LinksActiveCampaignApiV3UsersApi",
+    "LinksActiveCampaignApiV3UsersApiDict",
+    "LinksAutomation",
+    "LinksAutomationDict",
+    "LinksBounceLog",
+    "LinksBounceLogDict",
+    "LinksCampaign",
+    "LinksCampaignDict",
+    "LinksCampaignsLinksResponse",
+    "LinksCampaignsLinksResponseDict",
+    "LinksConfig",
+    "LinksConfigDict",
+    "LinksConnection",
+    "LinksConnectionDict",
+    "LinksContact",
+    "LinksContactActiveCampaignApiV3FieldsApi",
+    "LinksContactActiveCampaignApiV3FieldsApiDict",
+    "LinksContactAutomation",
+    "LinksContactAutomationDict",
+    "LinksContactDeal",
+    "LinksContactDealDict",
+    "LinksContactDict",
+    "LinksContactGoal",
+    "LinksContactGoalDict",
+    "LinksContactList",
+    "LinksContactListDict",
+    "LinksContactTag",
+    "LinksContactTagDict",
+    "LinksDeal",
+    "LinksDealActiveCampaignApiV3DealsApi",
+    "LinksDealActiveCampaignApiV3DealsApiDict",
+    "LinksDealContactDealsResponse",
+    "LinksDealContactDealsResponseDict",
+    "LinksDealCustomFieldDatum",
+    "LinksDealCustomFieldDatumDict",
+    "LinksDealCustomFieldMetum",
+    "LinksDealCustomFieldMetumDict",
+    "LinksDealDealTasktypesDealTasksResponse",
+    "LinksDealDealTasktypesDealTasksResponseDict",
+    "LinksDealDict",
+    "LinksDealGroup",
+    "LinksDealGroupDealGroupGetInaccessibleDealGroupsResponse",
+    "LinksDealGroupDealGroupGetInaccessibleDealGroupsResponseDict",
+    "LinksDealGroupDict",
+    "LinksDealGroupUser",
+    "LinksDealGroupUserDict",
+    "LinksDealRole",
+    "LinksDealRoleDict",
+    "LinksDealStage",
+    "LinksDealStageDict",
+    "LinksDealTask",
+    "LinksDealTaskDealTasktypesDealTasksResponse",
+    "LinksDealTaskDealTasktypesDealTasksResponseDict",
+    "LinksDealTaskDict",
+    "LinksDict",
+    "LinksEcomOrder",
+    "LinksEcomOrderDict",
+    "LinksEcomOrderProduct",
+    "LinksEcomOrderProductDict",
+    "LinksFieldOption",
+    "LinksFieldOptionDict",
+    "LinksFieldValue",
+    "LinksFieldValueDict",
+    "LinksGeoIp",
+    "LinksGeoIpDict",
+    "LinksGroup",
+    "LinksGroupDefinition",
+    "LinksGroupDefinitionDict",
+    "LinksGroupDict",
+    "LinksGroupLimit",
+    "LinksGroupLimitDict",
+    "LinksLinksCampaignsLinksResponse",
+    "LinksLinksCampaignsLinksResponseDict",
+    "LinksListGroup",
+    "LinksListGroupDict",
+    "LinksMessage",
+    "LinksMessageDict",
+    "LinksNote",
+    "LinksNoteDict",
+    "LinksScoreValue",
+    "LinksScoreValueDict",
+    "LinksTasktypeOutcomeRel",
+    "LinksTasktypeOutcomeRelDict",
+    "LinksUser",
+    "LinksUserDict",
+    "LinksUserGroup",
+    "LinksUserGroupDict",
+    "LinksWithAutomation",
+    "LinksWithAutomationDict",
+    "LinksWithBounceLogs",
+    "LinksWithBounceLogsDict",
+    "LinksWithContact",
+    "LinksWithContactDict",
+    "LinksWithDeal",
+    "LinksWithDealActivities",
+    "LinksWithDealActivitiesDict",
+    "LinksWithDealDict",
+    "ListAccountForSnapshotResponse",
+    "ListAccountForSnapshotResponseDict",
+    "ListGroup",
+    "ListGroupDict",
+    "ListGroupListGroupsResponse",
+    "ListGroupListGroupsResponseDict",
+    "ListGroups403Error",
+    "ListGroups403ErrorCreateAListGroupPermission",
+    "ListGroups403ErrorCreateAListGroupPermissionDict",
+    "ListGroups403ErrorDict",
+    "ListGroupsRequest",
+    "ListGroupsRequestDict",
+    "ListGroupsResponse",
+    "ListGroupsResponseDict",
+    "ListListsResponse",
+    "ListListsResponseDict",
+    "ListModel",
+    "ListModelDict",
+    "ListWithUserid",
+    "ListWithUseridDict",
+    "Lists403Error",
+    "Lists403ErrorDeleteAList",
+    "Lists403ErrorDeleteAListDict",
+    "Lists403ErrorDeleteAListModel",
+    "Lists403ErrorDeleteAListModelDict",
+    "Lists403ErrorDict",
+    "Lists403ErrorModel",
+    "Lists403ErrorModelDict",
+    "Lists404Error",
+    "Lists404ErrorDict",
+    "Lists404ErrorRetrieveAList",
+    "Lists404ErrorRetrieveAListDict",
+    "ListsExclusions403Error",
+    "ListsExclusions403ErrorDict",
+    "ListsExclusions403ErrorUpdateAnExclusion",
+    "ListsExclusions403ErrorUpdateAnExclusionDict",
+    "ListsExclusions404Error",
+    "ListsExclusions404ErrorDict",
+    "ListsExclusions404ErrorModel",
+    "ListsExclusions404ErrorModelDict",
+    "ListsExclusions422Error",
+    "ListsExclusions422ErrorDict",
+    "ListsExclusions422ErrorModel",
+    "ListsExclusions422ErrorModelDict",
+    "ListsExclusionsRequest",
+    "ListsExclusionsRequestDict",
+    "ListsExclusionsResponse",
+    "ListsExclusionsResponseDict",
+    "ListsExclusionsResponseExclusionsRetrieveAList",
+    "ListsExclusionsResponseExclusionsRetrieveAListDict",
+    "ListsRequest",
+    "ListsRequestDict",
+    "ListsResponse",
+    "ListsResponseDict",
+    "ListsResponseRetrieveAList",
+    "ListsResponseRetrieveAListDict",
+    "ListsResponseRetrieveAllLists",
+    "ListsResponseRetrieveAllListsDict",
+    "LocalEvent",
+    "LocalEventDict",
+    "LocaleCatalogsResponse",
+    "LocaleCatalogsResponseDict",
+    "Localevent403Error",
+    "Localevent403ErrorDict",
+    "Localevent403ErrorLocalEvents",
+    "Localevent403ErrorLocalEventsDict",
+    "LocaleventRequest",
+    "LocaleventRequestDict",
+    "LocationMessage",
+    "LocationMessageDict",
+    "MatchAllAttributeDo",
+    "MatchAllAttributeDoDict",
+    "MatchAllDataDo",
+    "MatchAllDataDoDict",
+    "MatchAllResponseRootDo",
+    "MatchAllResponseRootDoDict",
+    "MatchAttributeDo",
+    "MatchAttributeDoDict",
+    "MatchDataDo",
+    "MatchDataDoDict",
+    "MatchResponseRootDo",
+    "MatchResponseRootDoDict",
+    "Message",
+    "MessageDict",
+    "MessageMessagesRequest",
+    "MessageMessagesRequestDict",
+    "MessageMessagesResponse",
+    "MessageMessagesResponseDict",
+    "MessageMessagesResponseListAllMessages",
+    "MessageMessagesResponseListAllMessagesDict",
+    "MessageMessagesResponseRetrieveAMessage",
+    "MessageMessagesResponseRetrieveAMessageDict",
+    "MessageMessagesResponseUpdateAMessage",
+    "MessageMessagesResponseUpdateAMessageDict",
+    "Messages404Error",
+    "Messages404ErrorDict",
+    "Messages404ErrorModel",
+    "Messages404ErrorModelDict",
+    "MessagesRequest",
+    "MessagesRequestDict",
+    "MessagesRequestUpdateAMessage",
+    "MessagesRequestUpdateAMessageDict",
+    "MessagesResponse",
+    "MessagesResponseDict",
+    "MessagesResponseListAllMessages",
+    "MessagesResponseListAllMessagesDict",
+    "MessagesResponseRetrieveAMessage",
+    "MessagesResponseRetrieveAMessageDict",
+    "MessagesResponseUpdateAMessage",
+    "MessagesResponseUpdateAMessageDict",
+    "Meta",
+    "MetaAccountContactsResponse",
+    "MetaAccountContactsResponseDict",
+    "MetaAccountContactsResponseRetrieveAnAssociation",
+    "MetaAccountContactsResponseRetrieveAnAssociationDict",
+    "MetaActiveCampaignApiV3AddressesApi",
+    "MetaActiveCampaignApiV3AddressesApiDict",
+    "MetaActiveCampaignApiV3AutomationsApi",
+    "MetaActiveCampaignApiV3AutomationsApiDict",
+    "MetaActiveCampaignApiV3ContactsApi",
+    "MetaActiveCampaignApiV3ContactsApiDict",
+    "MetaActiveCampaignApiV3CustomObjectsApi",
+    "MetaActiveCampaignApiV3CustomObjectsApiDict",
+    "MetaActiveCampaignApiV3DealsApi",
+    "MetaActiveCampaignApiV3DealsApiDict",
+    "MetaActiveCampaignSmsBroadcastBroadcastsApi",
+    "MetaActiveCampaignSmsBroadcastBroadcastsApiDict",
+    "MetaActiveCampaignSmsBroadcastRecipientsApi",
+    "MetaActiveCampaignSmsBroadcastRecipientsApiDict",
+    "MetaBroadcastListResponse",
+    "MetaBroadcastListResponseDict",
+    "MetaContactAutomationsResponse",
+    "MetaContactAutomationsResponseDict",
+    "MetaContactDealsResponse",
+    "MetaContactDealsResponseDict",
+    "MetaContactsResponse",
+    "MetaContactsResponseDict",
+    "MetaDict",
+    "MetaListsExclusionsResponse",
+    "MetaListsExclusionsResponseDict",
+    "MetaPrismUrlWhitelistingsResponse",
+    "MetaPrismUrlWhitelistingsResponseDict",
+    "MetaWithoutCurrencies",
+    "MetaWithoutCurrenciesDict",
+    "MissingDealIdsParameter",
+    "MissingDealIdsParameterDict",
+    "NonExistingUser",
+    "NonExistingUserDict",
+    "Note",
+    "NoteAccountsNotesResponse",
+    "NoteAccountsNotesResponseDict",
+    "NoteActiveCampaignApiV3ContactsApi",
+    "NoteActiveCampaignApiV3ContactsApiDict",
+    "NoteActiveCampaignApiV3DealsApi",
+    "NoteActiveCampaignApiV3DealsApiDict",
+    "NoteActiveCampaignApiV3NotesApi",
+    "NoteActiveCampaignApiV3NotesApiDict",
+    "NoteDealsNotesRequest",
+    "NoteDealsNotesRequestDict",
+    "NoteDealsNotesResponse",
+    "NoteDealsNotesResponseDict",
+    "NoteDict",
+    "NoteNotesRequest",
+    "NoteNotesRequestDict",
+    "NoteNotesRequestUpdateANote",
+    "NoteNotesRequestUpdateANoteDict",
+    "NoteNotesResponse",
+    "NoteNotesResponseDict",
+    "NoteWithoutIsDraft",
+    "NoteWithoutIsDraftDict",
+    "Notes403Error",
+    "Notes403ErrorDict",
+    "Notes403ErrorModel",
+    "Notes403ErrorModelDict",
+    "NotesRequest",
+    "NotesRequestDict",
+    "NotesRequestUpdateANote",
+    "NotesRequestUpdateANoteDict",
+    "NotesResponse",
+    "NotesResponseCreateANote",
+    "NotesResponseCreateANoteDict",
+    "NotesResponseDict",
+    "NotesResponseRetrieveANote",
+    "NotesResponseRetrieveANoteDict",
+    "NotesResponseUpdateANote",
+    "NotesResponseUpdateANoteDict",
+    "Options",
+    "OptionsDict",
+    "OptionsForm",
+    "OptionsFormDict",
+    "OrderDiscounts",
+    "OrderDiscountsDict",
+    "OrderDiscountsEcomOrder",
+    "OrderDiscountsEcomOrderDict",
+    "OrderProducts",
+    "OrderProductsDict",
+    "OrderProductsEcomOrder",
+    "OrderProductsEcomOrderDict",
+    "Organization",
+    "OrganizationDict",
+    "OtherError",
+    "OtherErrorDict",
+    "Owner",
+    "OwnerDict",
+    "OwnerNote",
+    "OwnerNoteDict",
+    "PageDo",
+    "PageDoDict",
+    "PageInput",
+    "PageInputDict",
+    "PageInputMeta",
+    "PageInputMetaDict",
+    "PaginatedConversationReadSimpleList",
+    "PaginatedConversationReadSimpleListDict",
+    "PaginatedFlowExecutionContactListSimpleList",
+    "PaginatedFlowExecutionContactListSimpleListDict",
+    "PaginatedFlowExecutionListList",
+    "PaginatedFlowExecutionListListDict",
+    "PaginatedWhatsAppTemplateSimpleReadList",
+    "PaginatedWhatsAppTemplateSimpleReadListDict",
+    "Pagination",
+    "PaginationDict",
+    "ParamModel",
+    "ParamModelDict",
+    "Parameters",
+    "ParametersApiViolation",
+    "ParametersApiViolationDict",
+    "ParametersDict",
+    "PatchedContactEdit",
+    "PatchedContactEditDict",
+    "PatchedConversationEdit",
+    "PatchedConversationEditDict",
+    "Personalization",
+    "PersonalizationDict",
+    "PersonalizationPersonalizationsRequest",
+    "PersonalizationPersonalizationsRequestDict",
+    "PersonalizationPersonalizationsResponse",
+    "PersonalizationPersonalizationsResponseDict",
+    "PersonalizationPersonalizationsResponseEditVariable",
+    "PersonalizationPersonalizationsResponseEditVariableDict",
+    "PersonalizationPersonalizationsResponseRetrieveVariable",
+    "PersonalizationPersonalizationsResponseRetrieveVariableDict",
+    "Personalizations400Error",
+    "Personalizations400ErrorDeleteVariable",
+    "Personalizations400ErrorDeleteVariableDict",
+    "Personalizations400ErrorDict",
+    "Personalizations404Error",
+    "Personalizations404ErrorDict",
+    "Personalizations404ErrorModel",
+    "Personalizations404ErrorModelDict",
+    "PersonalizationsLockResponse",
+    "PersonalizationsLockResponseDict",
+    "PersonalizationsRequest",
+    "PersonalizationsRequestDict",
+    "PersonalizationsResponse",
+    "PersonalizationsResponseCreateVariable",
+    "PersonalizationsResponseCreateVariableDict",
+    "PersonalizationsResponseDict",
+    "PersonalizationsResponseEditVariable",
+    "PersonalizationsResponseEditVariableDict",
+    "PersonalizationsResponseRetrieveVariable",
+    "PersonalizationsResponseRetrieveVariableDict",
+    "PersonalizationsUnlockResponse",
+    "PersonalizationsUnlockResponseDict",
+    "PipelineListPagination",
+    "PipelineListPaginationDict",
+    "PipelineListResponse",
+    "PipelineListResponseDict",
+    "PipelineResponse",
+    "PipelineResponseDict",
+    "PipelineSummary",
+    "PipelineSummaryDict",
+    "PipelineSyncConfigResponse",
+    "PipelineSyncConfigResponseDict",
+    "PipelineSyncTargetResponse",
+    "PipelineSyncTargetResponseDict",
+    "Pipelines",
+    "PipelinesDict",
+    "PipelinesListResponse",
+    "PipelinesListResponseDict",
+    "PipelinesSummary",
+    "PipelinesSummaryDict",
+    "PipelinesSummaryResponse",
+    "PipelinesSummaryResponseDict",
+    "PlusAppend",
+    "PlusAppendDict",
+    "PrismUrlWhitelistingsRequest",
+    "PrismUrlWhitelistingsRequestDict",
+    "PrismUrlWhitelistingsResponse",
+    "PrismUrlWhitelistingsResponseDict",
+    "ProductEntitlementDto",
+    "ProductEntitlementDtoDict",
+    "ProductEntitlementLimitDto",
+    "ProductEntitlementLimitDtoDict",
+    "ProductEntitlementPricingDto",
+    "ProductEntitlementPricingDtoDict",
+    "ProfileDocumentListResponse",
+    "ProfileDocumentListResponseDict",
+    "ProfileDocumentResponse",
+    "ProfileDocumentResponseDict",
+    "ProfileListResponse",
+    "ProfileListResponseDict",
+    "ProfileResponse",
+    "ProfileResponseDict",
+    "Profiles",
+    "ProfilesDict",
+    "Query",
+    "QueryDict",
+    "QueryLog",
+    "QueryLogDict",
+    "QuotaStatusResponse",
+    "QuotaStatusResponseDict",
+    "RangeInfo",
+    "RangeInfoDict",
+    "Recipient",
+    "RecipientDict",
+    "RecipientsResponse",
+    "RecipientsResponseDict",
+    "Record",
+    "RecordCustomObjectsRecordsRequest",
+    "RecordCustomObjectsRecordsRequestDict",
+    "RecordCustomObjectsRecordsResponse",
+    "RecordCustomObjectsRecordsResponseDict",
+    "RecordDict",
+    "RecordsExternal400Error",
+    "RecordsExternal400ErrorDict",
+    "RecordsExternal400ErrorGetASingleRecordUsingExternalId",
+    "RecordsExternal400ErrorGetASingleRecordUsingExternalIdDict",
+    "RecordsExternalResponse",
+    "RecordsExternalResponseDict",
+    "Relationship",
+    "RelationshipDict",
+    "RelationshipSchema",
+    "RelationshipSchemaDict",
+    "Relationships",
+    "RelationshipsDict",
+    "RelationshipsRecord",
+    "RelationshipsRecordCustomObjectsRecordsRequest",
+    "RelationshipsRecordCustomObjectsRecordsRequestDict",
+    "RelationshipsRecordCustomObjectsRecordsResponse",
+    "RelationshipsRecordCustomObjectsRecordsResponseDict",
+    "RelationshipsRecordDict",
+    "RelationshipsSchema",
+    "RelationshipsSchemaCustomObjectsSchemasChildResponse",
+    "RelationshipsSchemaCustomObjectsSchemasChildResponseDict",
+    "RelationshipsSchemaDict",
+    "RelationshipsWithInherited",
+    "RelationshipsWithInheritedDict",
+    "Reply",
+    "ReplyDict",
+    "RootDo",
+    "RootDoDict",
+    "RootErrorDo",
+    "RootErrorDoDict",
+    "RootErrorDoError",
+    "RootErrorDoErrorDict",
+    "RootSuccessDo",
+    "RootSuccessDoDict",
+    "SavedResponse",
+    "SavedResponseDict",
+    "SavedResponseSavedResponsesRequest",
+    "SavedResponseSavedResponsesRequestDict",
+    "SavedResponseSavedResponsesResponse",
+    "SavedResponseSavedResponsesResponseDict",
+    "SavedResponseSavedResponsesResponseUpdateASavedResponse",
+    "SavedResponseSavedResponsesResponseUpdateASavedResponseDict",
+    "SavedResponseWithLdate",
+    "SavedResponseWithLdateDict",
+    "SavedResponses404Error",
+    "SavedResponses404ErrorDict",
+    "SavedResponses404ErrorRetrieveASavedresponse",
+    "SavedResponses404ErrorRetrieveASavedresponseDict",
+    "SavedResponses422Error",
+    "SavedResponses422ErrorDict",
+    "SavedResponses422ErrorSavedResponses",
+    "SavedResponses422ErrorSavedResponsesDict",
+    "SavedResponses422ErrorUpdateASavedResponse",
+    "SavedResponses422ErrorUpdateASavedResponseDict",
+    "SavedResponses422ErrorUpdateASavedResponseModel",
+    "SavedResponses422ErrorUpdateASavedResponseModelDict",
+    "SavedResponsesRequest",
+    "SavedResponsesRequestDict",
+    "SavedResponsesRequestUpdateASavedResponse",
+    "SavedResponsesRequestUpdateASavedResponseDict",
+    "SavedResponsesResponse",
+    "SavedResponsesResponseDict",
+    "SavedResponsesResponseGetASavedresponse",
+    "SavedResponsesResponseGetASavedresponseDict",
+    "SavedResponsesResponseListAllSavedResponses",
+    "SavedResponsesResponseListAllSavedResponsesDict",
+    "SavedResponsesResponseUpdateASavedResponse",
+    "SavedResponsesResponseUpdateASavedResponseDict",
+    "Schema",
+    "SchemaAccepted",
+    "SchemaAcceptedDict",
+    "SchemaCustomObjectsSchemasChildResponse",
+    "SchemaCustomObjectsSchemasChildResponseDict",
+    "SchemaCustomObjectsSchemasFieldsResponse",
+    "SchemaCustomObjectsSchemasFieldsResponseDict",
+    "SchemaCustomObjectsSchemasPublicRequest",
+    "SchemaCustomObjectsSchemasPublicRequestDict",
+    "SchemaCustomObjectsSchemasPublicResponse",
+    "SchemaCustomObjectsSchemasPublicResponseDict",
+    "SchemaCustomObjectsSchemasRequest",
+    "SchemaCustomObjectsSchemasRequestDict",
+    "SchemaCustomObjectsSchemasRequestUpdateASchema",
+    "SchemaCustomObjectsSchemasRequestUpdateASchemaDict",
+    "SchemaCustomObjectsSchemasResponse",
+    "SchemaCustomObjectsSchemasResponseDict",
+    "SchemaDict",
+    "Score",
+    "ScoreDict",
+    "ScoreValue",
+    "ScoreValueDict",
+    "Scores404Error",
+    "Scores404ErrorDict",
+    "Scores404ErrorRetrieveAScore",
+    "Scores404ErrorRetrieveAScoreDict",
+    "ScoresResponse",
+    "ScoresResponseDict",
+    "ScoresResponseListAllScores",
+    "ScoresResponseListAllScoresDict",
+    "SegmentCountHistoryAttributeDo",
+    "SegmentCountHistoryAttributeDoDict",
+    "SegmentCountHistoryDataDo",
+    "SegmentCountHistoryDataDoDict",
+    "SegmentCountHistoryResponseRootDo",
+    "SegmentCountHistoryResponseRootDoDict",
+    "SegmentCountsTotalsObject",
+    "SegmentCountsTotalsObjectDict",
+    "SegmentDataDo",
+    "SegmentDataDoDict",
+    "SegmentDo",
+    "SegmentDoDict",
+    "SegmentDoSegmentsApi",
+    "SegmentDoSegmentsApiDict",
+    "SegmentSummaryCountsObjectContainingAllCounts",
+    "SegmentSummaryCountsObjectContainingAllCountsDict",
+    "SegmentSummaryDataDo",
+    "SegmentSummaryDataDoDict",
+    "SegmentSummaryDo",
+    "SegmentSummaryDoDict",
+    "SegmentSummaryRootDo",
+    "SegmentSummaryRootDoDict",
+    "SegmentSummaryRootDoError",
+    "SegmentSummaryRootDoErrorDict",
+    "SegmentSummaryRootDoWithData",
+    "SegmentSummaryRootDoWithDataDict",
+    "SettingsResponse",
+    "SettingsResponseDict",
+    "SimpleChannel",
+    "SimpleChannelDict",
+    "SimpleUser",
+    "SimpleUserDict",
+    "SiteTracking",
+    "SiteTrackingDict",
+    "SiteTrackingDomain",
+    "SiteTrackingDomainDict",
+    "SiteTrackingRequest",
+    "SiteTrackingRequestDict",
+    "SiteTrackingResponse",
+    "SiteTrackingResponseDict",
+    "SiteTrackingSiteTrackingRequest",
+    "SiteTrackingSiteTrackingRequestDict",
+    "SlugConflict",
+    "SlugConflictDict",
+    "SmsBroadcastsExportRequest",
+    "SmsBroadcastsExportRequestDict",
+    "SmsBroadcastsMetricsRequest",
+    "SmsBroadcastsMetricsRequestDict",
+    "SmsBroadcastsMetricsSnapshotRequest",
+    "SmsBroadcastsMetricsSnapshotRequestDict",
+    "SmsBroadcastsRecipientsExportRequest",
+    "SmsBroadcastsRecipientsExportRequestDict",
+    "SmsCredits",
+    "SmsCreditsDict",
+    "Snapshot",
+    "SnapshotDict",
+    "SnapshotResponse",
+    "SnapshotResponseDict",
+    "Source",
+    "SourceActiveCampaignApiV3CustomObjectsApi",
+    "SourceActiveCampaignApiV3CustomObjectsApiDict",
+    "SourceDict",
+    "Start",
+    "StartDict",
+    "StepConditionalCondition",
+    "StepConditionalConditionDict",
+    "StepConditionalMultilpePath",
+    "StepConditionalMultilpePathDict",
+    "StripoConfig422Error",
+    "StripoConfig422ErrorDict",
+    "StripoConfig422ErrorStripoConfig",
+    "StripoConfig422ErrorStripoConfigDict",
+    "StripoConfigResponse",
+    "StripoConfigResponseDict",
+    "StripoPersonalizationTagsResponse",
+    "StripoPersonalizationTagsResponseDict",
+    "Style",
+    "StyleDict",
+    "StyleForm",
+    "StyleFormDict",
+    "Submitdata",
+    "SubmitdataDict",
+    "Subscribe",
+    "SubscribeDict",
+    "SuccessModel",
+    "SuccessModelDict",
+    "TagActiveCampaignApiV3TagsApi",
+    "TagActiveCampaignApiV3TagsApiDict",
+    "TagTagsRequest",
+    "TagTagsRequestDict",
+    "TagTagsResponse",
+    "TagTagsResponseDict",
+    "TagTagsResponseRetrieveATag",
+    "TagTagsResponseRetrieveATagDict",
+    "Tags404Error",
+    "Tags404ErrorDict",
+    "Tags404ErrorModel",
+    "Tags404ErrorModelDict",
+    "TagsRequest",
+    "TagsRequestDict",
+    "TagsRequestUpdateATag",
+    "TagsRequestUpdateATagDict",
+    "TagsResponse",
+    "TagsResponseDict",
+    "TagsResponseRetrieveATag",
+    "TagsResponseRetrieveATagDict",
+    "TagsResponseRetrieveAllTags",
+    "TagsResponseRetrieveAllTagsDict",
+    "TaskNotificationsRequest",
+    "TaskNotificationsRequestDict",
+    "TaskOutccomes404Error",
+    "TaskOutccomes404ErrorDeleteATaskOutcome",
+    "TaskOutccomes404ErrorDeleteATaskOutcomeDict",
+    "TaskOutccomes404ErrorDict",
+    "TaskOutccomes422Error",
+    "TaskOutccomes422ErrorDict",
+    "TaskOutccomes422ErrorUpdateATaskOutcome",
+    "TaskOutccomes422ErrorUpdateATaskOutcomeDict",
+    "TaskOutccomesRequest",
+    "TaskOutccomesRequestDict",
+    "TaskOutccomesResponse",
+    "TaskOutccomesResponseDict",
+    "TaskOutcome",
+    "TaskOutcomeDict",
+    "TaskOutcomeTaskOutcomesResponse",
+    "TaskOutcomeTaskOutcomesResponseDict",
+    "TaskOutcomeWithUpdatedBy",
+    "TaskOutcomeWithUpdatedByDict",
+    "TaskOutcomes404Error",
+    "TaskOutcomes404ErrorDict",
+    "TaskOutcomes404ErrorRetrieveATaskOutcome",
+    "TaskOutcomes404ErrorRetrieveATaskOutcomeDict",
+    "TaskOutcomes422Error",
+    "TaskOutcomes422ErrorCreateATaskOutcome",
+    "TaskOutcomes422ErrorCreateATaskOutcomeDict",
+    "TaskOutcomes422ErrorDict",
+    "TaskOutcomesRequest",
+    "TaskOutcomesRequestDict",
+    "TaskOutcomesResponse",
+    "TaskOutcomesResponseCreateATaskOutcome",
+    "TaskOutcomesResponseCreateATaskOutcomeDict",
+    "TaskOutcomesResponseDict",
+    "TaskOutcomesResponseListAllTaskOutcomes",
+    "TaskOutcomesResponseListAllTaskOutcomesDict",
+    "TaskOutcomesResponseRetrieveATaskOutcome",
+    "TaskOutcomesResponseRetrieveATaskOutcomeDict",
+    "TasktypeOutcomeRel",
+    "TasktypeOutcomeRelDict",
+    "TasktypeOutcomeRels404Error",
+    "TasktypeOutcomeRels404ErrorDict",
+    "TasktypeOutcomeRels404ErrorModel",
+    "TasktypeOutcomeRels404ErrorModelDict",
+    "TasktypeOutcomeRels422Error",
+    "TasktypeOutcomeRels422ErrorCreateATaskOutcome1",
+    "TasktypeOutcomeRels422ErrorCreateATaskOutcome1Dict",
+    "TasktypeOutcomeRels422ErrorDict",
+    "TasktypeOutcomeRelsRequest",
+    "TasktypeOutcomeRelsRequestDict",
+    "TasktypeOutcomeRelsRequestUpdateATaskOutcome1",
+    "TasktypeOutcomeRelsRequestUpdateATaskOutcome1Dict",
+    "TasktypeOutcomeRelsResponse",
+    "TasktypeOutcomeRelsResponseDict",
+    "TasktypeOutcomeRelsResponseListAllTaskTypeOutcomeRelations",
+    "TasktypeOutcomeRelsResponseListAllTaskTypeOutcomeRelationsDict",
+    "TasktypeOutcomeRelsResponseRetrieveATaskTypeOutcomeRelation",
+    "TasktypeOutcomeRelsResponseRetrieveATaskTypeOutcomeRelationDict",
+    "TasktypeOutcomeRelsResponseUpdateATaskOutcome1",
+    "TasktypeOutcomeRelsResponseUpdateATaskOutcome1Dict",
+    "TasktypeOutcomeRelsResponseUpdateATaskOutcome1OneOf",
+    "TasktypeOutcomeRelsResponseUpdateATaskOutcome1OneOfDict",
+    "TasktypeOutcomeRelsResponseUpdateATaskOutcome1WithErrors",
+    "TasktypeOutcomeRelsResponseUpdateATaskOutcome1WithErrorsDict",
+    "Template",
+    "TemplateDict",
+    "TemplateShareResponse",
+    "TemplateShareResponseDict",
+    "Templates404Error",
+    "Templates404ErrorDict",
+    "Templates404ErrorRetrieveATemplate",
+    "Templates404ErrorRetrieveATemplateDict",
+    "TemplatesResponse",
+    "TemplatesResponseDict",
+    "TimeWindowType",
+    "TimeWindowTypeDict",
+    "TopAccount",
+    "TopAccountDict",
+    "TrackingLog",
+    "TrackingLogDict",
+    "TrackingLogsContactResponse",
+    "TrackingLogsContactResponseDict",
+    "Unsubscribe",
+    "UnsubscribeDict",
+    "UpdateCustomInstructionRequest",
+    "UpdateCustomInstructionRequestDict",
+    "UpdateCustomInstructionRequestPatchAiCustomizationsInstructionsUpdate",
+    "UpdateCustomInstructionRequestPatchAiCustomizationsInstructionsUpdateDict",
+    "UpdateCustomInstructionRequestPatchAiCustomizationsInstructionsUpdateOneOf",
+    "UpdateCustomInstructionRequestPatchAiCustomizationsInstructionsUpdateOneOfDict",
+    "UpdateCustomInstructionRequestPatchAiCustomizationsInstructionsUpdateWithCustomInstruction",
+    "UpdateCustomInstructionRequestPatchAiCustomizationsInstructionsUpdateWithCustomInstructionDict",
+    "UpdateDocumentRequest",
+    "UpdateDocumentRequestDict",
+    "UpdateProfileRequest",
+    "UpdateProfileRequestDict",
+    "UpdateSettingsRequest",
+    "UpdateSettingsRequestDict",
+    "UpdateStateInsightCardRequest",
+    "UpdateStateInsightCardRequestDict",
+    "UpdateStateMetadataInsightCardRequest",
+    "UpdateStateMetadataInsightCardRequestDict",
+    "UploadedAccountFile",
+    "UploadedAccountFileDict",
+    "UpsertPipelineSyncRequest",
+    "UpsertPipelineSyncRequestDict",
+    "UpsertPipelineSyncTargetRequest",
+    "UpsertPipelineSyncTargetRequestDict",
+    "Usd",
+    "UsdDict",
+    "User",
+    "UserBasicEdit",
+    "UserBasicEditDict",
+    "UserDict",
+    "UserGroup",
+    "UserGroupDict",
+    "UserSimple",
+    "UserSimpleDict",
+    "UserUsersRequest",
+    "UserUsersRequestDict",
+    "UserUsersResponse",
+    "UserUsersResponseDict",
+    "UserUsersResponseUpdateUser",
+    "UserUsersResponseUpdateUserDict",
+    "UserWithPhone",
+    "UserWithPhoneDict",
+    "UsersEmailResponse",
+    "UsersEmailResponseDict",
+    "UsersMeResponse",
+    "UsersMeResponseDict",
+    "UsersRequest",
+    "UsersRequestDict",
+    "UsersRequestUpdateUser",
+    "UsersRequestUpdateUserDict",
+    "UsersResponse",
+    "UsersResponseDict",
+    "UsersResponseGetUser",
+    "UsersResponseGetUserDict",
+    "UsersResponseListAllUsers",
+    "UsersResponseListAllUsersDict",
+    "UsersResponseUpdateUser",
+    "UsersResponseUpdateUserDict",
+    "UsersUsernameResponse",
+    "UsersUsernameResponseDict",
+    "Violations",
+    "ViolationsDict",
+    "Webhook",
+    "WebhookDict",
+    "WebhookEventsResponse",
+    "WebhookEventsResponseDict",
+    "WebhookWebhooksRequest",
+    "WebhookWebhooksRequestDict",
+    "WebhookWebhooksResponse",
+    "WebhookWebhooksResponseDict",
+    "WebhooksRequest",
+    "WebhooksRequestDict",
+    "WebhooksRequestUpdateWebhook",
+    "WebhooksRequestUpdateWebhookDict",
+    "WebhooksResponse",
+    "WebhooksResponseDict",
+    "WhatsAppMessage",
+    "WhatsAppMessageDict",
+    "WhatsAppMessageSimple",
+    "WhatsAppMessageSimpleDict",
+    "WhatsAppMessageWithoutContext",
+    "WhatsAppMessageWithoutContextDict",
+    "WhatsAppTemplateRead",
+    "WhatsAppTemplateReadDict",
+    "WhatsAppTemplateSend",
+    "WhatsAppTemplateSendDict",
+    "WhatsAppTemplateSendPublicResponse",
+    "WhatsAppTemplateSendPublicResponseDict",
+    "WhatsAppTemplateSimpleRead",
+    "WhatsAppTemplateSimpleReadDict",
+]

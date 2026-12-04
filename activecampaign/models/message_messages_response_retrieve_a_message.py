@@ -1,0 +1,62 @@
+from __future__ import annotations
+
+from typing_extensions import NotRequired, TypedDict
+
+from ..core import UNSET, Optional, SdkBaseModel
+from .links_message import LinksMessage, LinksMessageDict
+
+
+class MessageMessagesResponseRetrieveAMessage(SdkBaseModel):
+    userid: Optional[str] = UNSET
+    ed_instanceid: Optional[str] = UNSET
+    ed_version: Optional[str] = UNSET
+    cdate: Optional[str] = UNSET
+    mdate: Optional[str] = UNSET
+    name: Optional[str] = UNSET
+    fromname: Optional[str] = UNSET
+    fromemail: Optional[str] = UNSET
+    reply2: Optional[str] = UNSET
+    priority: Optional[str] = UNSET
+    charset: Optional[str] = UNSET
+    encoding: Optional[str] = UNSET
+    format: Optional[str] = UNSET
+    subject: Optional[str] = UNSET
+    preheader_text: Optional[str] = UNSET
+    text: Optional[str] = UNSET
+    html: Optional[str] = UNSET
+    htmlfetch: Optional[str] = UNSET
+    textfetch: Optional[str] = UNSET
+    hidden: Optional[str] = UNSET
+    preview_mime: Optional[str] = UNSET
+    preview_data: Optional[str] = UNSET
+    links: Optional[LinksMessage] = UNSET
+    id: Optional[str] = UNSET
+    user: Optional[str] = UNSET
+
+
+class MessageMessagesResponseRetrieveAMessageDict(TypedDict):
+    userid: NotRequired[str]
+    ed_instanceid: NotRequired[str]
+    ed_version: NotRequired[str]
+    cdate: NotRequired[str]
+    mdate: NotRequired[str]
+    name: NotRequired[str]
+    fromname: NotRequired[str]
+    fromemail: NotRequired[str]
+    reply2: NotRequired[str]
+    priority: NotRequired[str]
+    charset: NotRequired[str]
+    encoding: NotRequired[str]
+    format: NotRequired[str]
+    subject: NotRequired[str]
+    preheader_text: NotRequired[str]
+    text: NotRequired[str]
+    html: NotRequired[str]
+    htmlfetch: NotRequired[str]
+    textfetch: NotRequired[str]
+    hidden: NotRequired[str]
+    preview_mime: NotRequired[str]
+    preview_data: NotRequired[str]
+    links: NotRequired[LinksMessageDict]
+    id: NotRequired[str]
+    user: NotRequired[str]
